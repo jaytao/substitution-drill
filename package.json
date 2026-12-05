@@ -1,0 +1,32 @@
+{
+  "name": "substitution-drill",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "seeds": "node scripts/seeds.ts",
+    "cues": "node scripts/cues.ts",
+    "status": "node scripts/status.ts",
+    "check": "node scripts/check.ts",
+    "lint": "node scripts/lint.ts",
+    "words": "node scripts/words.ts",
+    "format": "node scripts/format.ts"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
