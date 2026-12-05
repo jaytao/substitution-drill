@@ -5,15 +5,16 @@ import type { History } from "./history.ts";
 const NEED_WEIGHT = 3;
 
 /**
- * Picks the next drill at the chosen level at random: from the new ones if any are left, otherwise
- * from the half not seen for longest. Drills with missed or looked-up words are more likely.
+ * Picks the next drill at random from the chosen levels and structures: from the new ones if any
+ * are left, otherwise from the half not seen for longest. Drills with missed or looked-up words are
+ * more likely.
  */
 export function chooseDrill(
-  drills: Drill[], difficulty: Difficulty, level: number, history: History, random = Math.random,
+  drills: Drill[], difficulties: Difficulty[], levels: number[], history: History, random = Math.random,
 ): Drill {
   const lastUsed = (d: Drill) => history.lastUsed[d.id] ?? 0;
   const options = drills
-    .filter((d) => d.difficulty === difficulty && d.level === level)
+    .filter((d) => difficulties.includes(d.difficulty) && levels.includes(d.level))
     .sort((a, b) => lastUsed(a) - lastUsed(b));
   const unseen = options.filter((d) => !lastUsed(d));
   const pool = unseen.length ? unseen : options.slice(0, Math.ceil(options.length / 2));

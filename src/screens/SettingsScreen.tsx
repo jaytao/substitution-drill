@@ -1,5 +1,5 @@
 import type { Settings } from "../history.ts";
-import { Choice } from "./Choice.tsx";
+import { Choice, MultiChoice } from "./Choice.tsx";
 
 interface Props {
   settings: Settings;
@@ -13,20 +13,20 @@ export function SettingsScreen({ settings, maxLevel, onChange, onStart }: Props)
     <main>
       <div className="content">
         <h1>Substitution drill</h1>
-        <Choice
+        <MultiChoice
           label="Vocabulary"
-          value={settings.level}
-          onChange={(level) => onChange({ ...settings, level })}
+          values={settings.levels}
+          onChange={(levels) => onChange({ ...settings, levels })}
           options={Array.from({ length: maxLevel }, (_, i) => ({
             value: i + 1,
             label: `HSK ${i + 1}`,
             hint: i ? "Includes words from the levels below." : undefined,
           }))}
         />
-        <Choice
+        <MultiChoice
           label="Sentence structure"
-          value={settings.difficulty}
-          onChange={(difficulty) => onChange({ ...settings, difficulty })}
+          values={settings.difficulties}
+          onChange={(difficulties) => onChange({ ...settings, difficulties })}
           options={[
             { value: "simple", label: "Simple", hint: "One short clause, like 我想喝茶。" },
             { value: "medium", label: "Medium", hint: "Adds time, place or comparison, like 我明天去学校。" },

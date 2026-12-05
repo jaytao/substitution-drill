@@ -26,3 +26,42 @@ export function Choice<T extends string | number>({ label, value, options, onCha
     </fieldset>
   );
 }
+
+interface MultiProps<T extends string | number> {
+  label: string;
+  values: T[];
+  options: { value: T; label: string; hint?: string }[];
+  onChange: (values: T[]) => void;
+}
+
+/** Buttons that each turn an option on or off. The last one left on can't be turned off. */
+export function MultiChoice<T extends string | number>({ label, values, options, onChange }: MultiProps<T>) {
+  const toggle = (value: T) => {
+    if (!values.includes(value)) {
+      onChange(options.map((o) => o.value).filter((v) => v === value || values.includes(v)));
+    } else if (values.length > 1) {
+      onChange(values.filter((v) => v !== value));
+    }
+  };
+  const chosen = options.filter((option) => values.includes(option.value));
+  const hint = chosen.length === 1 ? chosen[0].hint
+    : `Mixes ${chosen.map((o) => o.label).join(", ").replace(/, ([^,]*)$/, " and $1")}.`;
+  return (
+    <fieldset className="choice">
+      <legend>{label} <span className="hint">(choose one or more)</span></legend>
+      <div className="options">
+        {options.map((option) => (
+          <label key={option.value}>
+            <input
+              type="checkbox"
+              checked={values.includes(option.value)}
+              onChange={() => toggle(option.value)}
+            />
+            <span>{option.label}</span>
+          </label>
+        ))}
+      </div>
+      <p className="hint">{hint}</p>
+    </fieldset>
+  );
+}

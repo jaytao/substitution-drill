@@ -1,8 +1,10 @@
 import { DIFFICULTIES, type Difficulty } from "./drills.ts";
 
 export interface Settings {
-  level: number;
-  difficulty: Difficulty;
+  /** HSK levels to draw drills from; at least one. */
+  levels: number[];
+  /** Sentence structures to draw drills from; at least one. */
+  difficulties: Difficulty[];
   cueLanguage: "english" | "chinese";
   pinyin: boolean;
   /** Show each sentence's English translation. */
@@ -22,8 +24,8 @@ export interface History {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  level: 1,
-  difficulty: "simple",
+  levels: [1],
+  difficulties: ["simple"],
   cueLanguage: "english",
   pinyin: true,
   translation: true,
@@ -48,23 +50,42 @@ export function recordDrill(history: History, id: string): History {
   return { ...history, drills, lastUsed: { ...history.lastUsed, [id]: drills } };
 }
 
-const scoreKey = (s: Settings) => `${s.level}-${s.difficulty}`;
+/** Scores are kept per level and structure, those of the drill just done. */
+interface Setting {
+  level: number;
+  difficulty: Difficulty;
+}
 
-export function recordScore(history: History, settings: Settings, score: number): History {
-  const key = scoreKey(settings);
+const scoreKey = (s: Setting) => `${s.level}-${s.difficulty}`;
+
+export function recordScore(history: History, setting: Setting, score: number): History {
+  const key = scoreKey(setting);
   const recent = [...(history.scores[key] ?? []), score].slice(-3);
   return { ...history, scores: { ...history.scores, [key]: recent } };
 }
 
 /** Suggests another sentence structure after three clearly easy or hard drills. */
-export function suggestDifficulty(history: History, settings: Settings): Difficulty | undefined {
-  const recent = history.scores[scoreKey(settings)] ?? [];
+export function suggestDifficulty(history: History, setting: Setting): Difficulty | undefined {
+  const recent = history.scores[scoreKey(setting)] ?? [];
   if (recent.length < 3) return undefined;
   const average = recent.reduce((a, b) => a + b, 0) / recent.length;
-  const index = DIFFICULTIES.indexOf(settings.difficulty);
+  const index = DIFFICULTIES.indexOf(setting.difficulty);
   if (average >= 0.9) return DIFFICULTIES[index + 1];
   if (average <= 0.5) return DIFFICULTIES[index - 1];
   return undefined;
+}
+
+/** Saved settings, including ones saved when only one level and one structure could be chosen. */
+export function loadSettings(key: string): Settings {
+  const saved = load<Partial<Settings> & { level?: number; difficulty?: Difficulty }>(key, {});
+  const { level, difficulty, ...rest } = saved;
+  return {
+    ...DEFAULT_SETTINGS,
+    ...rest,
+    levels: saved.levels?.length ? saved.levels : level ? [level] : DEFAULT_SETTINGS.levels,
+    difficulties: saved.difficulties?.length ? saved.difficulties
+      : difficulty ? [difficulty] : DEFAULT_SETTINGS.difficulties,
+  };
 }
 
 export function load<T extends object>(key: string, fallback: T): T {
