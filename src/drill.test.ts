@@ -27,10 +27,23 @@ it("only uses drills at the chosen level", () => {
   }
 });
 
-it("prefers drills with missed words", () => {
-  const history = recordWord(emptyHistory(), "跳舞", "missed");
-  const { steps } = chooseDrill(drills, "simple", 2, history);
-  expect(steps.some((s) => s.after.words.includes("跳舞"))).toBe(true);
+it("picks at random, but drills with missed words more often", () => {
+  // A fixed sequence of random numbers, so the test gives the same result every run.
+  let seed = 1;
+  const random = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+  const uses = (d: { steps: { after: { words: string[] } }[] }) =>
+    d.steps.some((s) => s.after.words.includes("跳舞"));
+  const pool = drills.filter((d) => d.difficulty === "simple" && d.level === 2);
+  const fair = pool.filter(uses).length / pool.length;
+
+  const share = (history: ReturnType<typeof emptyHistory>) => {
+    const picks = Array.from({ length: 1000 }, () => chooseDrill(drills, "simple", 2, history, random));
+    return { hits: picks.filter(uses).length / picks.length, distinct: new Set(picks.map((d) => d.id)).size };
+  };
+  const plain = share(emptyHistory());
+  expect(plain.distinct).toBe(pool.length);
+  expect(plain.hits).toBeLessThan(fair * 2);
+  expect(share(recordWord(emptyHistory(), "跳舞", "missed")).hits).toBeGreaterThan(fair * 2);
 });
 
 it("suggests harder or easier sentences after three drills", () => {

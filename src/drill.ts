@@ -1,7 +1,13 @@
 import type { Difficulty, Drill } from "./drills.ts";
 import type { History } from "./history.ts";
 
-/** Picks the next drill at the chosen level: new ones first, then the ones not seen for longest. */
+/** How much more likely a drill is for each point of need among its words, as a weight on top of 1. */
+const NEED_WEIGHT = 3;
+
+/**
+ * Picks the next drill at the chosen level at random: from the new ones if any are left, otherwise
+ * from the half not seen for longest. Drills with missed or looked-up words are more likely.
+ */
 export function chooseDrill(
   drills: Drill[], difficulty: Difficulty, level: number, history: History, random = Math.random,
 ): Drill {
@@ -12,10 +18,16 @@ export function chooseDrill(
   const unseen = options.filter((d) => !lastUsed(d));
   const pool = unseen.length ? unseen : options.slice(0, Math.ceil(options.length / 2));
 
-  // Prefer drills with words that were missed or looked up.
-  const score = (d: Drill) => {
+  const weight = (d: Drill) => {
     const words = new Set(d.steps.flatMap((s) => s.after.words));
-    return [...words].filter((w) => history.words[w]?.need).length + random();
+    const need = [...words].reduce((sum, w) => sum + (history.words[w]?.need ?? 0), 0);
+    return 1 + NEED_WEIGHT * need;
   };
-  return pool.map((d) => ({ d, s: score(d) })).sort((a, b) => b.s - a.s)[0].d;
+  const weights = pool.map(weight);
+  let pick = random() * weights.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < pool.length; i++) {
+    pick -= weights[i];
+    if (pick < 0) return pool[i];
+  }
+  return pool[pool.length - 1];
 }
