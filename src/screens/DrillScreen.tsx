@@ -1,19 +1,23 @@
 import { useState } from "react";
-import { changed, cueEnglish, type Dictionary, type Drill, type Word } from "../drills.ts";
+import type { Course } from "../data/course.ts";
+import { changed, cueGloss, type Drill, type Word } from "../drills.ts";
 import type { Settings } from "../history.ts";
+import { bases, useI18n } from "../i18n/index.tsx";
 import { Sentence } from "./Sentence.tsx";
 
 interface Props {
-  dictionary: Dictionary;
+  course: Course;
   drill: Drill;
   settings: Settings;
   onSettings: (settings: Settings) => void;
-  onWord: (hanzi: string, result: "right" | "missed" | "lookup") => void;
+  onWord: (word: string, result: "right" | "missed" | "lookup") => void;
   onExit: () => void;
   onFinish: (right: number, total: number) => void;
 }
 
-export function DrillScreen({ dictionary, drill, settings, onSettings, onWord, onExit, onFinish }: Props) {
+export function DrillScreen({ course, drill, settings, onSettings, onWord, onExit, onFinish }: Props) {
+  const { language, dictionary } = course;
+  const { base, t, languageName } = useI18n();
   const { steps } = drill;
   const total = steps.length;
   // Missed cues are added to the end of the queue until they are answered correctly.
@@ -26,7 +30,7 @@ export function DrillScreen({ dictionary, drill, settings, onSettings, onWord, o
   const step = queue[index];
   const marked = changed(step);
   const reviewing = index >= total;
-  const inEnglish = settings.cueLanguage === "english";
+  const inBase = settings.cueLanguage === "base";
 
   const answer = (right: boolean) => {
     onWord(step.cue, right ? "right" : "missed");
@@ -40,58 +44,60 @@ export function DrillScreen({ dictionary, drill, settings, onSettings, onWord, o
     setLookup(undefined);
   };
 
-  const toggle = (key: "pinyin" | "translation" | "highlight") =>
+  const toggle = (key: "reading" | "translation" | "highlight") =>
     onSettings({ ...settings, [key]: !settings[key] });
   const none = [0, 0] as const;
 
   const showWord = (word: Word) => {
     setLookup(word);
-    onWord(word.hanzi, "lookup");
+    onWord(word.word, "lookup");
   };
 
   return (
     <main>
       <header>
-        <button onClick={onExit} aria-label="End drill">✕</button>
+        <button onClick={onExit} aria-label={t("drill.end")}>✕</button>
         <span className="progress">
-          {reviewing ? `Missed cues: ${queue.length - index} left` : `${index + 1} of ${total}`}
+          {reviewing ? t("drill.missedLeft", { n: queue.length - index }) : t("drill.progress", { n: index + 1, total })}
         </span>
         <button
-          onClick={() => onSettings({ ...settings, cueLanguage: inEnglish ? "chinese" : "english" })}
-          aria-label={`Cues in ${inEnglish ? "English" : "Chinese"}. Switch language.`}
+          onClick={() => onSettings({ ...settings, cueLanguage: inBase ? "target" : "base" })}
+          aria-label={t("drill.cueLanguage", { language: languageName(inBase ? base : language.code) })}
         >
-          {inEnglish ? "EN" : "中"}
+          {inBase ? bases[base].short : language.short}
         </button>
       </header>
 
       <div className="toggles">
-        <button aria-pressed={settings.pinyin} onClick={() => toggle("pinyin")}>Pinyin</button>
-        <button aria-pressed={settings.translation} onClick={() => toggle("translation")}>Translation</button>
-        <button aria-pressed={settings.highlight} onClick={() => toggle("highlight")}>Highlight</button>
+        {language.reading !== "none" && (
+          <button aria-pressed={settings.reading} onClick={() => toggle("reading")}>{t(`reading.${language.reading}`)}</button>
+        )}
+        <button aria-pressed={settings.translation} onClick={() => toggle("translation")}>{t("drill.translation")}</button>
+        <button aria-pressed={settings.highlight} onClick={() => toggle("highlight")}>{t("drill.highlight")}</button>
       </div>
 
       <div className="content">
         <section className={revealed ? "faded" : undefined}>
           <Sentence
-            dictionary={dictionary} sentence={step.before}
+            language={language} base={base} dictionary={dictionary} sentence={step.before}
             marked={settings.highlight ? marked.before : none}
-            pinyin={settings.pinyin} translation={settings.translation} onLookup={showWord}
+            reading={settings.reading} translation={settings.translation} onLookup={showWord}
           />
         </section>
 
         <section className="cue">
-          <span className="hint">{settings.highlight ? "Replace the highlighted part with" : "Change the sentence to use"}</span>
-          <strong lang={inEnglish ? "en" : "zh-Hans"}>
-            {inEnglish ? cueEnglish(dictionary.get(step.cue)!) : step.cue}
+          <span className="hint">{t(settings.highlight ? "drill.replace" : "drill.change")}</span>
+          <strong lang={inBase ? base : language.lang}>
+            {inBase ? cueGloss(dictionary.get(step.cue)!, base) : step.cue}
           </strong>
         </section>
 
         {revealed && (
           <section aria-live="polite">
             <Sentence
-              dictionary={dictionary} sentence={step.after}
+              language={language} base={base} dictionary={dictionary} sentence={step.after}
               marked={settings.highlight ? marked.after : none}
-              pinyin={settings.pinyin} translation={settings.translation} onLookup={showWord}
+              reading={settings.reading} translation={settings.translation} onLookup={showWord}
             />
           </section>
         )}
@@ -99,21 +105,21 @@ export function DrillScreen({ dictionary, drill, settings, onSettings, onWord, o
 
       <footer>
         {lookup && (
-          <button className="lookup" onClick={() => setLookup(undefined)} aria-label="Close definition">
-            <b lang="zh-Hans">{lookup.hanzi}</b>
-            <span>{lookup.pinyin}</span>
-            <span>{lookup.english}</span>
+          <button className="lookup" onClick={() => setLookup(undefined)} aria-label={t("drill.closeLookup")}>
+            <b lang={language.lang}>{lookup.word}</b>
+            {lookup.reading && <span>{lookup.reading}</span>}
+            <span lang={base}>{lookup.glosses[base]}</span>
           </button>
         )}
         {revealed ? (
           <>
-            <button onClick={() => answer(false)}>Missed it</button>
-            <button className="primary" onClick={() => answer(true)}>Got it</button>
+            <button onClick={() => answer(false)}>{t("drill.missed")}</button>
+            <button className="primary" onClick={() => answer(true)}>{t("drill.got")}</button>
           </>
         ) : (
           <>
-            <button onClick={() => setRevealed(true)}>Show answer</button>
-            <button className="primary" onClick={() => answer(true)}>Got it</button>
+            <button onClick={() => setRevealed(true)}>{t("drill.show")}</button>
+            <button className="primary" onClick={() => answer(true)}>{t("drill.got")}</button>
           </>
         )}
       </footer>

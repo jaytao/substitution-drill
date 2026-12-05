@@ -2,7 +2,7 @@
 // The dictionary is only used here, at writing time; the site never loads it.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
-import { root } from "./load.ts";
+import { root } from "../../paths.ts";
 
 const URL_ = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz";
 const cache = new URL(".cache/cedict/", root);

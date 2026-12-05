@@ -1,4 +1,5 @@
-# HSK level, characters, pinyin, English. Cues show the English up to the first semicolon.
+# HSK level, characters, pinyin, then a gloss for each base language. Cues show a gloss up to the first semicolon.
+#cols	level	word	reading	en
 1	我	wǒ	I
 1	你	nǐ	you
 1	他	tā	he

@@ -1,11 +1,16 @@
+import type { BaseCode, TargetLanguage } from "./languages/types.ts";
+
 export const DIFFICULTIES = ["simple", "medium", "complex"] as const;
 export type Difficulty = (typeof DIFFICULTIES)[number];
 
 export interface Word {
   level: number;
-  hanzi: string;
-  pinyin: string;
-  english: string;
+  /** The word as written in the target language. */
+  word: string;
+  /** Its reading, such as pinyin, or empty for languages without one. */
+  reading: string;
+  /** Its meaning in each base language. The part before the first semicolon is the cue. */
+  glosses: Record<BaseCode, string>;
 }
 
 export type Dictionary = Map<string, Word>;
@@ -13,7 +18,8 @@ export type Dictionary = Map<string, Word>;
 export interface Sentence {
   /** Words and punctuation, in order. */
   words: string[];
-  english: string;
+  /** The sentence in each base language. */
+  translations: Record<BaseCode, string>;
 }
 
 export interface Step {
@@ -32,17 +38,42 @@ export interface Drill {
   steps: Step[];
 }
 
+/** The columns words.tsv has when it doesn't name them in a `#cols` line. */
+const DEFAULT_COLUMNS = ["level", "word", "reading", "en"];
+
+/** The column names in a words.tsv, from its `#cols` line. Any column besides these three is a gloss. */
+export function wordColumns(tsv: string) {
+  const line = tsv.split("\n").find((l) => l.startsWith("#cols"));
+  return line ? line.split("\t").slice(1).map((c) => c.trim()) : DEFAULT_COLUMNS;
+}
+
 export function parseWords(tsv: string): Word[] {
+  const columns = wordColumns(tsv);
   return tsv
     .split("\n")
     .filter((line) => line.trim() && !line.startsWith("#"))
     .map((line) => {
-      const [level, hanzi, pinyin, english] = line.split("\t");
-      return { level: Number(level), hanzi, pinyin, english };
+      const fields = Object.fromEntries(line.split("\t").map((value, i) => [columns[i], value]));
+      const { level, word, reading = "", ...glosses } = fields;
+      return { level: Number(level), word, reading, glosses };
     });
 }
 
-export function parseDrills(text: string): Drill[] {
+/**
+ * The translations after the sentence, split on "|". Each may start with a base language code,
+ * like "es: …"; an untagged one belongs to the target's first base language.
+ */
+function parseTranslations(parts: string[], language: TargetLanguage) {
+  const translations: Record<BaseCode, string> = {};
+  for (const part of parts) {
+    const tag = part.match(/^([a-zA-Z-]+):\s*(.*)$/);
+    if (tag && language.bases.includes(tag[1])) translations[tag[1]] = tag[2];
+    else translations[language.bases[0]] = part;
+  }
+  return translations;
+}
+
+export function parseDrills(text: string, language: TargetLanguage): Drill[] {
   const blocks = text.replace(/^\/\/.*$/gm, "").split(/^# /m).slice(1);
   return blocks.map((block) => {
     const [heading, ...lines] = block.trim().split("\n");
@@ -50,12 +81,12 @@ export function parseDrills(text: string): Drill[] {
     const sentences = lines
       .filter((line) => line.trim())
       .map((line) => {
-        const [chinese, english = ""] = line.split("|").map((part) => part.trim());
-        const words = chinese.replace(/[[\]]/g, "").split(/\s+/);
+        const [sentence, ...translations] = line.split("|").map((part) => part.trim());
+        const words = sentence.replace(/[[\]]/g, "").split(/\s+/);
         return {
-          cue: chinese.match(/\[(.+?)\]/)?.[1] ?? "",
-          words: /[？！]/.test(words.at(-1)!) ? words : [...words, "。"],
-          english,
+          cue: sentence.match(/\[(.+?)\]/)?.[1] ?? "",
+          words: language.endings.includes(words.at(-1)!) ? words : [...words, language.stop],
+          translations: parseTranslations(translations, language),
         };
       });
     return {
@@ -79,4 +110,11 @@ export function changed({ before, after }: Step) {
   return { before: [start, a.length - end], after: [start, b.length - end] } as const;
 }
 
-export const cueEnglish = (word: Word) => word.english.split(";")[0];
+/** A word's cue in a base language: its gloss up to the first semicolon. */
+export const cueGloss = (word: Word, base: BaseCode) => (word.glosses[base] ?? "").split(";")[0];
+
+/** A sentence as text: words run together, or spaced with punctuation kept on the word before. */
+export function joinWords(words: string[], language: TargetLanguage) {
+  if (!language.spaced) return words.join("");
+  return words.reduce((text, w) => (!text || language.punctuation.includes(w) ? text + w : `${text} ${w}`), "");
+}

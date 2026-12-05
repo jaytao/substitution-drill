@@ -1,4 +1,4 @@
-// Tidies the data files: npm run format
+// Tidies a target language's data files: npm run format
 // words.tsv is sorted by level, and drills.txt by level and structure, keeping the order within each.
 import { readFileSync, writeFileSync } from "node:fs";
 import { DIFFICULTIES } from "../src/drills.ts";
@@ -17,8 +17,9 @@ function formatWords(text: string) {
 function formatSentence(line: string) {
   const trimmed = line.trim();
   if (trimmed.startsWith("//")) return trimmed;
-  const [chinese, english = ""] = trimmed.split("|").map((part) => part.trim().replace(/\s+/g, " "));
-  return `${chinese} | ${english}`;
+  // The sentence, then each translation, separated by " | ".
+  const [sentence, ...translations] = trimmed.split("|").map((part) => part.trim().replace(/\s+/g, " "));
+  return [sentence, ...(translations.length ? translations : [""])].join(" | ");
 }
 
 function formatDrills(text: string) {

@@ -1,19 +1,22 @@
 import type { Dictionary, Sentence as Text, Word } from "../drills.ts";
+import type { BaseCode, TargetLanguage } from "../languages/types.ts";
 
 interface Props {
+  language: TargetLanguage;
+  base: BaseCode;
   dictionary: Dictionary;
   sentence: Text;
   /** The words to highlight, as [start, end). */
   marked: readonly [number, number];
-  pinyin: boolean;
+  reading: boolean;
   translation: boolean;
   onLookup: (word: Word) => void;
 }
 
-export function Sentence({ dictionary, sentence, marked, pinyin, translation, onLookup }: Props) {
+export function Sentence({ language, base, dictionary, sentence, marked, reading, translation, onLookup }: Props) {
   return (
     <>
-      <p className="sentence" lang="zh-Hans">
+      <p className={language.spaced ? "sentence spaced" : "sentence"} lang={language.lang}>
         {sentence.words.map((text, i) => {
           const word = dictionary.get(text);
           if (!word) return null;
@@ -25,7 +28,7 @@ export function Sentence({ dictionary, sentence, marked, pinyin, translation, on
                 className={i >= marked[0] && i < marked[1] ? "word marked" : "word"}
                 onClick={() => onLookup(word)}
               >
-                {pinyin && <span className="pinyin">{word.pinyin}</span>}
+                {reading && language.reading !== "none" && <span className="reading">{word.reading}</span>}
                 {text}
               </button>
               {next && !dictionary.has(next) && next}
@@ -33,7 +36,7 @@ export function Sentence({ dictionary, sentence, marked, pinyin, translation, on
           );
         })}
       </p>
-      {translation && <p className="english">{sentence.english}</p>}
+      {translation && <p className="translation" lang={base}>{sentence.translations[base]}</p>}
     </>
   );
 }

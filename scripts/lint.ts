@@ -4,15 +4,12 @@
 //   npm run lint -- --append     checks, then moves the draft to the end of drills.txt if it passes
 // It prints each draft drill's cue levels, every rule the draft would break, and the words that
 // `npm run words -- --add` will need to add. Words missing from words.tsv aren't errors here, but a
-// new cue whose HSK 2.0 level is above the drill's is.
+// new cue whose official level is above the drill's is.
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
-import { parseDrills, type Drill } from "../src/drills.ts";
-import { MAX_BELOW_LEVEL } from "../src/data/limits.ts";
-import { checks, PUNCTUATION } from "../src/data/rules.ts";
-import { hskLevel, loadHsk } from "./hsk.ts";
-import { drillsFile, load, root } from "./load.ts";
+import { joinWords, parseDrills, type Drill } from "../src/drills.ts";
+import { checks } from "../src/data/rules.ts";
+import { args, drillsFile, language, load, root, sources } from "./load.ts";
 
-const args = process.argv.slice(2);
 const append = args.includes("--append");
 const file = args.find((a) => !a.startsWith("--")) ?? new URL(".cache/draft.txt", root).pathname;
 if (!existsSync(file)) {
@@ -21,16 +18,16 @@ if (!existsSync(file)) {
 }
 
 const draftText = readFileSync(file, "utf8");
-const draft = parseDrills(draftText);
+const draft = parseDrills(draftText, language);
 if (!draft.length) {
   console.error(`${file} has no drills. Each one starts with a heading like "# 4 medium 123456 author".`);
   process.exit(1);
 }
 
 const data = load();
-const hsk = await loadHsk();
+const levels = await sources.levels();
 const combined = { ...data, drills: [...data.drills, ...draft] };
-const start = (d: Drill) => d.steps[0]?.before.words.join("") ?? "(empty)";
+const start = (d: Drill) => (d.steps[0] ? joinWords(d.steps[0].before.words, language) : "(empty)");
 
 // Each draft drill's cues, grouped by level, so it's clear whether enough are at the drill's level.
 console.log(`${draft.length} draft drills in ${file}\n`);
@@ -41,33 +38,35 @@ for (const d of draft) {
   const below: string[] = [];
   const unknown: string[] = [];
   for (const { cue } of d.steps) {
-    // Listed words use their level in words.tsv; new ones use HSK 2.0, marked with *.
+    // Listed words use their level in words.tsv; new ones use the official lists, marked with *.
     const listed = data.dictionary.get(cue)?.level;
-    const level = listed ?? hskLevel(cue, hsk).level;
+    const level = listed ?? levels.level(cue).level;
     const name = `${cue}${listed ? "" : "*"}`;
     if (level === undefined) unknown.push(cue);
     else if (level > d.level) {
       // A listed word above the level is reported by the checks below, so only new ones go here.
-      if (listed === undefined) tooHard.push(`${start(d)}: ${cue} is HSK ${level} (${hskLevel(cue, hsk).parts.join(" + ")})`);
+      if (listed === undefined) {
+        tooHard.push(`${start(d)}: ${cue} is ${language.levelLabel(level)} (${levels.level(cue).parts.join(" + ")})`);
+      }
     }
     else if (level < d.level) below.push(`${name}${level}`);
     else at.push(name);
   }
   for (const w of d.steps.flatMap((s) => [s.before.words, s.after.words]).flat()) {
-    if (!PUNCTUATION.includes(w) && !data.dictionary.has(w)) newWords.add(w);
+    if (!language.punctuation.includes(w) && !data.dictionary.has(w)) newWords.add(w);
   }
-  const flag = d.level > 1 && below.length > MAX_BELOW_LEVEL ? " ✗" : "";
+  const flag = d.level > 1 && below.length > language.maxBelowLevel ? " ✗" : "";
   console.log(`${d.level} ${d.difficulty.padEnd(7)} ${start(d)}`);
   console.log(`  at level: ${at.join(" ") || "-"}`);
   console.log(`  below: ${below.join(" ") || "-"}${flag}`);
-  if (unknown.length) console.log(`  not in HSK lists, so judge their level: ${unknown.join(" ")}`);
+  if (unknown.length) console.log(`  not in ${levels.name} lists, so judge their level: ${unknown.join(" ")}`);
 }
 
 // Only report problems the draft introduces: run every rule with and without it and compare.
 const NOT_YET = "drills only use listed words";
 let total = tooHard.length;
 if (tooHard.length) {
-  console.log(`\n✗ new cues above the drill's level in HSK 2.0`);
+  console.log(`\n✗ new cues above the drill's level in ${levels.name}`);
   for (const problem of tooHard) console.log(`  ${problem}`);
 }
 for (const [name, check] of Object.entries(checks)) {
@@ -82,7 +81,7 @@ for (const [name, check] of Object.entries(checks)) {
 
 if (newWords.size) {
   console.log(`\n${newWords.size} words aren't in words.tsv yet. Prefer plain words that are already listed;`);
-  console.log(`these will each need a level and English after the draft is added:`);
+  console.log(`these will each need a level and a gloss after the draft is added:`);
   console.log(`  ${[...newWords].join(" ")}`);
 }
 

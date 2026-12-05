@@ -1,3 +1,5 @@
+import { useI18n } from "../i18n/index.tsx";
+
 interface Props<T extends string | number> {
   label: string;
   value: T;
@@ -36,6 +38,7 @@ interface MultiProps<T extends string | number> {
 
 /** Buttons that each turn an option on or off. The last one left on can't be turned off. */
 export function MultiChoice<T extends string | number>({ label, values, options, onChange }: MultiProps<T>) {
+  const { t, list } = useI18n();
   const toggle = (value: T) => {
     if (!values.includes(value)) {
       onChange(options.map((o) => o.value).filter((v) => v === value || values.includes(v)));
@@ -44,11 +47,10 @@ export function MultiChoice<T extends string | number>({ label, values, options,
     }
   };
   const chosen = options.filter((option) => values.includes(option.value));
-  const hint = chosen.length === 1 ? chosen[0].hint
-    : `Mixes ${chosen.map((o) => o.label).join(", ").replace(/, ([^,]*)$/, " and $1")}.`;
+  const hint = chosen.length === 1 ? chosen[0].hint : t("choice.mixes", { list: list(chosen.map((o) => o.label)) });
   return (
     <fieldset className="choice">
-      <legend>{label} <span className="hint">(choose one or more)</span></legend>
+      <legend>{label} <span className="hint">{t("choice.many")}</span></legend>
       <div className="options">
         {options.map((option) => (
           <label key={option.value}>

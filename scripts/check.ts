@@ -1,4 +1,4 @@
-// Lists every problem in the word list and drills, in plain language: npm run check
+// Lists every problem in a target language's word list and drills, in plain language: npm run check
 import { checks } from "../src/data/rules.ts";
 import { load } from "./load.ts";
 

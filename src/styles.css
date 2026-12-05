@@ -81,6 +81,7 @@ footer button { flex: 1; min-height: 56px; }
 .choice .hint { min-height: 1.5em; margin-top: 0.4rem; }
 
 .sentence { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.25rem 0.1rem; font-size: 1.75rem; line-height: 1.3; }
+.sentence.spaced { column-gap: 0.4em; }
 .word {
   display: inline-flex;
   flex-direction: column;
@@ -93,10 +94,10 @@ footer button { flex: 1; min-height: 56px; }
   background: none;
 }
 .word.marked { background: var(--mark); }
-.pinyin { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
-.marked .pinyin { color: inherit; }
+.reading { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+.marked .reading { color: inherit; }
 .unit { display: inline-flex; align-items: flex-end; }
-.english { margin-top: 0.4rem; color: var(--muted); }
+.translation { margin-top: 0.4rem; color: var(--muted); }
 .faded { opacity: 0.55; }
 
 .cue { display: flex; flex-direction: column; padding: 0.9rem 1rem; border-left: 4px solid var(--accent); background: var(--surface); }

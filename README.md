@@ -32,8 +32,8 @@ Claude writes five new drills, checks them and runs the tests. Starting sentence
 
 To edit drills by hand:
 
-- `src/data/drills.txt` holds the drills, one sentence per line with its translation. The word in brackets is the cue.
-- `src/data/words.tsv` is the dictionary behind the cues, pinyin and word lookups.
+- `src/data/zh/drills.txt` holds the drills, one sentence per line with its translation. The word in brackets is the cue.
+- `src/data/zh/words.tsv` is the dictionary behind the cues, pinyin and word lookups.
 
 Helper scripts, which `/add-drills` also uses:
 
@@ -48,3 +48,23 @@ Helper scripts, which `/add-drills` also uses:
 | `npm run format` | Sorts the dictionary by level and the drills by level and structure, and tidies spacing |
 
 `npm run words` gets pinyin from [CC-CEDICT](https://cc-cedict.org/wiki/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and levels from the 2012 HSK 2.0 word lists in [hskhsk.com](https://github.com/glxxyz/hskhsk.com) (MIT). Tatoeba, CC-CEDICT and the HSK lists are downloaded once into `.cache/`, and the site never loads any of them.
+
+Every script works on Chinese unless you add `--target CODE`, as in `npm run check -- --target ja`.
+
+## Adding a language
+
+The site is built so other languages can be added without changing how it works. The *target* is the language being drilled, and the *base* is the language of cues, translations and the interface. Only Chinese and English exist so far.
+
+A new target language needs:
+
+1. A config in `src/languages/`, like `zh.ts`, listed in `src/languages/index.ts`. It sets the reading shown above words (pinyin, furigana or none), whether words are spaced, punctuation, level names, how many words a step may change, and a hint for each sentence structure in each base language.
+2. A folder in `src/data/` named after its code, with `drills.txt` and `words.tsv` in the same format as Chinese, and at least 3 drills for each structure at each level. `npm run check -- --target CODE` lists anything missing.
+3. A module in `scripts/sources/`, like `zh/`, listed in `scripts/sources/index.ts`, giving the scripts a dictionary for readings and glosses, official level lists, and how to pick Tatoeba sentences.
+
+A new base language needs:
+
+1. A copy of `src/i18n/en.ts` with every string translated, listed in `src/i18n/index.tsx`. The build fails if any string is missing.
+2. A gloss column for it in each target's `words.tsv`, named in the `#cols` line, and a translation of every sentence, tagged with its code: `我 想 喝 [水] | I want to drink water. | es: Quiero beber agua.`
+3. Its code added to `bases` in each target's config, once the checks pass.
+
+Pickers for the target and base languages appear on the settings screen once there's more than one to choose from.

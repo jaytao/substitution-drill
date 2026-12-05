@@ -3,7 +3,9 @@ description: Write a small batch of new substitution drills
 argument-hint: "[how many] [HSK level] [simple|medium|complex] [topic]"
 ---
 
-Add new drills to `src/data/drills.txt`. Request: $ARGUMENTS
+Add new drills to `src/data/zh/drills.txt`. Request: $ARGUMENTS
+
+These steps are for Chinese, the only target language so far. For another target, add `--target CODE` to every `npm run` command; the files are in `src/data/CODE/`, and the readings, levels and sources follow that language's config in `src/languages/` instead of pinyin, HSK and CC-CEDICT.
 
 Write the drills yourself in this session. Don't call the Claude API, write a script that does, or start subagents. Scripts handle the bookkeeping, so spend your effort on natural Chinese and accurate English. Don't read all of `drills.txt` or `words.tsv`; the scripts below tell you what you need.
 

@@ -1,97 +1,118 @@
-// The rules the word list and drills must follow. The tests and `npm run check` both use these.
-import { changed, DIFFICULTIES, type Dictionary, type Drill, type Word } from "../drills.ts";
-import { cueUses, MAX_BELOW_LEVEL, maxDrillsPerCue, maxDrillsPerCueInSetting, settingOf } from "./limits.ts";
+// The rules each target language's word list and drills must follow. The tests and
+// `npm run check` both use these. Limits and wording come from the language's config.
+import { changed, DIFFICULTIES, joinWords, type Drill } from "../drills.ts";
+import type { TargetLanguage } from "../languages/types.ts";
+import type { Course } from "./course.ts";
+import { cueUses, maxDrillsPerCue, maxDrillsPerCueInSetting, settingOf } from "./limits.ts";
 
-export const PUNCTUATION = "，。？！";
 /** Every level and structure needs at least this many drills. */
 export const MIN_DRILLS_PER_SETTING = 3;
 
-export interface Data {
-  words: Word[];
-  dictionary: Dictionary;
-  drills: Drill[];
-}
+export type Data = Omit<Course, "maxLevel">;
 
-const start = (d: Drill) => d.steps[0].before.words.join("");
-const text = (words: string[]) => words.join("");
+const start = (d: Drill, language: TargetLanguage) => joinWords(d.steps[0].before.words, language);
+const text = (words: string[], language: TargetLanguage) => joinWords(words, language);
 
 /** Each check returns a list of problems, empty when the data is fine. */
 export const checks: Record<string, (data: Data) => string[]> = {
   "words are listed once": ({ words }) => {
-    const seen = words.map((w) => w.hanzi);
+    const seen = words.map((w) => w.word);
     return [...new Set(seen.filter((h, i) => seen.indexOf(h) !== i))].map((h) => `${h} is listed twice`);
   },
 
-  "words have a level, pinyin and English": ({ words }) =>
-    words.flatMap((w) =>
-      !(w.level >= 1 && w.hanzi && w.pinyin && w.english) ? [`${w.hanzi || "?"} is incomplete`]
-      : /TODO/.test(w.english) ? [`${w.hanzi} still has a drafted English: ${w.english}`]
-      : []),
+  "words have a level, reading and gloss": ({ words, language }) =>
+    words.flatMap((w) => {
+      const glosses = language.bases.map((base) => w.glosses[base]);
+      return !(w.level >= 1 && w.word && (w.reading || language.reading === "none") && glosses.every(Boolean))
+        ? [`${w.word || "?"} is incomplete`]
+        : glosses.filter((g) => /TODO/.test(g)).map((g) => `${w.word} still has a drafted gloss: ${g}`);
+    }),
 
   "drills start with different sentences": ({ drills }) => {
     const ids = drills.map((d) => d.id);
     return [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))].map((id) => `${id} starts two drills`);
   },
 
-  "every setting has enough drills": ({ drills }) => {
+  "every setting has enough drills": ({ drills, language }) => {
     const maxLevel = Math.max(...drills.map((d) => d.level));
     const problems: string[] = [];
     for (let level = 1; level <= maxLevel; level++) {
       for (const difficulty of DIFFICULTIES) {
         const count = drills.filter((d) => d.level === level && d.difficulty === difficulty).length;
         if (count < MIN_DRILLS_PER_SETTING) {
-          problems.push(`HSK ${level} ${difficulty} has ${count}, needs ${MIN_DRILLS_PER_SETTING}`);
+          problems.push(`${language.levelLabel(level)} ${difficulty} has ${count}, needs ${MIN_DRILLS_PER_SETTING}`);
         }
       }
     }
     return problems;
   },
 
-  "drills only use listed words": ({ drills, dictionary }) => {
+  "drills only use listed words": ({ drills, dictionary, language }) => {
     const used = drills.flatMap((d) => d.steps.flatMap((s) => [...s.before.words, ...s.after.words]));
-    return [...new Set(used.filter((w) => !PUNCTUATION.includes(w) && !dictionary.has(w)))].map(
+    return [...new Set(used.filter((w) => !language.punctuation.includes(w) && !dictionary.has(w)))].map(
       (w) => `${w} is missing from words.tsv`,
     );
   },
 
-  "drills have 10 clear cues": ({ drills, dictionary }) =>
+  "every sentence is translated": ({ drills, language }) =>
+    drills.flatMap((d) =>
+      [d.steps[0].before, ...d.steps.map((s) => s.after)].flatMap((sentence) =>
+        language.bases
+          .filter((base) => !sentence.translations[base])
+          .map((base) => `${text(sentence.words, language)} (drill ${start(d, language)}) has no ${base} translation`),
+      ),
+    ),
+
+  "every base language describes the structures": ({ language }) =>
+    language.bases.flatMap((base) =>
+      DIFFICULTIES.filter((d) => !language.structureHints[base]?.[d]).map(
+        (d) => `${language.code}.ts has no ${base} hint for ${d} sentences`,
+      ),
+    ),
+
+  "drills have 10 clear cues": ({ drills, dictionary, language }) =>
     drills.flatMap((d) => {
-      const problems = d.steps.length === 10 ? [] : [`${start(d)} has ${d.steps.length} cues, needs 10`];
+      const problems = d.steps.length === 10 ? [] : [`${start(d, language)} has ${d.steps.length} cues, needs 10`];
       for (const step of d.steps) {
-        const label = `${text(step.after.words)} (drill ${start(d)})`;
+        const label = `${text(step.after.words, language)} (drill ${start(d, language)})`;
         const { before, after } = changed(step);
         const word = dictionary.get(step.cue);
-        if (!step.after.english) problems.push(`${label} has no English`);
+        const most = language.maxChangedWords;
         if (!step.cue) problems.push(`${label} has no [cue]`);
-        // One word changes, plus its measure word if it has one.
+        // The cue changes, plus any words that change with it, like a measure word.
         if (before[1] - before[0] < 1) problems.push(`${label} adds words instead of replacing one`);
-        if (before[1] - before[0] > 2 || after[1] - after[0] > 2) problems.push(`${label} changes more than two words`);
+        if (before[1] - before[0] > most || after[1] - after[0] > most) {
+          problems.push(`${label} changes more than ${most === 2 ? "two" : most} words`);
+        }
         if (step.cue && !step.after.words.slice(...after).includes(step.cue)) {
           problems.push(`${label}: the cue ${step.cue} isn't in the changed part`);
         }
-        if (word && word.level > d.level) problems.push(`${label}: the cue ${step.cue} is HSK ${word.level}`);
+        if (word && word.level > d.level) {
+          problems.push(`${label}: the cue ${step.cue} is ${language.levelLabel(word.level)}`);
+        }
       }
       return problems;
     }),
 
-  "every cue brings in a new word": ({ drills }) =>
+  "every cue brings in a new word": ({ drills, language }) =>
     drills.flatMap((d) => {
       const seen = new Set(d.steps[0].before.words);
       const problems: string[] = [];
       for (const { cue, after } of d.steps) {
-        if (seen.has(cue)) problems.push(`${cue} is already in drill ${start(d)}, at ${text(after.words)}`);
+        if (seen.has(cue)) problems.push(`${cue} is already in drill ${start(d, language)}, at ${text(after.words, language)}`);
         after.words.forEach((w) => seen.add(w));
       }
       return problems;
     }),
 
-  "cues are mostly at the drill's level": ({ drills, dictionary }) =>
+  "cues are mostly at the drill's level": ({ drills, dictionary, language }) =>
     drills
       .filter((d) => d.level > 1)
       .flatMap((d) => {
         const below = d.steps.map((s) => s.cue).filter((c) => (dictionary.get(c)?.level ?? d.level) < d.level);
-        return below.length > MAX_BELOW_LEVEL
-          ? [`${start(d)} has ${below.length} cues below HSK ${d.level} (at most ${MAX_BELOW_LEVEL}): ${below.join(" ")}`]
+        const most = language.maxBelowLevel;
+        return below.length > most
+          ? [`${start(d, language)} has ${below.length} cues below ${language.levelLabel(d.level)} (at most ${most}): ${below.join(" ")}`]
           : [];
       }),
 

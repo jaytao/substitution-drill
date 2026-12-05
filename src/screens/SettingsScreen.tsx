@@ -1,50 +1,77 @@
+import type { Course } from "../data/course.ts";
+import { DIFFICULTIES } from "../drills.ts";
 import type { Settings } from "../history.ts";
+import { useI18n } from "../i18n/index.tsx";
 import { Choice, MultiChoice } from "./Choice.tsx";
 
 interface Props {
   settings: Settings;
-  maxLevel: number;
+  /** Every target language the site offers. */
+  courses: Record<string, Course>;
   onChange: (settings: Settings) => void;
   onStart: () => void;
 }
 
-export function SettingsScreen({ settings, maxLevel, onChange, onStart }: Props) {
+export function SettingsScreen({ settings, courses, onChange, onStart }: Props) {
+  const { base, t, languageName } = useI18n();
+  const { language, maxLevel } = courses[settings.target];
+  const targetName = languageName(language.code);
   return (
     <main>
       <div className="content">
-        <h1>Substitution drill</h1>
+        <h1>{t("app.title")}</h1>
+        {/* The language pickers only appear once there's more than one to choose from. */}
+        {Object.keys(courses).length > 1 && (
+          <Choice
+            label={t("settings.learn")}
+            value={settings.target}
+            onChange={(target) => {
+              const bases = courses[target].language.bases;
+              onChange({ ...settings, target, base: bases.includes(settings.base) ? settings.base : bases[0] });
+            }}
+            options={Object.keys(courses).map((code) => ({ value: code, label: languageName(code) }))}
+          />
+        )}
+        {language.bases.length > 1 && (
+          <Choice
+            label={t("settings.from")}
+            value={settings.base}
+            onChange={(base) => onChange({ ...settings, base })}
+            options={language.bases.map((code) => ({ value: code, label: languageName(code) }))}
+          />
+        )}
         <MultiChoice
-          label="Vocabulary"
-          values={settings.levels}
+          label={t("settings.vocabulary")}
+          values={settings.levels.filter((l) => l <= maxLevel)}
           onChange={(levels) => onChange({ ...settings, levels })}
           options={Array.from({ length: maxLevel }, (_, i) => ({
             value: i + 1,
-            label: `HSK ${i + 1}`,
-            hint: i ? "Includes words from the levels below." : undefined,
+            label: language.levelLabel(i + 1),
+            hint: i ? t("settings.levelsBelow") : undefined,
           }))}
         />
         <MultiChoice
-          label="Sentence structure"
+          label={t("settings.structure")}
           values={settings.difficulties}
           onChange={(difficulties) => onChange({ ...settings, difficulties })}
-          options={[
-            { value: "simple", label: "Simple", hint: "One short clause, like 我想喝茶。" },
-            { value: "medium", label: "Medium", hint: "Adds time, place or comparison, like 我明天去学校。" },
-            { value: "complex", label: "Complex", hint: "Several clauses, 把 and 被, like 请把书放在桌子上。" },
-          ]}
+          options={DIFFICULTIES.map((d) => ({
+            value: d,
+            label: t(`structure.${d}`),
+            hint: language.structureHints[base]?.[d],
+          }))}
         />
         <Choice
-          label="Cue language"
+          label={t("settings.cueLanguage")}
           value={settings.cueLanguage}
           onChange={(cueLanguage) => onChange({ ...settings, cueLanguage })}
           options={[
-            { value: "english", label: "English", hint: "Harder: you recall the Chinese word." },
-            { value: "chinese", label: "Chinese", hint: "Easier: you place the word you're given." },
+            { value: "base", label: languageName(base), hint: t("settings.cueBaseHint", { target: targetName }) },
+            { value: "target", label: targetName, hint: t("settings.cueTargetHint") },
           ]}
         />
       </div>
       <footer>
-        <button className="primary" onClick={onStart}>Start</button>
+        <button className="primary" onClick={onStart}>{t("settings.start")}</button>
       </footer>
     </main>
   );

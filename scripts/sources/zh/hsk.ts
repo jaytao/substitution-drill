@@ -1,7 +1,7 @@
 // Official HSK 2.0 word lists (2012 edition, from glxxyz/hskhsk.com, MIT), downloaded once into .cache/.
 // Used at writing time only, to set and check the levels in words.tsv; the site never loads them.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { root } from "./load.ts";
+import { root } from "../../paths.ts";
 
 const BASE = "https://raw.githubusercontent.com/glxxyz/hskhsk.com/main/cidian/data/HSK%20Official%20With%20Definitions%202012%20L";
 const cache = new URL(".cache/hsk/", root);

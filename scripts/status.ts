@@ -2,10 +2,9 @@
 // and which structure each level needs next: npm run status
 import { DIFFICULTIES, type Difficulty } from "../src/drills.ts";
 import { nextStructure, structureMix } from "../src/data/limits.ts";
-import { load } from "./load.ts";
+import { language, load } from "./load.ts";
 
-const { drills, words } = load();
-const maxLevel = Math.max(...drills.map((d) => d.level));
+const { drills, words, maxLevel } = load();
 const percent = (n: number) => `${Math.round(n * 100)}%`;
 
 console.log(`${drills.length} drills, ${words.length} words, ${drills.filter((d) => d.source).length} from Tatoeba.`);
@@ -18,7 +17,7 @@ for (let level = 1; level <= maxLevel + 1; level++) {
   ) as Record<Difficulty, number>;
   const total = DIFFICULTIES.reduce((sum, d) => sum + counts[d], 0);
   const cells = DIFFICULTIES.map((d) =>
-    `${counts[d]} (${total ? percent(counts[d] / total) : "-"}/${percent(structureMix(level)[d])})`.padEnd(18),
+    `${counts[d]} (${total ? percent(counts[d] / total) : "-"}/${percent(structureMix(language, level)[d])})`.padEnd(18),
   );
-  console.log(`HSK ${level}`.padEnd(18) + cells.join("") + nextStructure(level, counts));
+  console.log(language.levelLabel(level).padEnd(18) + cells.join("") + nextStructure(language, level, counts));
 }

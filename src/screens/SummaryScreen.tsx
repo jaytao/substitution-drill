@@ -1,5 +1,6 @@
 import { DIFFICULTIES, type Drill } from "../drills.ts";
 import { suggestDifficulty, type History, type Settings } from "../history.ts";
+import { useI18n } from "../i18n/index.tsx";
 
 interface Props {
   right: number;
@@ -13,6 +14,7 @@ interface Props {
 }
 
 export function SummaryScreen({ right, total, drill, history, settings, onStart, onExit }: Props) {
+  const { t } = useI18n();
   const { source } = drill;
   // Only suggest a structure when one is chosen; a mix is already a deliberate choice.
   const suggestion = settings.difficulties.length === 1 ? suggestDifficulty(history, drill) : undefined;
@@ -21,24 +23,25 @@ export function SummaryScreen({ right, total, drill, history, settings, onStart,
   return (
     <main>
       <div className="content summary">
-        <h1>{right} of {total}</h1>
-        <p>right the first time</p>
+        <h1>{t("summary.score", { right, total })}</h1>
+        <p>{t("summary.firstTime")}</p>
         {suggestion && (
           <button onClick={() => onStart({ ...settings, difficulties: [suggestion] })}>
-            {harder ? "Doing well. Try" : "Finding it hard? Try"} {suggestion} sentences
+            {t(harder ? "summary.harder" : "summary.easier", { structure: t(`structure.${suggestion}.inline`) })}
           </button>
         )}
         {source && (
           <p className="credit">
-            Based on{" "}
-            <a href={`https://tatoeba.org/en/sentences/show/${source.id}`}>a Tatoeba sentence</a> by{" "}
+            {t("summary.basedOn")}{" "}
+            <a href={`https://tatoeba.org/en/sentences/show/${source.id}`}>{t("summary.tatoebaSentence")}</a>{" "}
+            {t("summary.by")}{" "}
             {source.author}, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>
           </p>
         )}
       </div>
       <footer>
-        <button onClick={onExit}>Settings</button>
-        <button className="primary" onClick={() => onStart()}>Next drill</button>
+        <button onClick={onExit}>{t("summary.settings")}</button>
+        <button className="primary" onClick={() => onStart()}>{t("summary.next")}</button>
       </footer>
     </main>
   );

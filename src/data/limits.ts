@@ -1,7 +1,5 @@
 import { DIFFICULTIES, type Difficulty, type Drill } from "../drills.ts";
-
-/** At most this many of a drill's cues may come from levels below the drill's own (HSK 2 and up). */
-export const MAX_BELOW_LEVEL = 4;
+import type { TargetLanguage } from "../languages/types.ts";
 
 /**
  * How many drills may use the same cue word. The limits grow with the bank, so a cue can appear
@@ -23,22 +21,13 @@ export function cueUses(drills: Drill[]) {
   return uses;
 }
 
-/**
- * The share of each level's drills to aim for in each structure. Higher levels lean towards
- * complex sentences and taper off simple ones. Levels past the table use its last row.
- */
-const STRUCTURE_MIX: Record<Difficulty, number>[] = [
-  { simple: 0.4, medium: 0.4, complex: 0.2 },
-  { simple: 0.3, medium: 0.4, complex: 0.3 },
-  { simple: 0.2, medium: 0.4, complex: 0.4 },
-  { simple: 0.15, medium: 0.35, complex: 0.5 },
-  { simple: 0.1, medium: 0.3, complex: 0.6 },
-];
-export const structureMix = (level: number) => STRUCTURE_MIX[Math.min(level, STRUCTURE_MIX.length) - 1];
+/** A level's target share of drills in each structure. Levels past the language's table use its last row. */
+export const structureMix = (language: TargetLanguage, level: number) =>
+  language.structureMix[Math.min(level, language.structureMix.length) - 1];
 
 /** The structure that a level's next drill should use, to move towards its mix. */
-export function nextStructure(level: number, counts: Record<Difficulty, number>): Difficulty {
+export function nextStructure(language: TargetLanguage, level: number, counts: Record<Difficulty, number>): Difficulty {
   const total = DIFFICULTIES.reduce((sum, d) => sum + counts[d], 0) + 1;
-  const mix = structureMix(level);
+  const mix = structureMix(language, level);
   return DIFFICULTIES.reduce((best, d) => (mix[d] * total - counts[d] > mix[best] * total - counts[best] ? d : best));
 }

@@ -1,9 +1,12 @@
 import { expect, it, vi } from "vitest";
-import { drills } from "./data/index.ts";
+import { courses } from "./data/index.ts";
 import { chooseDrill } from "./drill.ts";
 import {
-  emptyHistory, loadSettings, recordDrill, recordScore, recordWord, suggestDifficulty,
+  emptyHistory, historyKey, loadHistory, loadSettings, recordDrill, recordScore, recordWord, saveHistory,
+  suggestDifficulty,
 } from "./history.ts";
+
+const { drills } = courses.zh;
 
 it("shows every drill before repeating, then never the same one twice in a row", () => {
   const total = drills.filter((d) => d.difficulty === "simple" && d.level === 3).length;
@@ -59,15 +62,50 @@ it("mixes the chosen levels and structures, and nothing else", () => {
   expect(seen.size).toBe(4);
 });
 
-it("keeps settings saved when only one level and structure could be chosen", () => {
-  const saved = JSON.stringify({ level: 3, difficulty: "medium", pinyin: false });
-  vi.stubGlobal("localStorage", { getItem: () => saved });
-  const settings = loadSettings("drill-settings");
-  vi.unstubAllGlobals();
-  expect(settings.levels).toEqual([3]);
-  expect(settings.difficulties).toEqual(["medium"]);
-  expect(settings.pinyin).toBe(false);
-  expect(settings).not.toHaveProperty("level");
+/** Runs `run` with localStorage holding `stored`, and returns what's in it afterwards. */
+function withStorage<T>(stored: Record<string, string>, run: () => T) {
+  const items = new Map(Object.entries(stored));
+  vi.stubGlobal("localStorage", {
+    getItem: (key: string) => items.get(key) ?? null,
+    setItem: (key: string, value: string) => items.set(key, value),
+    removeItem: (key: string) => items.delete(key),
+  });
+  try {
+    return { result: run(), items };
+  } finally {
+    vi.unstubAllGlobals();
+  }
+}
+
+it("carries over settings saved before there was a choice of languages", () => {
+  const old = { level: 3, difficulty: "medium", pinyin: false, cueLanguage: "chinese" };
+  const { result } = withStorage({ "drill-settings": JSON.stringify(old) }, () => loadSettings("drill-settings"));
+  expect(result).toMatchObject({
+    target: "zh", base: "en", levels: [3], difficulties: ["medium"], reading: false, cueLanguage: "target",
+  });
+  for (const gone of ["level", "difficulty", "pinyin"]) expect(result).not.toHaveProperty(gone);
+
+  const english = withStorage({ "drill-settings": JSON.stringify({ cueLanguage: "english" }) }, () =>
+    loadSettings("drill-settings"));
+  expect(english.result.cueLanguage).toBe("base");
+});
+
+it("falls back to a language the site has", () => {
+  const saved = JSON.stringify({ target: "xx", base: "yy" });
+  const { result } = withStorage({ "drill-settings": saved }, () => loadSettings("drill-settings", ["fr-FR"]));
+  expect(result).toMatchObject({ target: "zh", base: "en" });
+});
+
+it("moves Chinese history saved under the old key", () => {
+  const old = recordDrill(emptyHistory(), "我想喝茶。");
+  const { result, items } = withStorage({ "drill-history": JSON.stringify(old) }, () => {
+    const history = loadHistory("zh");
+    saveHistory("zh", history);
+    return history;
+  });
+  expect(result.lastUsed["我想喝茶。"]).toBe(1);
+  expect(JSON.parse(items.get(historyKey("zh"))!).lastUsed["我想喝茶。"]).toBe(1);
+  expect(items.has("drill-history")).toBe(false);
 });
 
 it("suggests harder or easier sentences after three drills", () => {
