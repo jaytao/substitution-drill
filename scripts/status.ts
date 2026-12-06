@@ -1,7 +1,7 @@
-// Shows how many drills each setting has, against each level's target mix of structures,
-// and which structure each level needs next: npm run status
+// Shows how many drills each level has. Levels split by structure show each structure against
+// the level's target mix, and which one it needs next: npm run status
 import { DIFFICULTIES, type Difficulty } from "../src/drills.ts";
-import { nextStructure, structureMix } from "../src/data/limits.ts";
+import { isStructured, nextStructure, structureMix } from "../src/data/limits.ts";
 import { language, load } from "./load.ts";
 
 const { drills, words, maxLevel } = load();
@@ -12,6 +12,11 @@ console.log("Each cell shows drills, then this level's share and its target shar
 console.log(["", ...DIFFICULTIES, "next"].map((s) => s.padEnd(18)).join(""));
 // One row past the highest level, so a new level shows what to start with.
 for (let level = 1; level <= maxLevel + 1; level++) {
+  const label = language.levelLabel(level).padEnd(18);
+  if (!isStructured(language, level)) {
+    console.log(`${label}${drills.filter((x) => x.level === level).length} drills, structures mixed`);
+    continue;
+  }
   const counts = Object.fromEntries(
     DIFFICULTIES.map((d) => [d, drills.filter((x) => x.level === level && x.difficulty === d).length]),
   ) as Record<Difficulty, number>;
@@ -19,5 +24,5 @@ for (let level = 1; level <= maxLevel + 1; level++) {
   const cells = DIFFICULTIES.map((d) =>
     `${counts[d]} (${total ? percent(counts[d] / total) : "-"}/${percent(structureMix(language, level)[d])})`.padEnd(18),
   );
-  console.log(language.levelLabel(level).padEnd(18) + cells.join("") + nextStructure(language, level, counts));
+  console.log(label + cells.join("") + nextStructure(language, level, counts));
 }

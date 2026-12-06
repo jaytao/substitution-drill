@@ -50,16 +50,19 @@ export function SettingsScreen({ settings, courses, onChange, onStart }: Props) 
             hint: i ? t("settings.levelsBelow") : undefined,
           }))}
         />
-        <MultiChoice
-          label={t("settings.structure")}
-          values={settings.difficulties}
-          onChange={(difficulties) => onChange({ ...settings, difficulties })}
-          options={DIFFICULTIES.map((d) => ({
-            value: d,
-            label: t(`structure.${d}`),
-            hint: language.structureHints[base]?.[d],
-          }))}
-        />
+        {/* Only the first levels split drills by structure; later ones mix them all. */}
+        {settings.levels.some((l) => l <= language.structuredLevels) && (
+          <MultiChoice
+            label={t("settings.structure")}
+            values={settings.difficulties}
+            onChange={(difficulties) => onChange({ ...settings, difficulties })}
+            options={DIFFICULTIES.map((d) => ({
+              value: d,
+              label: t(`structure.${d}`),
+              hint: language.structureHints[base]?.[d],
+            }))}
+          />
+        )}
         <Choice
           label={t("settings.cueLanguage")}
           value={settings.cueLanguage}

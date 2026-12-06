@@ -1,5 +1,5 @@
 // Fills in missing words and checks readings and levels against the target language's sources
-// (for Chinese: CC-CEDICT and the HSK 2.0 lists).
+// (for Chinese: CC-CEDICT and the HSK 3.0 syllabus).
 //   npm run words              list words the drills use that words.tsv lacks, with drafts
 //   npm run words -- --add     add those drafts to words.tsv, with TODO in each gloss to finish
 //   npm run words -- --verify  list words whose reading doesn't match the dictionary

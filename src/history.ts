@@ -8,7 +8,7 @@ export interface Settings {
   base: BaseCode;
   /** Levels to draw drills from; at least one. */
   levels: number[];
-  /** Sentence structures to draw drills from; at least one. */
+  /** Sentence structures to draw drills from, at levels that split by structure; at least one. */
   difficulties: Difficulty[];
   /** Whether cues are glosses in the base language, or words in the target language. */
   cueLanguage: "base" | "target";
@@ -62,10 +62,10 @@ export function recordDrill(history: History, id: string): History {
 /** Scores are kept per level and structure, those of the drill just done. */
 interface Setting {
   level: number;
-  difficulty: Difficulty;
+  difficulty?: Difficulty;
 }
 
-const scoreKey = (s: Setting) => `${s.level}-${s.difficulty}`;
+const scoreKey = (s: Setting) => (s.difficulty ? `${s.level}-${s.difficulty}` : `${s.level}`);
 
 export function recordScore(history: History, setting: Setting, score: number): History {
   const key = scoreKey(setting);
@@ -76,7 +76,7 @@ export function recordScore(history: History, setting: Setting, score: number): 
 /** Suggests another sentence structure after three clearly easy or hard drills. */
 export function suggestDifficulty(history: History, setting: Setting): Difficulty | undefined {
   const recent = history.scores[scoreKey(setting)] ?? [];
-  if (recent.length < 3) return undefined;
+  if (!setting.difficulty || recent.length < 3) return undefined;
   const average = recent.reduce((a, b) => a + b, 0) / recent.length;
   const index = DIFFICULTIES.indexOf(setting.difficulty);
   if (average >= 0.9) return DIFFICULTIES[index + 1];

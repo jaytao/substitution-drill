@@ -7,6 +7,7 @@
 // new cue whose official level is above the drill's is.
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { joinWords, parseDrills, type Drill } from "../src/drills.ts";
+import { maxBelowLevel } from "../src/data/limits.ts";
 import { checks, warnings } from "../src/data/rules.ts";
 import { args, drillsFile, language, load, root, sources } from "./load.ts";
 
@@ -20,7 +21,7 @@ if (!existsSync(file)) {
 const draftText = readFileSync(file, "utf8");
 const draft = parseDrills(draftText, language);
 if (!draft.length) {
-  console.error(`${file} has no drills. Each one starts with a heading like "# 4 medium 123456 author".`);
+  console.error(`${file} has no drills. Each one starts with a heading like "# 4 123456 author", or "# 2 medium 123456 author" at a level split by structure.`);
   process.exit(1);
 }
 
@@ -55,8 +56,8 @@ for (const d of draft) {
   for (const w of d.steps.flatMap((s) => [s.before.words, s.after.words]).flat()) {
     if (!language.punctuation.includes(w) && !data.dictionary.has(w)) newWords.add(w);
   }
-  const flag = d.level > 1 && below.length > language.maxBelowLevel ? " ✗" : "";
-  console.log(`${d.level} ${d.difficulty.padEnd(7)} ${start(d)}`);
+  const flag = d.level > 1 && below.length > maxBelowLevel(language, d.steps.length) ? " ✗" : "";
+  console.log(`${d.level} ${(d.difficulty ?? "").padEnd(7)} ${start(d)}`);
   console.log(`  at level: ${at.join(" ") || "-"}`);
   console.log(`  below: ${below.join(" ") || "-"}${flag}`);
   if (unknown.length) console.log(`  not in ${levels.name} lists, so judge their level: ${unknown.join(" ")}`);

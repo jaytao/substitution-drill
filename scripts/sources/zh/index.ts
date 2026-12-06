@@ -1,8 +1,8 @@
-// Chinese sources: CC-CEDICT for pinyin and glosses, the HSK 2.0 lists for levels, and Tatoeba's
+// Chinese sources: CC-CEDICT for pinyin and glosses, the HSK 3.0 syllabus (2025) for levels, and Tatoeba's
 // Mandarin sentences in simplified characters.
 import type { Sources } from "../types.ts";
 import { draft, fits, loadCedict } from "./cedict.ts";
-import { hskLevel, loadHsk } from "./hsk.ts";
+import { hskLevel, loadHskList } from "./hsk.ts";
 
 export const sources: Sources = {
   async dictionary() {
@@ -23,8 +23,9 @@ export const sources: Sources = {
   },
 
   async levels() {
-    const hsk = await loadHsk();
-    return { name: "HSK 2.0", level: (word) => hskLevel(word, hsk) };
+    const list = await loadHskList();
+    const hsk = new Map(list.map(({ word, level }) => [word, level]));
+    return { name: "HSK 3.0", level: (word) => hskLevel(word, hsk), list };
   },
 
   seeds: {

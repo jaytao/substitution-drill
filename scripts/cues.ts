@@ -1,6 +1,8 @@
 // Shows which words are used up, so new drills can avoid them: npm run cues -- [level] [structure]
+// The structure only applies at levels split by structure.
 import {
   cueUses,
+  isStructured,
   MAX_DRILLS_PER_WORD,
   MAX_DRILLS_PER_WORD_IN_LEVEL,
   maxDrillsPerCue,
@@ -14,7 +16,7 @@ import { args, language, load } from "./load.ts";
 const { drills, words } = load();
 const levels = new Map(words.map((w) => [w.word, w.level]));
 const level = Number(args[0] ?? 1);
-const setting = `${level} ${args[1] ?? "simple"}`;
+const setting = isStructured(language, level) ? `${level} ${args[1] ?? "simple"}` : `${level}`;
 
 const inSetting = drills.filter((d) => settingOf(d) === setting).length;
 const maxAll = maxDrillsPerCue(drills.length);

@@ -9,11 +9,11 @@ import {
 const { drills } = courses.zh;
 
 it("shows every drill before repeating, then never the same one twice in a row", () => {
-  const total = drills.filter((d) => d.difficulty === "simple" && d.level === 3).length;
+  const total = drills.filter((d) => d.difficulty === "simple" && d.level === 2).length;
   let history = emptyHistory();
   const order: string[] = [];
   for (let n = 0; n < total * 3; n++) {
-    const { id } = chooseDrill(drills, ["simple"], [3], history);
+    const { id } = chooseDrill(drills, ["simple"], [2], history);
     expect(id).not.toBe(order.at(-1));
     order.push(id);
     history = recordDrill(history, id);
@@ -53,13 +53,28 @@ it("mixes the chosen levels and structures, and nothing else", () => {
   const seen = new Set<string>();
   let history = emptyHistory();
   for (let n = 0; n < 60; n++) {
-    const drill = chooseDrill(drills, ["simple", "complex"], [3, 4], history);
-    expect([3, 4]).toContain(drill.level);
+    const drill = chooseDrill(drills, ["simple", "complex"], [1, 2], history);
+    expect([1, 2]).toContain(drill.level);
     expect(["simple", "complex"]).toContain(drill.difficulty);
     seen.add(`${drill.level} ${drill.difficulty}`);
     history = recordDrill(history, drill.id);
   }
   expect(seen.size).toBe(4);
+});
+
+it("draws every drill at a mixed level, whatever structures are chosen", () => {
+  const mixed = drills.filter((d) => d.level === 3);
+  expect(mixed.length).toBeGreaterThan(0);
+  expect(mixed.every((d) => d.difficulty === undefined)).toBe(true);
+  let history = emptyHistory();
+  const seen = new Set<string>();
+  for (let n = 0; n < mixed.length + 20; n++) {
+    const drill = chooseDrill(drills, ["simple"], [2, 3], history);
+    if (drill.level === 2) expect(drill.difficulty).toBe("simple");
+    else seen.add(drill.id);
+    history = recordDrill(history, drill.id);
+  }
+  expect(seen.size).toBe(mixed.length);
 });
 
 /** Runs `run` with localStorage holding `stored`, and returns what's in it afterwards. */
@@ -119,4 +134,9 @@ it("suggests harder or easier sentences after three drills", () => {
   expect(after(0.3, "medium")).toBe("simple");
   expect(after(0.7, "medium")).toBeUndefined();
   expect(after(0.3, "simple")).toBeUndefined();
+
+  // Mixed levels have no structure to suggest.
+  let history = emptyHistory();
+  for (let n = 0; n < 3; n++) history = recordScore(history, { level: 3 }, 1);
+  expect(suggestDifficulty(history, { level: 3 })).toBeUndefined();
 });

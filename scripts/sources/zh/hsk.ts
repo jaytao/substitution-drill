@@ -1,31 +1,50 @@
-// Official HSK 2.0 word lists (2012 edition, from glxxyz/hskhsk.com, MIT), downloaded once into .cache/.
-// Used at writing time only, to set and check the levels in words.tsv; the site never loads them.
+// The HSK 3.0 vocabulary from the November 2025 exam syllabus (《HSK考试大纲》, in effect from July 2026),
+// as transcribed by uranbekanarbaev/hsk-3.0-vocabulary-dataset, downloaded once into .cache/. Levels are
+// 1 to 6, and 7 for the combined 7–9 band. Used at writing time only, to set and check the levels in
+// words.tsv; the site never loads them, and the lists aren't redistributed.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { root } from "../../paths.ts";
 
-const BASE = "https://raw.githubusercontent.com/glxxyz/hskhsk.com/main/cidian/data/HSK%20Official%20With%20Definitions%202012%20L";
-const cache = new URL(".cache/hsk/", root);
+const BASE = "https://raw.githubusercontent.com/uranbekanarbaev/hsk-3.0-vocabulary-dataset/HEAD/data/by-level/";
+const FILES = ["1", "2", "3", "4", "5", "6", "7-9"];
+const cache = new URL(".cache/hsk3/", root);
 
-/** Suffixes the lists leave out but that phrases need, such as 们 in 你们. */
-const AFFIXES = new Map([["们", 1]]);
+// The syllabus's part-of-speech labels. A word with several, like 动、名, is filed under the first.
+const KINDS: Record<string, string> = {
+  名: "nouns", 动: "verbs", 形: "adjectives", 副: "adverbs", 量: "measure words", 代: "pronouns",
+  数: "numbers", 连: "conjunctions", 介: "prepositions", 助: "particles", 叹: "interjections",
+};
 
-/** Every HSK 2.0 word with its lowest level, 1 to 6. */
-export async function loadHsk() {
-  const levels = new Map(AFFIXES);
-  for (let level = 1; level <= 6; level++) {
-    const file = new URL(`${level}.txt`, cache);
+/** Every HSK 3.0 word at its lowest level, 1 to 7, with the kind of word it's listed as. */
+export async function loadHskList() {
+  const list: { word: string; level: number; kind: string }[] = [];
+  const seen = new Set<string>();
+  for (const [i, name] of FILES.entries()) {
+    const file = new URL(`hsk-${name}.csv`, cache);
     if (!existsSync(file)) {
-      const response = await fetch(`${BASE}${level}.txt`);
-      if (!response.ok) throw new Error(`HSK ${level} list download failed: ${response.status}`);
+      const response = await fetch(`${BASE}hsk-${name}.csv`);
+      if (!response.ok) throw new Error(`HSK ${name} list download failed: ${response.status}`);
       mkdirSync(cache, { recursive: true });
       writeFileSync(file, await response.text());
     }
-    for (const line of readFileSync(file, "utf8").split(/\r?\n/)) {
-      const word = line.split("\t")[0].replace(/^﻿/, "").trim();
-      if (word && !levels.has(word)) levels.set(word, level);
+    const [header, ...rows] = readFileSync(file, "utf8").replace(/^﻿/, "").split(/\r?\n/);
+    const columns = header.split(",");
+    const [hanzi, pos] = [columns.indexOf("hanzi"), columns.indexOf("part_of_speech")];
+    for (const row of rows) {
+      const fields = row.split(",");
+      const word = fields[hanzi]?.trim();
+      if (!word || seen.has(word)) continue;
+      seen.add(word);
+      const first = fields[pos]?.trim().match(/\p{Script=Han}/u)?.[0] ?? "";
+      list.push({ word, level: i + 1, kind: KINDS[first] ?? "other" });
     }
   }
-  return levels;
+  return list;
+}
+
+/** Every HSK 3.0 word with its lowest level, 1 to 7. */
+export async function loadHsk() {
+  return new Map((await loadHskList()).map(({ word, level }) => [word, level]));
 }
 
 /**

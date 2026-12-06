@@ -29,14 +29,8 @@
 1	医院	yīyuàn	hospital
 1	商店	shāngdiàn	store
 1	饭店	fàndiàn	restaurant
-1	火车站	huǒchēzhàn	train station
 1	北京	Běijīng	Beijing
-1	上海	Shànghǎi	Shanghai
-1	广州	Guǎngzhōu	Guangzhou
-1	西安	Xī'ān	Xi'an
-1	成都	Chéngdū	Chengdu
 1	南京	Nánjīng	Nanjing
-1	香港	Xiānggǎng	Hong Kong
 1	看书	kàn shū	read
 1	看电视	kàn diànshì	watch TV
 1	看电影	kàn diànyǐng	watch movies
@@ -80,7 +74,6 @@
 1	桌子上	zhuōzi shang	on the table
 1	椅子上	yǐzi shang	on the chair
 1	家里	jiā li	at home
-1	高	gāo	tall
 1	漂亮	piàoliang	beautiful
 1	高兴	gāoxìng	happy
 1	大	dà	big
@@ -127,7 +120,6 @@
 1	不好	bù hǎo	badly
 1	王老师	Wáng lǎoshī	Teacher Wang
 1	李老师	Lǐ lǎoshī	Teacher Li
-1	张医生	Zhāng yīshēng	Dr. Zhang
 1	小王	Xiǎo Wáng	Xiao Wang
 1	小李	Xiǎo Lǐ	Xiao Li
 1	小明	Xiǎo Míng	Xiao Ming
@@ -144,8 +136,6 @@
 1	苏州	Sūzhōu	Suzhou
 1	深圳	Shēnzhèn	Shenzhen
 1	重庆	Chóngqìng	Chongqing
-1	青岛	Qīngdǎo	Qingdao
-1	台北	Táiběi	Taipei
 1	东京	Dōngjīng	Tokyo
 1	纽约	Niǔyuē	New York
 1	伦敦	Lúndūn	London
@@ -189,8 +179,6 @@
 1	四十块钱	sìshí kuài qián	forty yuan
 1	六十块钱	liùshí kuài qián	sixty yuan
 1	八十块钱	bāshí kuài qián	eighty yuan
-1	桌子下面	zhuōzi xiàmiàn	under the table
-1	椅子下面	yǐzi xiàmiàn	under the chair
 1	下大雨	xià dà yǔ	it rains hard
 1	天气不好	tiānqì bù hǎo	the weather is bad
 1	个	gè	measure word for people and many objects
@@ -282,26 +270,20 @@
 1	不会	búhuì	won't
 1	怎么	zěnme	how
 1	在哪儿	zài nǎr	where
-1	好好	hǎohǎo	properly; well
 1	雨	yǔ	rain
 1	上学	shàngxué	go to school
 1	钱	qián	money
-1	每个人	měi ge rén	everyone
-1	每个学生	měi ge xuésheng	every student
 1	太	tài	too
 1	中国	Zhōngguó	China
 1	叫	jiào	call
 1	来中国	lái Zhōngguó	come to China
 1	北京人	Běijīngrén	from Beijing
 1	朋友	péngyou	friends
-1	出去	chūqù	go out
 1	那天	nàtiān	that day
 1	看医生	kàn yīshēng	see a doctor
 1	我们的	wǒmen de	our
 1	有点	yǒudiǎn	a little
 1	那只猫	nà zhī māo	that cat
-1	回来	huílai	come back
-1	写完	xiěwán	finish writing
 1	看到	kàndào	see
 1	听到	tīngdào	hear
 1	上	shàng	on; up; above
@@ -323,196 +305,251 @@
 1	菜	cài	food; vegetables; dish
 1	几	jǐ	a few; how many
 1	先生	xiānsheng	Mr.; gentleman
-1	小姐	xiǎojie	Miss; young lady
 1	上午	shàngwǔ	morning (before noon)
 1	八	bā	eight
 1	同学们	tóngxuémen	classmates
 1	朋友们	péngyoumen	friends
-2	哥哥	gēge	older brother
-2	姐姐	jiějie	older sister
-2	弟弟	dìdi	younger brother
-2	妹妹	mèimei	younger sister
+1	哥哥	gēge	older brother
+1	姐姐	jiějie	older sister
+1	弟弟	dìdi	younger brother
+1	妹妹	mèimei	younger sister
+1	牛奶	niúnǎi	milk
+1	鸡蛋	jīdàn	eggs
+1	公司	gōngsī	company
+1	唱歌	chàng gē	sing
+1	休息	xiūxi	rest
+1	上班	shàng bān	go to work
+1	上课	shàng kè	have class
+1	今天晚上	jīntiān wǎnshang	tonight
+1	明天早上	míngtiān zǎoshang	early tomorrow morning
+1	明天晚上	míngtiān wǎnshang	tomorrow night
+1	昨天晚上	zuótiān wǎnshang	last night
+1	去年	qùnián	last year
+1	今天早上	jīntiān zǎoshang	early this morning
+1	手机	shǒujī	cell phone
+1	房间里	fángjiān li	in the room
+1	忙	máng	busy
+1	贵	guì	expensive
+1	便宜	piányi	cheap
+1	新	xīn	new
+1	下雪	xià xuě	it snows
+1	一个小时	yí ge xiǎoshí	one hour
+1	两个小时	liǎng ge xiǎoshí	two hours
+1	一百块钱	yìbǎi kuài qián	one hundred yuan
+1	两百块钱	liǎngbǎi kuài qián	two hundred yuan
+1	非常好	fēicháng hǎo	extremely well
+1	热牛奶	rè niúnǎi	hot milk
+1	喝牛奶	hē niúnǎi	drink milk
+1	听歌	tīng gē	listen to songs
+1	玩手机	wán shǒujī	play on the phone
+1	玩电脑	wán diànnǎo	play on the computer
+1	星期六晚上	xīngqīliù wǎnshang	on Saturday night
+1	星期天早上	xīngqītiān zǎoshang	on Sunday morning
+1	昨天早上	zuótiān zǎoshang	early yesterday morning
+1	三个小时	sān ge xiǎoshí	three hours
+1	一百二十块钱	yìbǎi èrshí kuài qián	one hundred twenty yuan
+1	三百块钱	sānbǎi kuài qián	three hundred yuan
+1	车	chē	car
+1	车里	chē li	in the car
+1	下大雪	xià dà xuě	it snows hard
+1	件	jiàn	measure word for clothes and gifts
+1	块	kuài	measure word for pieces and watches
+1	给	gěi	to, for; to give
+1	时间	shíjiān	time
+1	觉得	juéde	to think, to feel
+1	还	hái	still, also
+1	要	yào	to need to, to want
+1	问	wèn	to ask
+1	非常	fēicháng	extremely
+1	房间	fángjiān	room
+1	对	duì	toward, about
+1	找到	zhǎodào	to find
+1	晚上	wǎnshang	in the evening; evening
+1	明年	míngnián	next year
+1	生病	shēng bìng	to get sick
+1	下班	xià bān	to get off work
+1	下课	xià kè	to get out of class
+1	找	zhǎo	to look for
+1	玩	wán	to play
+1	早上	zǎoshang	in the morning; early morning
+1	孩子	háizi	child; children
+1	大家	dàjiā	everyone
+1	好吃	hǎochī	tasty
+1	孩子们	háizimen	the children
+1	您	nín	you (polite)
+1	晚饭	wǎnfàn	dinner
+1	我姐姐	wǒ jiějie	my older sister
+1	吃早饭	chī zǎofàn	eat breakfast
+1	可以	kěyǐ	can; be able to
+1	知道	zhīdào	know
+1	病	bìng	ill
+1	我们公司	wǒmen gōngsī	our company
+1	她姐姐	tā jiějie	her older sister
+1	唱	chàng	sing
+1	也	yě	also; still
+1	吧	ba	(suggestion particle)
+1	雪	xuě	snow
+1	早一点	zǎo yìdiǎn	a bit earlier
+1	找工作	zhǎo gōngzuò	look for a job
+1	到	dào	arrive; get to
+1	一下	yíxià	(softens a verb)
+1	再	zài	then; again
+1	去不了	qù bu liǎo	can't go
+1	那件事	nà jiàn shì	that matter
+1	这个问题	zhège wèntí	this question
+1	问题	wèntí	question; problem
+1	正在	zhèngzài	(in the middle of)
+1	起床	qǐchuáng	get up
+1	早	zǎo	early; morning
+1	晚	wǎn	late; evening
+1	穿	chuān	to wear
+1	男朋友	nánpéngyou	boyfriend
+1	女朋友	nǚpéngyou	girlfriend
+1	面包	miànbāo	bread
+1	包子	bāozi	steamed buns
+1	饺子	jiǎozi	dumplings
+1	超市	chāoshì	supermarket
+1	好看	hǎokàn	nice-looking
+1	半个小时	bàn ge xiǎoshí	half an hour
+1	半年	bàn nián	half a year
+1	七点半	qī diǎn bàn	seven thirty
+1	八点半	bā diǎn bàn	eight thirty
+1	面包店	miànbāo diàn	bakery
+1	汉字	Hànzì	Chinese characters
+1	吃面包	chī miànbāo	eat bread
+1	后天上午	hòutiān shàngwǔ	in the morning the day after tomorrow
+1	前天晚上	qiántiān wǎnshang	the night before last
+1	六点半	liù diǎn bàn	six thirty
+1	九点半	jiǔ diǎn bàn	nine thirty
+1	十点半	shí diǎn bàn	ten thirty
+1	一个半小时	yí ge bàn xiǎoshí	an hour and a half
+1	半个月	bàn ge yuè	half a month
+1	后天早上	hòutiān zǎoshang	early in the morning the day after tomorrow
+1	后天下午	hòutiān xiàwǔ	in the afternoon the day after tomorrow
+1	后天晚上	hòutiān wǎnshang	in the evening the day after tomorrow
+1	两个半小时	liǎng ge bàn xiǎoshí	two and a half hours
+1	超市里	chāoshì li	in the supermarket
+1	回国	huíguó	go back to one's country
+1	半个月前	bàn ge yuè qián	half a month ago
+1	国外	guówài	abroad
+1	只	zhǐ	only
+1	上海	Shànghǎi	Shanghai
+1	张医生	Zhāng yīshēng	Dr. Zhang
+1	台北	Táiběi	Taipei
+1	西安	Xī'ān	Xi'an
+1	广州	Guǎngzhōu	Guangzhou
+1	成都	Chéngdū	Chengdu
+1	青岛	Qīngdǎo	Qingdao
+1	香港	Xiānggǎng	Hong Kong
+1	读	dú	read
+1	下	xià	down
+1	睡	shuì	sleep
+1	我家	wǒ jiā	my home
+1	有点儿	yǒudiǎnr	a little
+1	话	huà	words; speech
+1	前	qián	front; ahead
+1	名字	míngzi	name
+1	说话	shuōhuà	talk
+1	电话	diànhuà	phone
+1	好听	hǎotīng	lovely (to hear)
+1	边	biān	side
+1	年	nián	year
+1	少	shǎo	little; few
+1	歌	gē	song
+1	课	kè	class; course
+1	学到	xuédào	to learn
+1	天	tiān	day
+1	人们	rénmen	people
+1	不少	bùshǎo	quite a few
+1	点儿	diǎnr	a bit
+1	这些	zhèxiē	these
+1	中文	Zhōngwén	Chinese
+2	火车站	huǒchēzhàn	train station
+2	高	gāo	tall
+2	桌子下面	zhuōzi xiàmiàn	under the table
+2	椅子下面	yǐzi xiàmiàn	under the chair
+2	每个人	měi ge rén	everyone
+2	每个学生	měi ge xuésheng	every student
+2	出去	chūqù	go out
+2	回来	huílai	come back
+2	写完	xiěwán	finish writing
 2	我丈夫	wǒ zhàngfu	my husband
 2	我妻子	wǒ qīzi	my wife
-2	服务员	fúwùyuán	server
-2	牛奶	niúnǎi	milk
 2	咖啡	kāfēi	coffee
 2	热咖啡	rè kāfēi	hot coffee
 2	面条	miàntiáo	noodles
-2	鸡蛋	jīdàn	eggs
-2	羊肉	yángròu	lamb
-2	牛肉	niúròu	beef
-2	鸡肉	jīròu	chicken
-2	西瓜	xīguā	watermelon
 2	鱼	yú	fish
 2	机场	jīchǎng	airport
-2	公司	gōngsī	company
 2	教室	jiàoshì	classroom
-2	宾馆	bīnguǎn	hotel
 2	跑步	pǎo bù	run
 2	游泳	yóu yǒng	swim
-2	唱歌	chàng gē	sing
 2	跳舞	tiào wǔ	dance
 2	打篮球	dǎ lánqiú	play basketball
 2	踢足球	tī zúqiú	play soccer
 2	旅游	lǚyóu	travel
 2	运动	yùndòng	exercise
-2	休息	xiūxi	rest
 2	洗衣服	xǐ yīfu	do laundry
-2	看报纸	kàn bàozhǐ	read the newspaper
 2	等朋友	děng péngyou	wait for a friend
-2	上班	shàng bān	go to work
-2	上课	shàng kè	have class
 2	准备考试	zhǔnbèi kǎoshì	prepare for an exam
-2	今天晚上	jīntiān wǎnshang	tonight
-2	明天早上	míngtiān zǎoshang	early tomorrow morning
-2	明天晚上	míngtiān wǎnshang	tomorrow night
-2	昨天晚上	zuótiān wǎnshang	last night
-2	去年	qùnián	last year
-2	今天早上	jīntiān zǎoshang	early this morning
-2	手机	shǒujī	cell phone
 2	手表	shǒubiǎo	watch
-2	铅笔	qiānbǐ	pencil
-2	报纸	bàozhǐ	newspaper
 2	药	yào	medicine
 2	票	piào	ticket
 2	门旁边	mén pángbiān	next to the door
 2	电脑旁边	diànnǎo pángbiān	next to the computer
-2	房间里	fángjiān li	in the room
 2	教室里	jiàoshì li	in the classroom
-2	忙	máng	busy
 2	累	lèi	tired
 2	快乐	kuàilè	joyful
-2	贵	guì	expensive
-2	便宜	piányi	cheap
-2	新	xīn	new
 2	远	yuǎn	far away
 2	有意思	yǒu yìsi	interesting
-2	下雪	xià xuě	it snows
 2	阴天	yīntiān	it's cloudy
-2	坐公共汽车	zuò gōnggòng qìchē	by bus
 2	走路	zǒu lù	on foot
-2	一个小时	yí ge xiǎoshí	one hour
-2	两个小时	liǎng ge xiǎoshí	two hours
-2	一百块钱	yìbǎi kuài qián	one hundred yuan
-2	两百块钱	liǎngbǎi kuài qián	two hundred yuan
 2	很快	hěn kuài	very fast
 2	很慢	hěn màn	very slowly
-2	非常好	fēicháng hǎo	extremely well
-2	热牛奶	rè niúnǎi	hot milk
-2	牛肉面	niúròu miàn	beef noodles
 2	鸡蛋面	jīdàn miàn	egg noodles
 2	做面条	zuò miàntiáo	make noodles
 2	喝咖啡	hē kāfēi	drink coffee
-2	喝牛奶	hē niúnǎi	drink milk
-2	听歌	tīng gē	listen to songs
-2	玩手机	wán shǒujī	play on the phone
-2	玩电脑	wán diànnǎo	play on the computer
-2	星期六晚上	xīngqīliù wǎnshang	on Saturday night
-2	星期天早上	xīngqītiān zǎoshang	on Sunday morning
-2	昨天早上	zuótiān zǎoshang	early yesterday morning
-2	三个小时	sān ge xiǎoshí	three hours
-2	一百二十块钱	yìbǎi èrshí kuài qián	one hundred twenty yuan
-2	三百块钱	sānbǎi kuài qián	three hundred yuan
-2	车	chē	car
-2	车里	chē li	in the car
 2	电视旁边	diànshì pángbiān	next to the TV
-2	下大雪	xià dà xuě	it snows hard
-2	张	zhāng	measure word for flat things
-2	件	jiàn	measure word for clothes and gifts
-2	块	kuài	measure word for pieces and watches
 2	比	bǐ	than, compared with
 2	开始	kāishǐ	to start
-2	给	gěi	to, for; to give
-2	时间	shíjiān	time
-2	觉得	juéde	to think, to feel
 2	得	de	links a verb to how it is done
 2	因为	yīnwèi	because
 2	所以	suǒyǐ	so, therefore
 2	虽然	suīrán	although
 2	但是	dànshì	but
-2	还	hái	still, also
-2	要	yào	to need to, to want
 2	就	jiù	then, right away
-2	问	wèn	to ask
 2	每天	měi tiān	every day
-2	非常	fēicháng	extremely
-2	房间	fángjiān	room
-2	公共汽车	gōnggòng qìchē	bus
 2	快	kuài	fast
 2	慢	màn	slow
-2	对	duì	toward, about
-2	找到	zhǎodào	to find
-2	房子	fángzi	house
 2	考试	kǎoshì	exam
 2	一起	yìqǐ	together
-2	晚上	wǎnshang	in the evening; evening
 2	最	zuì	most
-2	明年	míngnián	next year
-2	生病	shēng bìng	to get sick
 2	走	zǒu	to leave; to walk
-2	下班	xià bān	to get off work
-2	下课	xià kè	to get out of class
-2	找	zhǎo	to look for
-2	玩	wán	to play
-2	以前	yǐqián	in the past; before
-2	常	cháng	often
-2	早上	zǎoshang	in the morning; early morning
-2	孩子	háizi	child; children
 2	不错	búcuò	pretty good; quite well
-2	大家	dàjiā	everyone
-2	别人	biérén	other people
 2	长	cháng	long
 2	洗	xǐ	to wash
 2	等	děng	to wait
 2	汉语考试	Hànyǔ kǎoshì	Chinese exam
-2	好吃	hǎochī	tasty
-2	孩子们	háizimen	the children
 2	读懂	dúdǒng	read and understand
-2	您	nín	you (polite)
 2	过	guo	(marks past experience)
-2	晚饭	wǎnfàn	dinner
-2	回答	huídá	answer
 2	进	jìn	enter
 2	看懂	kàndǒng	understand (reading or watching)
 2	听懂	tīngdǒng	understand (listening)
 2	他妻子	tā qīzi	his wife
-2	我姐姐	wǒ jiějie	my older sister
-2	吃早饭	chī zǎofàn	eat breakfast
 2	出门	chūmén	go out
 2	再过	zài guò	in (time) more
-2	可以	kěyǐ	can; be able to
-2	知道	zhīdào	know
-2	病	bìng	ill
 2	没想到	méixiǎngdào	didn't expect
 2	拿到	nádào	get
-2	我们公司	wǒmen gōngsī	our company
-2	她姐姐	tā jiějie	her older sister
 2	她丈夫	tā zhàngfu	her husband
 2	让	ràng	let; make
-2	唱	chàng	sing
 2	送	sòng	see off
-2	也	yě	also; still
 2	帮	bāng	help
-2	吧	ba	(suggestion particle)
 2	准备	zhǔnbèi	prepare
 2	已经	yǐjīng	already
-2	雪	xuě	snow
 2	快一点	kuài yìdiǎn	hurry up
-2	早一点	zǎo yìdiǎn	a bit earlier
 2	出错	chūcuò	make mistakes
-2	找工作	zhǎo gōngzuò	look for a job
-2	到	dào	arrive; get to
-2	一下	yíxià	(softens a verb)
-2	有空	yǒu kòng	be free
-2	再	zài	then; again
-2	去不了	qù bu liǎo	can't go
 2	太远	tài yuǎn	too far
 2	吃完	chīwán	finish eating
 2	外面	wàimiàn	out; outside
-2	宾馆里	bīnguǎn li	in the hotel
-2	那件事	nà jiàn shì	that matter
-2	这个问题	zhège wèntí	this question
 2	别	bié	don't
 2	卖完	màiwán	sold out
 2	穿坏	chuān huài	wear out
@@ -520,32 +557,128 @@
 2	路上	lùshang	on the way
 2	跑	pǎo	run
 2	饭馆	fànguǎn	restaurant
-2	问题	wèntí	question; problem
 2	完	wán	finish
 2	打	dǎ	play (ball games); hit
 2	篮球	lánqiú	basketball
 2	踢	tī	kick; play (football)
 2	足球	zúqiú	football; soccer
-2	正在	zhèngzài	(in the middle of)
-2	起床	qǐchuáng	get up
 2	手	shǒu	hands; hand
 2	晴	qíng	clear up; sunny
 2	为什么	wèishénme	why
 2	眼睛	yǎnjing	eyes; eye
 2	从	cóng	from
-2	早	zǎo	early; morning
-2	晚	wǎn	late; evening
 2	次	cì	time (occurrence)
-2	帮助	bāngzhù	to help
 2	门	mén	door
 2	旁边	pángbiān	beside; next to
-2	穿	chuān	to wear
-2	男朋友	nánpéngyou	boyfriend
 2	事情	shìqing	matter; thing
 2	妻子	qīzi	wife
-2	女朋友	nǚpéngyou	girlfriend
-3	爷爷	yéye	grandpa
-3	奶奶	nǎinai	grandma
+2	爷爷	yéye	grandpa
+2	奶奶	nǎinai	grandma
+2	绿茶	lǜchá	green tea
+2	红茶	hóngchá	black tea
+2	咖啡馆	kāfēiguǎn	café
+2	地铁站	dìtiězhàn	subway station
+2	上网	shàng wǎng	go online
+2	画画	huà huà	draw
+2	裤子	kùzi	pair of pants
+2	书包	shūbāo	backpack
+2	书包里	shūbāo li	in the backpack
+2	床上	chuáng shang	on the bed
+2	不舒服	bù shūfu	unwell
+2	舒服	shūfu	comfortable
+2	坐地铁	zuò dìtiě	by subway
+2	洗手间	xǐshǒujiān	restroom
+2	包饺子	bāo jiǎozi	make dumplings
+2	床	chuáng	bed
+2	床下面	chuáng xiàmiàn	under the bed
+2	门后面	mén hòumiàn	behind the door
+2	条	tiáo	measure word for long things, pants and skirts
+2	拿走	názǒu	to take away
+2	地铁	dìtiě	subway
+2	小时候	xiǎoshíhou	as a child
+2	经常	jīngcháng	often
+2	记得	jìde	remember
+2	帮忙	bāngmáng	help
+2	位	wèi	(polite measure word for people)
+2	网上	wǎngshàng	online
+2	我爷爷	wǒ yéye	my grandpa
+2	跟	gēn	with; to
+2	打开	dǎkāi	open
+2	见过面	jiànguo miàn	have met
+2	还是	háishi	still
+2	我奶奶	wǒ nǎinai	my grandma
+2	教	jiāo	teach
+2	这样	zhèyàng	this way
+2	他奶奶	tā nǎinai	his grandma
+2	忘	wàng	forget
+2	楼上	lóushàng	upstairs
+2	楼下	lóuxià	downstairs
+2	花	huā	flowers; flower
+2	拿	ná	take; hold
+2	头疼	tóuténg	have a headache
+2	疼	téng	hurt; sore
+2	鸟	niǎo	birds; bird
+2	坏	huài	go bad; bad
+2	画	huà	to draw; a painting
+2	从来不	cónglái bù	never
+2	这个条件	zhège tiáojiàn	these terms
+2	睡不着	shuì bu zháo	can't fall asleep
+2	坐公共汽车	zuò gōnggòng qìchē	by bus
+2	公共汽车	gōnggòng qìchē	bus
+2	有空	yǒu kòng	be free
+2	地	dì	ground; floor
+2	到站	dàozhàn	arrive at the station
+2	希望	xīwàng	hope
+2	开学	kāixué	school starts
+2	出国	chūguó	go abroad
+2	自己	zìjǐ	oneself
+2	着	zhe	(ongoing action)
+2	过去	guòqu	in the past; pass
+2	路	lù	road
+2	酒店	jiǔdiàn	hotel
+2	近	jìn	close; near
+2	男孩儿	nánháir	boy
+2	女孩儿	nǚháir	girl
+2	药店	yàodiàn	pharmacy
+2	商场	shāngchǎng	shopping mall
+2	丈夫	zhàngfu	husband
+2	门口	ménkǒu	door; entrance
+2	笑	xiào	smile; laugh
+2	离	lí	(distance) from
+2	车站	chēzhàn	station
+2	头	tóu	head
+2	小孩儿	xiǎoháir	child
+2	往	wǎng	towards
+2	站	zhàn	stand
+2	红色	hóngsè	red
+2	名	míng	measure word for people; name
+2	告诉	gàosu	to tell
+2	每	měi	every
+2	意思	yìsi	meaning
+2	忘了	wàng le	forgot
+2	词	cí	word
+2	爱好	àihào	hobby
+2	介绍	jièshào	to introduce; to tell about
+2	班	bān	class
+2	钱包	qiánbāo	wallet
+3	服务员	fúwùyuán	server
+3	羊肉	yángròu	lamb
+3	牛肉	niúròu	beef
+3	鸡肉	jīròu	chicken
+3	西瓜	xīguā	watermelon
+3	宾馆	bīnguǎn	hotel
+3	看报纸	kàn bàozhǐ	read the newspaper
+3	铅笔	qiānbǐ	pencil
+3	报纸	bàozhǐ	newspaper
+3	牛肉面	niúròu miàn	beef noodles
+3	张	zhāng	measure word for flat things
+3	房子	fángzi	house
+3	以前	yǐqián	in the past; before
+3	常	cháng	often
+3	别人	biérén	other people
+3	回答	huídá	answer
+3	宾馆里	bīnguǎn li	in the hotel
+3	帮助	bāngzhù	to help
 3	叔叔	shūshu	uncle
 3	阿姨	āyí	aunt
 3	我同事	wǒ tóngshì	my coworker
@@ -558,35 +691,22 @@
 3	数学老师	shùxué lǎoshī	math teacher
 3	音乐老师	yīnyuè lǎoshī	music teacher
 3	体育老师	tǐyù lǎoshī	gym teacher
-3	果汁	guǒzhī	juice
 3	啤酒	píjiǔ	beer
 3	饮料	yǐnliào	a soft drink
-3	苹果汁	píngguǒ zhī	apple juice
-3	绿茶	lǜchá	green tea
-3	红茶	hóngchá	black tea
 3	蛋糕	dàngāo	cake
-3	面包	miànbāo	bread
 3	香蕉	xiāngjiāo	bananas
-3	葡萄	pútao	grapes
-3	包子	bāozi	steamed buns
-3	饺子	jiǎozi	dumplings
 3	糖	táng	candy
 3	公园	gōngyuán	park
 3	图书馆	túshūguǎn	library
-3	超市	chāoshì	supermarket
 3	银行	yínháng	bank
 3	办公室	bàngōngshì	office
-3	咖啡馆	kāfēiguǎn	café
-3	地铁站	dìtiězhàn	subway station
 3	动物园	dòngwùyuán	zoo
 3	体育馆	tǐyùguǎn	gym
 3	听音乐	tīng yīnyuè	listen to music
-3	上网	shàng wǎng	go online
 3	爬山	pá shān	climb mountains
 3	锻炼	duànliàn	work out
 3	骑马	qí mǎ	ride horses
 3	骑自行车	qí zìxíngchē	ride a bike
-3	画画	huà huà	draw
 3	照相	zhào xiàng	take photos
 3	玩游戏	wán yóuxì	play games
 3	聊天	liáo tiān	chat
@@ -600,8 +720,6 @@
 3	后天	hòutiān	the day after tomorrow
 3	上个周末	shàng ge zhōumò	last weekend
 3	前天	qiántiān	the day before yesterday
-3	帽子	màozi	hat
-3	裤子	kùzi	pair of pants
 3	裙子	qúnzi	skirt
 3	衬衫	chènshān	shirt
 3	词典	cídiǎn	dictionary
@@ -610,7 +728,6 @@
 3	笔记本	bǐjìběn	notebook
 3	地图	dìtú	map
 3	鞋	xié	pair of shoes
-3	眼镜	yǎnjìng	pair of glasses
 3	冰箱	bīngxiāng	refrigerator
 3	空调	kōngtiáo	air conditioner
 3	自行车	zìxíngchē	bicycle
@@ -619,11 +736,8 @@
 3	照片	zhàopiàn	photo
 3	作业	zuòyè	homework
 3	礼物	lǐwù	gift
-3	书包	shūbāo	backpack
-3	书包里	shūbāo li	in the backpack
 3	行李箱里	xínglixiāng li	in the suitcase
 3	办公室里	bàngōngshì li	in the office
-3	床上	chuáng shang	on the bed
 3	聪明	cōngming	smart
 3	年轻	niánqīng	young
 3	矮	ǎi	short
@@ -638,9 +752,7 @@
 3	难过	nánguò	sad
 3	生气	shēngqì	angry
 3	着急	zháojí	anxious
-3	不舒服	bù shūfu	unwell
 3	旧	jiù	old
-3	好看	hǎokàn	nice-looking
 3	干净	gānjìng	clean
 3	奇怪	qíguài	strange
 3	特别	tèbié	special
@@ -650,43 +762,28 @@
 3	容易	róngyì	easy
 3	简单	jiǎndān	simple
 3	重要	zhòngyào	important
-3	舒服	shūfu	comfortable
 3	刮风	guā fēng	it's windy
-3	坐地铁	zuò dìtiě	by subway
 3	骑车	qí chē	by bike
 3	历史	lìshǐ	history
 3	数学	shùxué	math
 3	音乐	yīnyuè	music
 3	体育	tǐyù	sports
 3	中国文化	Zhōngguó wénhuà	Chinese culture
-3	半个小时	bàn ge xiǎoshí	half an hour
-3	半年	bàn nián	half a year
-3	七点半	qī diǎn bàn	seven thirty
-3	八点半	bā diǎn bàn	eight thirty
 3	九点一刻	jiǔ diǎn yí kè	quarter past nine
 3	差五分十点	chà wǔ fēn shí diǎn	five to ten
 3	很清楚	hěn qīngchu	very clearly
 3	很认真	hěn rènzhēn	very carefully
 3	历史老师	lìshǐ lǎoshī	history teacher
-3	西瓜汁	xīguā zhī	watermelon juice
-3	葡萄汁	pútao zhī	grape juice
 3	苹果蛋糕	píngguǒ dàngāo	apple cake
 3	牛肉包子	niúròu bāozi	beef buns
 3	羊肉饺子	yángròu jiǎozi	lamb dumplings
-3	鱼汤	yú tāng	fish soup
-3	面包店	miànbāo diàn	bakery
-3	洗手间	xǐshǒujiān	restroom
 3	花园	huāyuán	garden
-3	汉字	Hànzì	Chinese characters
 3	中国历史	Zhōngguó lìshǐ	Chinese history
 3	中国音乐	Zhōngguó yīnyuè	Chinese music
 3	做蛋糕	zuò dàngāo	make cakes
-3	包饺子	bāo jiǎozi	make dumplings
 3	打网球	dǎ wǎngqiú	play tennis
-3	打排球	dǎ páiqiú	play volleyball
 3	喝啤酒	hē píjiǔ	drink beer
 3	吃蛋糕	chī dàngāo	eat cake
-3	吃面包	chī miànbāo	eat bread
 3	看比赛	kàn bǐsài	watch games
 3	看新闻	kàn xīnwén	watch the news
 3	看照片	kàn zhàopiàn	look at photos
@@ -696,23 +793,13 @@
 3	写信	xiě xìn	write letters
 3	练习汉字	liànxí Hànzì	practice characters
 3	练习唱歌	liànxí chàng gē	practice singing
-3	后天上午	hòutiān shàngwǔ	in the morning the day after tomorrow
-3	前天晚上	qiántiān wǎnshang	the night before last
-3	六点半	liù diǎn bàn	six thirty
-3	九点半	jiǔ diǎn bàn	nine thirty
-3	十点半	shí diǎn bàn	ten thirty
 3	两点一刻	liǎng diǎn yí kè	quarter past two
-3	一个半小时	yí ge bàn xiǎoshí	an hour and a half
 3	碗	wǎn	bowl
 3	盘子	pánzi	plate
 3	筷子	kuàizi	pair of chopsticks
 3	瓶子	píngzi	bottle
-3	床	chuáng	bed
 3	电子词典	diànzǐ cídiǎn	electronic dictionary
 3	信	xìn	letter
-3	钥匙	yàoshi	key
-3	床下面	chuáng xiàmiàn	under the bed
-3	门后面	mén hòumiàn	behind the door
 3	冰箱上	bīngxiāng shang	on the refrigerator
 3	健康	jiànkāng	healthy
 3	害怕	hàipà	afraid
@@ -720,26 +807,18 @@
 3	方便	fāngbiàn	convenient
 3	刮大风	guā dà fēng	it's very windy
 3	把	bǎ	measure word for things with a handle; also marks the object being moved
-3	台	tái	measure word for machines
-3	支	zhī	measure word for pens and pencils
-3	份	fèn	measure word for newspapers and portions
-3	条	tiáo	measure word for long things, pants and skirts
-3	顶	dǐng	measure word for hats
 3	双	shuāng	pair
-3	副	fù	measure word for glasses
 3	辆	liàng	measure word for vehicles
 3	打算	dǎsuàn	to plan to
 3	如果	rúguǒ	if
 3	放	fàng	to put
 3	被	bèi	by (shows who did it)
-3	拿走	názǒu	to take away
 3	一边	yìbiān	while (doing two things at once)
 3	先	xiān	first
 3	然后	ránhòu	then, afterwards
 3	除了	chúle	besides
 3	不但	búdàn	not only
 3	而且	érqiě	but also
-3	地铁	dìtiě	subway
 3	感兴趣	gǎn xìngqù	to be interested
 3	比赛	bǐsài	game; match, competition
 3	会议	huìyì	meeting
@@ -747,47 +826,35 @@
 3	周末	zhōumò	on weekends; weekend
 3	海边	hǎibiān	the beach; seaside
 3	用	yòng	to use
-3	小时候	xiǎoshíhou	as a child
-3	经常	jīngcháng	often
 3	海里	hǎi li	in the sea
 3	河里	hé li	in the river
-3	天气预报	tiānqì yùbào	weather forecast
 3	生活	shēnghuó	to live; life
 3	短	duǎn	short
 3	结婚	jiéhūn	to get married
 3	搬家	bānjiā	to move house
-3	半个月	bàn ge yuè	half a month
-3	后天早上	hòutiān zǎoshang	early in the morning the day after tomorrow
-3	后天下午	hòutiān xiàwǔ	in the afternoon the day after tomorrow
-3	后天晚上	hòutiān wǎnshang	in the evening the day after tomorrow
 3	数学课	shùxué kè	math class
 3	音乐课	yīnyuè kè	music class
 3	历史课	lìshǐ kè	history class
 3	足球比赛	zúqiú bǐsài	soccer game
 3	篮球比赛	lánqiú bǐsài	basketball game
-3	两个半小时	liǎng ge bàn xiǎoshí	two and a half hours
 3	发烧	fāshāo	have a fever
 3	忘记	wàngjì	forget
 3	带	dài	bring; carry
 3	信用卡	xìnyòngkǎ	credit card
 3	检查	jiǎnchá	check
-3	记得	jìde	remember
 3	迟到	chídào	be late
 3	请假	qǐngjià	take time off
 3	新鲜	xīnxiān	fresh
 3	甜	tián	sweet
-3	超市里	chāoshì li	in the supermarket
 3	银行里	yínháng li	in the bank
 3	越来越	yuèláiyuè	more and more
 3	这个句子	zhège jùzi	this sentence
 3	记住	jìzhu	remember; memorize
 3	了解	liǎojiě	understand; know about
 3	关心	guānxīn	care about
-3	帮忙	bāngmáng	help
 3	那个司机	nàge sījī	that driver
 3	注意	zhùyì	be careful; pay attention
 3	决定	juédìng	decide
-3	回国	huíguó	go back to one's country
 3	见面	jiànmiàn	meet
 3	喝酒	hējiǔ	drink (alcohol)
 3	那些客人	nàxiē kèrén	those guests
@@ -795,29 +862,22 @@
 3	公园附近	gōngyuán fùjìn	near the park
 3	电子邮件	diànzǐyóujiàn	email
 3	发	fā	send
-3	半个月前	bàn ge yuè qián	half a month ago
 3	认为	rènwéi	think
-3	位	wèi	(polite measure word for people)
 3	相信	xiāngxìn	believe
 3	同意不同意	tóngyì bu tóngyì	whether (one) agrees
 3	以后	yǐhòu	after; later
 3	留学	liúxué	study abroad
-3	网上	wǎngshàng	online
 3	那个留学生	nàge liúxuéshēng	that international student
 3	不用	búyòng	don't need to
 3	留学生们	liúxuéshēng men	the international students
 3	参加考试	cānjiā kǎoshì	take an exam
 3	明白	míngbai	get; understand
-3	我爷爷	wǒ yéye	my grandpa
 3	他的同事	tā de tóngshì	his coworkers
-3	跟	gēn	with; to
 3	邻居家的孩子	línjū jiā de háizi	the neighbors' kid
-3	打开	dǎkāi	open
 3	发现	fāxiàn	find
 3	总是	zǒngshì	always
 3	打扫	dǎsǎo	clean
 3	故事	gùshi	story
-3	全世界	quánshìjiè	the whole world
 3	行李	xíngli	luggage
 3	习惯	xíguàn	be used to
 3	满意	mǎnyì	satisfied
@@ -825,17 +885,14 @@
 3	头发	tóufa	hair
 3	更	gèng	more
 3	办好	bànhǎo	get done
-3	见过面	jiànguo miàn	have met
 3	那家银行	nà jiā yínháng	that bank
 3	新闻	xīnwén	news
-3	还是	háishi	still
 3	接	jiē	pick up
 3	我的比赛	wǒ de bǐsài	my match
 3	选择	xuǎnzé	choose
 3	一样	yíyàng	the same
 3	要求	yāoqiú	requirement; request
 3	遇到	yùdào	come across
-3	我奶奶	wǒ nǎinai	my grandma
 3	风	fēng	wind
 3	同事们	tóngshì men	coworkers
 3	认真一点	rènzhēn yìdiǎn	more seriously
@@ -845,53 +902,37 @@
 3	为了	wèile	in order to
 3	提高	tígāo	improve; raise
 3	汉语水平	Hànyǔ shuǐpíng	Chinese level
-3	国外	guówài	abroad
 3	吃饱	chībǎo	be full
-3	教	jiāo	teach
 3	的话	dehuà	if
 3	邻居	línjū	neighbors
 3	冬天	dōngtiān	winter
 3	感冒	gǎnmào	have a cold
-3	这样	zhèyàng	this way
 3	练习	liànxí	practice
 3	同意	tóngyì	agree
-3	他奶奶	tā nǎinai	his grandma
 3	越	yuè	the more
 3	老	lǎo	old
 3	差	chà	bad; poor
-3	糟糕	zāogāo	bad; terrible
 3	起飞	qǐfēi	take off
 3	骑	qí	ride
 3	马	mǎ	horse
-3	忘	wàng	forget
 3	换	huàn	change; exchange
 3	刷牙	shuāyá	brush teeth
 3	照顾	zhàogu	look after
-3	皮鞋	píxié	leather shoes
 3	搬	bān	move; carry
-3	楼上	lóushàng	upstairs
-3	楼下	lóuxià	downstairs
-3	花	huā	flowers; flower
-3	拿	ná	take; hold
 3	同事	tóngshì	coworker
-3	头疼	tóuténg	have a headache
 3	腿	tuǐ	leg
-3	疼	téng	hurt; sore
 3	最近	zuìjìn	lately; recently
 3	北方	běifāng	the north
 3	参加	cānjiā	take part in; attend
 3	借走	jièzǒu	borrow; take away
 3	船	chuán	boat
 3	清楚	qīngchu	clear; sure
-3	只	zhǐ	only
 3	瓶	píng	bottle
 3	游戏	yóuxì	games; game
 3	脚	jiǎo	foot; feet
 3	耳朵	ěrduo	ear
 3	节目	jiémù	show; program
 3	讲	jiǎng	tell; speak
-3	熊猫	xióngmāo	panda
-3	鸟	niǎo	birds; bird
 3	动物	dòngwù	animals; animal
 3	电梯	diàntī	elevator
 3	脸	liǎn	face
@@ -899,16 +940,12 @@
 3	春天	chūntiān	spring
 3	夏天	xiàtiān	summer
 3	秋天	qiūtiān	autumn
-3	鼻子	bízi	nose
-3	街道	jiēdào	street
 3	城市	chéngshì	city
 3	刚才	gāngcái	just now
 3	成绩	chéngjì	grades; results
 3	变	biàn	become; change
-3	坏	huài	go bad; bad
 3	借	jiè	borrow; lend
 3	必须	bìxū	must; to have to
-3	画	huà	to draw; a painting
 3	关	guān	to close; to turn off
 3	灯	dēng	lamp; light
 3	应该	yīnggāi	should
@@ -921,7 +958,6 @@
 3	东边	dōngbian	east side
 3	北边	běibian	north side
 3	一直	yìzhí	always; all along
-3	黄河	Huánghé	the Yellow River
 3	月亮	yuèliang	the moon
 3	太阳	tàiyang	the sun
 3	菜单	càidān	menu
@@ -931,19 +967,255 @@
 3	解决	jiějué	to solve
 3	完成	wánchéng	to complete
 3	树	shù	tree
+3	打羽毛球	dǎ yǔmáoqiú	play badminton
+3	好像	hǎoxiàng	seem
+3	合适	héshì	suitable; right
+3	脏	zāng	dirty
+3	以为	yǐwéi	thought (wrongly)
+3	收到	shōudào	receive
+3	一封	yì fēng	a (letter)
+3	接受不接受	jiēshòu bu jiēshòu	whether (one) accepts
+3	放假	fàngjià	be on holiday
+3	干	gān	do
+3	卫生间里	wèishēngjiān li	in the bathroom
+3	这个方法	zhège fāngfǎ	this method
+3	我的日记	wǒ de rìjì	my diary
+3	出发	chūfā	set off
+3	沙发	shāfā	sofa
+3	安全	ānquán	safety; safe
+3	我的表演	wǒ de biǎoyǎn	my performance
+3	发生	fāshēng	happen
+3	表演	biǎoyǎn	perform
+3	只要	zhǐyào	as long as
+3	坚持	jiānchí	keep at it
+3	丢东西	diū dōngxi	lose things
+3	要加班	yào jiābān	have to work overtime
+3	加完班	jiāwán bān	finish working overtime
+3	开心	kāixīn	happy
+3	发短信	fāduǎnxìn	text
+3	花瓶	huāpíng	vase
+3	出院	chūyuàn	leave hospital
+3	球场	qiúchǎng	sports field; court
+3	男生	nánshēng	boy; male student
+3	小区	xiǎoqū	residential complex
+3	路口	lùkǒu	intersection
+3	路边	lùbiān	roadside
+3	女人	nǚrén	woman
+3	草地	cǎodì	grass; lawn
+3	短裤	duǎnkù	shorts
+3	大衣	dàyī	overcoat
+3	上衣	shàngyī	top; jacket
+3	雨衣	yǔyī	raincoat
+3	拍照	pāizhào	take photos
+3	羽毛球	yǔmáoqiú	badminton
+3	网球	wǎngqiú	tennis
+3	养	yǎng	raise; grow
+3	鸡	jī	chicken
+3	老人	lǎorén	old person
+3	女生	nǚshēng	girl; female student
+3	晚会	wǎnhuì	evening party
+3	运动会	yùndònghuì	sports day
+3	假期	jiàqī	vacation; holiday
+3	学期	xuéqī	semester
+3	勺子	sháozi	spoon
+3	箱子	xiāngzi	box; suitcase
+3	课本	kèběn	textbook
+3	游客	yóukè	tourist
+3	东北	dōngběi	the Northeast
+3	西北	xīběi	the Northwest
+3	扫	sǎo	sweep
+3	爬	pá	climb; crawl
+3	山	shān	mountain; hill
+3	凉快	liángkuai	cool (pleasantly)
+3	马路	mǎlù	road
+3	校园	xiàoyuán	campus
+3	遇见	yùjiàn	bump into
+3	留学生	liúxuéshēng	international student
+3	楼梯	lóutī	stairs
+3	水平	shuǐpíng	level; standard
+3	外语	wàiyǔ	foreign language
+3	病人	bìngrén	patient
+3	牙	yá	tooth
+3	选	xuǎn	choose; pick
+3	洗衣机	xǐyījī	washing machine
+3	咱们	zánmen	we (incl. you)
+3	高铁	gāotiě	high-speed train
+3	外地	wàidì	out of town; other places
+3	平时	píngshí	usually
+3	南方	nánfāng	the south
+3	汽车	qìchē	car
+3	方便面	fāngbiànmiàn	instant noodles
+3	冰激凌	bīngjīlíng	ice cream
+3	屋子	wūzi	room
+3	街	jiē	street
+3	课文	kèwén	text (lesson)
+3	对话	duìhuà	dialogue
+3	运动员	yùndòngyuán	athlete
+3	矿泉水	kuàngquánshuǐ	mineral water
+3	酒	jiǔ	alcohol; wine
+3	尝	cháng	taste
+3	请客	qǐngkè	treat (pay for others)
+3	做客	zuòkè	be a guest; visit
+3	银行卡	yínhángkǎ	bank card
+3	丢	diū	lose
+3	相机	xiàngjī	camera
+3	耳机	ěrjī	headphones
+3	聊天儿	liáotiānr	chat
+3	常常	chángcháng	often
+3	过节	guòjié	celebrate a holiday
+3	休假	xiūjià	take a vacation
+3	喜爱	xǐ'ài	love; be fond of
+3	大熊猫	dàxióngmāo	giant panda
+3	关于	guānyú	about
+3	愿意	yuànyì	be willing
+3	大人	dàren	grown-up
+3	语言	yǔyán	language
+3	有用	yǒuyòng	useful
+3	字典	zìdiǎn	dictionary
+3	笔记	bǐjì	notes
+3	住院	zhùyuàn	be in hospital
+3	刚刚	gānggang	just (now)
+3	爱人	àiren	spouse
+3	好多	hǎoduō	lots of
+3	工作日	gōngzuòrì	weekday; workday
+3	聊	liáo	chat
+3	河边	hébiān	riverside
+3	放学	fàngxué	finish school (for the day)
+3	卫生间	wèishēngjiān	bathroom; toilet
+3	新年	xīnnián	New Year
+3	外卖	wàimài	takeout
+3	只能	zhǐnéng	can only
+3	开机	kāijī	turn on (a device)
+3	查	chá	check; look up
+3	邮件	yóujiàn	email; mail
+3	其实	qíshí	actually
+3	电子书	diànzǐshū	e-book
+3	邮箱	yóuxiāng	mailbox; inbox
+3	马上	mǎshàng	right away
+3	草	cǎo	grass
+3	羊	yáng	sheep
+3	牛	niú	cow
+3	跳	tiào	jump
+3	记	jì	remember; note down
+3	西南	xīnán	the Southwest
+3	刷	shuā	brush
+3	试	shì	try (on)
+3	收	shōu	collect; bring in
+3	身高	shēngāo	height
+3	不同	bùtóng	different
+3	差不多	chàbuduō	about the same
+3	七点一刻	qī diǎn yí kè	quarter past seven
+3	主要	zhǔyào	major; main
+3	终于	zhōngyú	finally
+3	难题	nántí	difficult problem
+3	后年	hòunián	year after next
+3	名单	míngdān	list (of names)
+3	西方	Xīfāng	the West
+3	东方	dōngfāng	the East
+3	牙刷	yáshuā	toothbrush
+3	纸	zhǐ	paper
+3	市	shì	city; town
+3	才	cái	only (just)
+3	挺	tǐng	pretty; quite
+3	刮	guā	blow (of wind); scrape
+3	办	bàn	get done; arrange
+3	卡	kǎ	card
+3	初中	chūzhōng	middle school
+3	机会	jīhuì	chance
+3	办法	bànfǎ	way (to do it)
+3	不行	bùxíng	can't; won't do
+3	听说	tīngshuō	hear (that)
+3	检票	jiǎnpiào	check tickets
+3	网站	wǎngzhàn	website
+3	练	liàn	practice
+3	出生	chūshēng	be born
+3	最好	zuìhǎo	had better
+3	得分	défēn	score
+3	半天	bàntiān	ages; half a day
+3	嘴	zuǐ	mouth
+3	斤	jīn	jin (half a kilo)
+3	公斤	gōngjīn	kilogram
+3	种	zhǒng	kind; type
+3	遍	biàn	time (start to finish)
+3	句	jù	(measure word for sentences)
+3	段	duàn	section; passage
+3	封	fēng	(measure word for letters)
+3	页	yè	page
+3	东	dōng	east
+3	南	nán	south
+3	西	xī	west
+3	北	běi	north
+3	饱	bǎo	full (after eating)
+3	急	jí	anxious; in a hurry
+3	方法	fāngfǎ	method
+3	地点	dìdiǎn	location
+3	比较	bǐjiào	fairly; compare
+3	号码	hàomǎ	number
+3	年级	niánjí	year; grade (school)
+3	班级	bānjí	class (group)
+3	节日	jiérì	festival
+3	关注	guānzhù	pay attention to; follow
+3	小心	xiǎoxīn	careful
+3	红绿灯	hónglǜdēng	traffic lights
+3	经过	jīngguò	pass through
+3	前年	qiánnián	year before last
+3	后来	hòulái	later; afterwards
+3	分开	fēnkāi	split up; separate
+3	最后	zuìhòu	in the end; last
+3	怕	pà	be afraid
+3	声音	shēngyīn	sound; voice
+3	难听	nántīng	horrible (to hear)
+3	男人	nánrén	man
+3	名人	míngrén	celebrity
+3	别的	biéde	another; other
+3	其他	qítā	other
+3	身边	shēnbiān	beside
+3	面前	miànqián	in front of
+3	中间	zhōngjiān	between; middle
+3	一块儿	yíkuàir	together
+3	海	hǎi	sea
+3	黄色	huángsè	yellow
+3	蓝色	lánsè	blue
+3	变化	biànhuà	change
+3	季节	jìjié	season
+3	国家	guójiā	country
+3	发展	fāzhǎn	develop
+3	世界	shìjiè	world
+3	冰	bīng	ice
+3	年轻人	niánqīngrén	young people
+3	照	zhào	photo; to shine
+3	电	diàn	electricity
+3	地方	dìfang	place
+3	可是	kěshì	but
+3	欢迎	huānyíng	to welcome
+4	好好	hǎohǎo	properly; well
+4	果汁	guǒzhī	juice
+4	苹果汁	píngguǒ zhī	apple juice
+4	葡萄	pútao	grapes
+4	帽子	màozi	hat
+4	眼镜	yǎnjìng	pair of glasses
+4	西瓜汁	xīguā zhī	watermelon juice
+4	葡萄汁	pútao zhī	grape juice
+4	鱼汤	yú tāng	fish soup
+4	打排球	dǎ páiqiú	play volleyball
+4	钥匙	yàoshi	key
+4	台	tái	measure word for machines
+4	份	fèn	measure word for newspapers and portions
+4	全世界	quánshìjiè	the whole world
+4	皮鞋	píxié	leather shoes
+4	熊猫	xióngmāo	panda
+4	鼻子	bízi	nose
+4	街道	jiēdào	street
 4	梦	mèng	dream
 4	弹钢琴	tán gāngqín	play the piano
 4	打乒乓球	dǎ pīngpāngqiú	play ping-pong
 4	我孙子	wǒ sūnzi	my grandson
-4	打羽毛球	dǎ yǔmáoqiú	play badminton
 4	唱京剧	chàng Jīngjù	sing Peking opera
 4	逛街	guàngjiē	go shopping; stroll the streets
 4	讨厌	tǎoyàn	hate
 4	排队	páiduì	wait in line
 4	那个小伙子	nàge xiǎohuǒzi	that young guy
 4	加班	jiābān	work overtime
-4	好像	hǎoxiàng	seem
-4	迷路	mílù	get lost
 4	困	kùn	sleepy
 4	误会	wùhuì	misunderstand
 4	那个顾客	nàge gùkè	that customer
@@ -953,7 +1225,6 @@
 4	我母亲	wǒ mǔqīn	my mother
 4	打印	dǎyìn	print
 4	表格	biǎogé	form
-4	填	tián	fill in
 4	地址	dìzhǐ	address
 4	活泼	huópo	lively
 4	幽默	yōumò	funny; humorous
@@ -964,14 +1235,12 @@
 4	记者	jìzhě	journalist
 4	演员	yǎnyuán	actor; actress
 4	害羞	hàixiū	shy
-4	抽烟	chōuyān	smoke
 4	我父亲	wǒ fùqīn	my father
 4	出差	chūchāi	go on a business trip
 4	偶尔	ǒu'ěr	occasionally
 4	开玩笑	kāiwánxiào	joke around
 4	那个警察	nàge jǐngchá	that police officer
 4	发脾气	fāpíqì	lose one's temper
-4	从来不	cónglái bù	never
 4	西红柿	xīhóngshì	tomato
 4	这些饼干	zhèxiē bǐnggān	these crackers
 4	咸	xián	salty
@@ -981,12 +1250,10 @@
 4	苦	kǔ	bitter
 4	正常	zhèngcháng	normal
 4	气候	qìhòu	climate
-4	干燥	gānzào	dry
 4	空气	kōngqì	air
 4	厨房	chúfáng	kitchen
 4	客厅	kètīng	living room
 4	家具	jiājù	furniture
-4	合适	héshì	suitable; right
 4	紧张	jǐnzhāng	nervous
 4	激动	jīdòng	worked up; emotional
 4	观众	guānzhòng	audience
@@ -1002,8 +1269,6 @@
 4	顾客	gùkè	customer
 4	餐厅里	cāntīng li	in the restaurant
 4	热闹	rènao	lively; bustling
-4	挤	jǐ	crowded
-4	脏	zāng	dirty
 4	交通	jiāotōng	traffic; getting around
 4	乱	luàn	chaotic; messy
 4	危险	wēixiǎn	dangerous
@@ -1014,7 +1279,6 @@
 4	那个演员	nàge yǎnyuán	that actor
 4	厉害	lìhai	impressive; great
 4	骄傲	jiāo'ào	arrogant; proud
-4	苗条	miáotiao	slim
 4	这部小说	zhè bù xiǎoshuō	this novel
 4	这篇文章	zhè piān wénzhāng	this article
 4	翻译	fānyì	translate
@@ -1044,7 +1308,6 @@
 4	环境保护	huánjìngbǎohù	protecting the environment
 4	道歉	dàoqiàn	apologize
 4	保证	bǎozhèng	promise
-4	付款	fùkuǎn	pay
 4	负责	fùzé	take responsibility; responsible
 4	表示	biǎoshì	say; state
 4	调查	diàochá	investigate
@@ -1054,7 +1317,6 @@
 4	大使馆附近	dàshǐguǎn fùjìn	near the embassy
 4	那个导游	nàge dǎoyóu	that tour guide
 4	餐厅	cāntīng	restaurant
-4	以为	yǐwéi	thought (wrongly)
 4	毕业	bìyè	graduate
 4	那个研究生	nàge yánjiūshēng	that graduate student
 4	寒假	hánjià	winter break
@@ -1071,13 +1333,10 @@
 4	那位顾客	nà wèi gùkè	that customer
 4	只好	zhǐhǎo	have no choice but to
 4	您父亲	nín fùqīn	your father
-4	邮局附近	yóujú fùjìn	near the post office
 4	您亲戚	nín qīnqi	your relatives
 4	长城附近	Chángchéng fùjìn	near the Great Wall
 4	您孙子	nín sūnzi	your grandson
 4	加油站附近	jiāyóuzhàn fùjìn	near the gas station
-4	收到	shōudào	receive
-4	一封	yì fēng	a (letter)
 4	那位作家	nà wèi zuòjiā	that writer
 4	邀请信	yāoqǐng xìn	invitation
 4	寄	jì	mail
@@ -1090,9 +1349,7 @@
 4	支持不支持	zhīchí bu zhīchí	whether (one) supports
 4	这个建议	zhège jiànyì	this suggestion
 4	这个安排	zhège ānpái	this arrangement
-4	接受不接受	jiēshòu bu jiēshòu	whether (one) accepts
 4	这个任务	zhège rènwu	this task
-4	这个条件	zhège tiáojiàn	these terms
 4	从来	cónglái	ever (with a negative: never)
 4	日记	rìjì	diary
 4	小说	xiǎoshuō	novel
@@ -1104,15 +1361,11 @@
 4	修理	xiūlǐ	repair
 4	师傅	shīfu	repairman; master
 4	干活	gànhuó	work; get to work
-4	放假	fàngjià	be on holiday
 4	逛	guàng	wander around
 4	散步	sànbù	go for a walk
 4	理发	lǐfà	get a haircut
 4	你孙子	nǐ sūnzi	your grandson
 4	到底	dàodǐ	on earth (in questions)
-4	干	gān	do
-4	卫生间里	wèishēngjiān li	in the bathroom
-4	吵	chǎo	argue; noisy
 4	那些记者	nàxiē jìzhě	those journalists
 4	流利	liúlì	fluent
 4	准确	zhǔnquè	accurate
@@ -1122,17 +1375,14 @@
 4	长城	Chángchéng	Great Wall
 4	大使馆	dàshǐguǎn	embassy
 4	加油站	jiāyóuzhàn	gas station
-4	邮局	yóujú	post office
 4	理发店	lǐfàdiàn	barbershop
 4	那位博士	nà wèi bóshì	that PhD
 4	难道	nándào	(rhetorical) surely not
 4	打针	dǎzhēn	get a shot
 4	办签证	bàn qiānzhèng	get a visa
-4	填表格	tián biǎogé	fill in a form
 4	顾客们	gùkè men	the customers
 4	恐怕	kǒngpà	I'm afraid
 4	连	lián	even
-4	这个方法	zhège fāngfǎ	this method
 4	这个笑话	zhège xiàohua	this joke
 4	这个广告	zhège guǎnggào	this ad
 4	他父亲	tā fùqīn	his father
@@ -1143,13 +1393,10 @@
 4	表扬	biǎoyáng	praise
 4	甚至	shènzhì	even
 4	打招呼	dǎzhāohu	say hello
-4	握手	wòshǒu	shake hands
 4	镜子	jìngzi	mirror
 4	擦干净	cā gānjìng	wipe clean
 4	窗户	chuānghu	window
 4	扔	rēng	throw out
-4	我的日记	wǒ de rìjì	my diary
-4	整齐	zhěngqí	neat
 4	袜子	wàzi	socks
 4	有趣	yǒuqù	interesting
 4	浪漫	làngmàn	romantic
@@ -1162,7 +1409,6 @@
 4	逛逛	guàngguang	look around
 4	购物	gòuwù	go shopping
 4	敢	gǎn	dare
-4	出发	chūfā	set off
 4	报名	bàomíng	sign up
 4	拿到签证	nádào qiānzhèng	get a visa
 4	拿到工资	nádào gōngzī	get paid
@@ -1170,20 +1416,16 @@
 4	拿到奖金	nádào jiǎngjīn	get a bonus
 4	这个价格	zhège jiàgé	this price
 4	这家餐厅	zhè jiā cāntīng	this restaurant
-4	陌生	mòshēng	unfamiliar
 4	那位导游	nà wèi dǎoyóu	that tour guide
 4	钢琴	gāngqín	piano
 4	重	zhòng	heavy
-4	沙发	shāfā	sofa
 4	厚	hòu	thick
 4	毛巾	máojīn	towel
 4	香	xiāng	smell nice
-4	安全	ānquán	safety; safe
 4	经验	jīngyàn	experience
 4	态度	tàidu	attitude
 4	耐心	nàixīn	patience; patient
 4	轻松	qīngsōng	relaxing
-4	减肥	jiǎnféi	be on a diet
 4	成功	chénggōng	succeed
 4	失败	shībài	fail
 4	放弃	fàngqì	give up
@@ -1194,8 +1436,6 @@
 4	加班费	jiābānfèi	overtime pay
 4	那些导游	nàxiē dǎoyóu	those tour guides
 4	签证	qiānzhèng	visa
-4	握过手	wòguo shǒu	have shaken hands
-4	合作过	hézuò guo	have worked together
 4	联系过	liánxì guo	have been in touch
 4	从来没	cóngláiméi	never once
 4	他亲戚	tā qīnqi	his relatives
@@ -1209,7 +1449,6 @@
 4	尽管	jǐnguǎn	even though
 4	陪	péi	keep company
 4	难受	nánshòu	feel awful
-4	我的表演	wǒ de biǎoyǎn	my performance
 4	堵车	dǔchē	traffic jam
 4	他母亲	tā mǔqīn	his mother
 4	咳嗽	késou	cough
@@ -1232,12 +1471,9 @@
 4	价格	jiàgé	price
 4	条件	tiáojiàn	terms; conditions
 4	申请	shēnqǐng	apply
-4	发生	fāshēng	happen
 4	适应	shìyìng	adapt
 4	既然	jìrán	since
 4	放松	fàngsōng	relax
-4	表演	biǎoyǎn	perform
-4	打扮	dǎban	dress up
 4	停	tíng	stop
 4	开窗户	kāi chuānghu	open the windows
 4	去长城	qù Chángchéng	go to the Great Wall
@@ -1251,9 +1487,7 @@
 4	修理电脑	xiūlǐ diànnǎo	fix computers
 4	收拾房间	shōushi fángjiān	tidy the room
 4	友好	yǒuhǎo	friendly
-4	只要	zhǐyào	as long as
 4	赢	yíng	win
-4	坚持	jiānchí	keep at it
 4	完成任务	wánchéng rènwu	complete the task
 4	提前完成	tíqián wánchéng	finish early
 4	通过考试	tōngguò kǎoshì	pass the exam
@@ -1262,7 +1496,6 @@
 4	来不及	láibují	not have enough time
 4	赶不上飞机	gǎn bu shàng fēijī	miss the flight
 4	仔细一点	zǐxì yìdiǎn	more carefully
-4	丢东西	diū dōngxi	lose things
 4	于是	yúshì	so; thereupon
 4	躺着	tǎngzhe	lie down
 4	却	què	but
@@ -1294,17 +1527,11 @@
 4	辛苦	xīnkǔ	hard work
 4	复杂	fùzá	complicated
 4	请不了假	qǐng bu liǎo jià	can't get time off
-4	要加班	yào jiābān	have to work overtime
 4	烦恼	fánnǎo	stressed; worried
-4	睡不着	shuì bu zháo	can't fall asleep
-4	抽	chōu	smoke
 4	警察	jǐngchá	police officer
-4	穷	qióng	poor
-4	理完发	lǐwán fà	get a haircut
 4	亲戚	qīnqi	relatives
 4	吃烤鸭	chī kǎoyā	have roast duck
 4	取完钱	qǔwán qián	get some cash
-4	加完班	jiāwán bān	finish working overtime
 4	正好	zhènghǎo	happen to
 4	敲门	qiāomén	knock
 4	修理空调	xiūlǐ kōngtiáo	fix the air conditioner
@@ -1316,14 +1543,10 @@
 4	而	ér	while
 4	预习	yùxí	prepare for class
 4	感动	gǎndòng	moved
-4	开心	kāixīn	happy
 4	按照	ànzhào	according to; as
 4	建议	jiànyì	suggestion; suggest
 4	护士的	hùshi de	the nurse's
 4	通过	tōngguò	pass
-4	合作	hézuò	work together
-4	减肥成功	jiǎnféi chénggōng	lose the weight
-4	变苗条	biàn miáotiao	slim down
 4	因此	yīncǐ	so; therefore
 4	有经验	yǒu jīngyàn	experienced
 4	拒绝	jùjué	turn down; reject
@@ -1333,26 +1556,443 @@
 4	对于	duìyú	about; regarding
 4	安排好	ānpái hǎo	arranged
 4	存	cún	deposit
-4	信封	xìnfēng	envelope
 4	弄脏	nòngzāng	get dirty
-4	打破	dǎpò	break
 4	弄坏	nònghuài	damage; ruin
 4	脾气	píqi	temper
 4	心情	xīnqíng	mood
 4	皮肤	pífū	skin
-4	发短信	fāduǎnxìn	text
 4	降落	jiàngluò	land
 4	翻译完	fānyì wán	finish translating
 4	这份材料	zhè fèn cáiliào	this document
 4	打印完	dǎyìn wán	finish printing
 4	老虎	lǎohǔ	tiger
 4	消息	xiāoxi	news
+4	待	dāi	stay
+4	受伤	shòushāng	get hurt
+4	确实	quèshí	really; indeed
+4	身份证	shēnfènzhèng	ID card
+4	聚餐	jùcān	eat out together
+4	网购	wǎnggòu	shop online
+4	健身	jiànshēn	work out
+4	鲜花	xiānhuā	fresh flowers
+4	熟	shú	ripe; cooked
+4	气温	qìwēn	temperature (air)
+4	年底	niándǐ	end of the year
+4	十分	shífēn	extremely
+4	垃圾	lājī	rubbish
+4	院子	yuànzi	yard; courtyard
+4	叶子	yèzi	leaf
+4	森林	sēnlín	forest
+4	房租	fángzū	rent
+4	学费	xuéfèi	tuition
+4	零食	língshí	snacks
+4	快递	kuàidì	delivery; courier
+4	值得	zhíde	be worth
+4	阅读	yuèdú	read
+4	感人	gǎnrén	moving
+4	答应	dāying	promise; agree
+4	改	gǎi	change
+4	农村	nóngcūn	countryside
+4	市区	shìqū	city (area)
+4	车位	chēwèi	parking space
+4	估计	gūjì	reckon; estimate
+4	暂时	zànshí	for the time being
+4	无法	wúfǎ	be unable to
+4	结账	jiézhàng	pay the bill
+4	支付	zhīfù	pay
+4	不得不	bùdébù	have to
+4	对面	duìmiàn	opposite
+4	村	cūn	village
+4	旅馆	lǚguǎn	hotel
+4	发送	fāsòng	send
+4	转发	zhuǎnfā	forward
+4	教练	jiàoliàn	coach
+4	著名	zhùmíng	famous
+4	话剧	huàjù	stage play
+4	电视剧	diànshìjù	TV drama
+4	乒乓球	pīngpāngqiú	table tennis
+4	作品	zuòpǐn	(creative) work
+4	打工	dǎgōng	work part-time
+4	度假	dùjià	go on vacation
+4	游玩	yóuwán	go sightseeing
+4	节假日	jiéjiàrì	public holiday
+4	厕所	cèsuǒ	toilet
+4	烤	kǎo	bake; grill
+4	究竟	jiūjìng	exactly; on earth
+4	动车	dòngchē	bullet train
+4	大巴	dàbā	coach (bus)
+4	剧院	jùyuàn	theater
+4	健身房	jiànshēnfáng	gym
+4	市场	shìchǎng	market
+4	交	jiāo	hand in
+4	自习	zìxí	self-study
+4	体检	tǐjiǎn	medical check-up
+4	重新	chóngxīn	again; anew
+4	填写	tiánxiě	fill in
+4	儿童	értóng	children
+4	孙女	sūnnǚ	granddaughter
+4	能够	nénggòu	be able to
+4	尊重	zūnzhòng	respect
+4	孙子	sūnzi	grandson
+4	弄	nòng	make; handle
+4	打印机	dǎyìnjī	printer
+4	平常	píngcháng	usually
+4	作文	zuòwén	essay
+4	广播	guǎngbō	radio; broadcast
+4	馒头	mántou	steamed bun
+4	视频	shìpín	video
+4	亚洲	Yàzhōu	Asia
+4	西部	xībù	the west (region)
+4	南部	nánbù	the south (region)
+4	将来	jiānglái	in the future
+4	袋子	dàizi	bag
+4	塑料	sùliào	plastic
+4	袋	dài	bag
+4	奖学金	jiǎngxuéjīn	scholarship
+4	入住	rùzhù	move in; check in
+4	不满	bùmǎn	dissatisfied
+4	质量	zhìliàng	quality
+4	外套	wàitào	jacket; coat
+4	毛衣	máoyī	sweater
+4	暖和	nuǎnhuo	warm
+4	生命	shēngmìng	life
+4	友谊	yǒuyì	friendship
+4	家庭	jiātíng	family
+4	美好	měihǎo	wonderful
+4	童年	tóngnián	childhood
+4	爱情	àiqíng	love (romantic)
+4	输	shū	lose
+4	获奖	huòjiǎng	win an award
+4	短信	duǎnxìn	text message
+4	回复	huífù	reply
+4	仍然	réngrán	still
+4	交流	jiāoliú	communicate; talk
+4	约会	yuēhuì	date
+4	谈	tán	talk
+4	对方	duìfāng	the other side
+4	细心	xìxīn	careful
+4	收听	shōutīng	tune in to
+4	弹	tán	play (an instrument)
+4	琴	qín	stringed instrument; piano
+4	降温	jiàngwēn	turn cold
+4	排球	páiqiú	volleyball
+4	活动	huódòng	event; activity
+4	改变	gǎibiàn	change
+4	主意	zhǔyi	idea; mind
+4	提	tí	bring up; mention
+4	积极	jījí	proactive; positive
+4	单位	dānwèi	workplace; unit
+4	效果	xiàoguǒ	effect
+4	及时	jíshí	promptly
+4	操场	cāochǎng	sports ground
+4	景区	jǐngqū	scenic area
+4	赶紧	gǎnjǐn	hurry
+4	面试	miànshì	interview
+4	美丽	měilì	beautiful
+4	客气	kèqi	polite
+4	礼貌	lǐmào	courteous; manners
+4	打败	dǎbài	defeat
+4	球迷	qiúmí	fan (of a sport)
+4	队员	duìyuán	team member
+4	错过	cuòguò	miss
+4	躺	tǎng	lie down
+4	汽水	qìshuǐ	soda
+4	葡萄酒	pútaojiǔ	wine (grape)
+4	口语	kǒuyǔ	spoken language
+4	听力	tīnglì	listening
+4	获得	huòdé	obtain; win
+4	硕士	shuòshì	master's degree
+4	博士	bóshì	PhD
+4	登机	dēngjī	board (a plane)
+4	约	yuē	book; arrange
+4	订	dìng	book; order
+4	合格	hégé	pass; qualify
+4	队长	duìzhǎng	team captain
+4	院长	yuànzhǎng	dean; director
+4	语法	yǔfǎ	grammar
+4	普通话	pǔtōnghuà	Mandarin
+4	安检	ānjiǎn	security check
+4	取	qǔ	pick up; collect
+4	购买	gòumǎi	purchase
+4	破	pò	broken; run-down
+4	修	xiū	fix; repair
+4	麻烦	máfan	trouble
+4	烦	fán	irritable; annoyed
+4	往往	wǎngwǎng	often; tend to
+4	中餐	zhōngcān	Chinese food
+4	厨师	chúshī	chef
+4	网友	wǎngyǒu	online friend
+4	兄弟	xiōngdì	brothers
+4	早餐	zǎocān	breakfast
+4	白酒	báijiǔ	baijiu
+4	戴	dài	wear (hat, glasses)
+4	敲	qiāo	knock
+4	留	liú	stay; leave
+4	判断	pànduàn	judge
+4	猜	cāi	guess
+4	感谢	gǎnxiè	thank
+4	工厂	gōngchǎng	factory
+4	干活儿	gànhuór	work (manual)
+4	提出	tíchū	propose; raise
+4	环保	huánbǎo	environmental protection
+4	教育	jiàoyù	education
+4	卫生	wèishēng	hygiene
+4	赶	gǎn	rush; hurry
+4	零花钱	línghuāqián	pocket money
+4	交警	jiāojǐng	traffic police
+4	熊	xióng	bear
+4	房东	fángdōng	landlord
+4	道	dào	measure word for dishes; road
+4	鲜	xiān	fresh
+4	凉	liáng	cold; cool
+4	肚子	dùzi	belly
+4	胳膊	gēbo	arm
+4	痛	tòng	to ache; painful
+4	全身	quánshēn	the whole body
+4	密码	mìmǎ	password
+4	网址	wǎngzhǐ	web address
+4	日期	rìqī	date
+4	查看	chákàn	to check; to look over
+4	网页	wǎngyè	web page
+4	资料	zīliào	materials; information
+4	当	dāng	to work as; to be
+4	护士	hùshi	nurse
+4	歌手	gēshǒu	singer
+4	教师	jiàoshī	teacher
+4	目的地	mùdìdì	destination
+4	景点	jǐngdiǎn	tourist attraction
+4	小吃	xiǎochī	snack; street food
+4	美食	měishí	good food
+4	阳光	yángguāng	sunshine
+4	风景	fēngjǐng	scenery
+4	美	měi	beautiful
+4	景色	jǐngsè	view; scenery
+4	星星	xīngxing	star
+4	亮	liàng	bright
+4	好处	hǎochu	benefit
+4	坏处	huàichu	harm; downside
+4	吸烟	xīyān	to smoke
+4	污染	wūrǎn	pollution; to pollute
+4	地球	dìqiú	the earth
+4	大自然	dàzìrán	nature
+4	海洋	hǎiyáng	ocean
+4	毕业生	bìyèshēng	graduate
+4	青年	qīngnián	youth; young people
+4	应聘	yìngpìn	to apply for a job
+4	提醒	tíxǐng	to remind
+4	期末	qīmò	end of term
+4	笔试	bǐshì	written exam
+4	考生	kǎoshēng	exam candidate
+4	禁止	jìnzhǐ	to forbid
+4	停车	tíngchē	to park
+4	拍	pāi	to take (a photo); to pat
+4	允许	yǔnxǔ	to allow
+4	大厅	dàtīng	lobby; hall
+4	节约	jiéyuē	to save; to economize
+4	减少	jiǎnshǎo	to reduce
+4	保护	bǎohù	to protect
+4	困难	kùnnan	difficult; difficulty
+4	适合	shìhé	to suit
+4	女性	nǚxìng	women
+4	男性	nánxìng	men
+4	老年	lǎonián	old age
+4	课程	kèchéng	course
+4	中年	zhōngnián	middle age
+4	部	bù	measure word for films
+4	场	chǎng	measure word for shows
+4	观看	guānkàn	to watch
+4	大赛	dàsài	competition
+4	原因	yuányīn	reason
+4	技术	jìshù	technology; technical
+4	暂停	zàntíng	to suspend
+4	提供	tígōng	to provide
+4	午餐	wǔcān	lunch
+4	晚餐	wǎncān	dinner
+4	食堂	shítáng	canteen
+4	快餐	kuàicān	fast food
+4	乘坐	chéngzuò	to ride; to travel by
+4	学院	xuéyuàn	college
+4	外出	wàichū	to go out
+4	出行	chūxíng	to travel; to get around
+4	会员	huìyuán	member
+4	打折	dǎzhé	to give a discount
+4	免费	miǎnfèi	free of charge
+4	扫码	sǎomǎ	to scan a code
+4	父母	fùmǔ	parents
+4	老家	lǎojiā	hometown; old home
+4	家乡	jiāxiāng	home town
+4	父亲	fùqīn	father
+4	母亲	mǔqīn	mother
+4	答案	dá'àn	answer
+4	规定	guīdìng	rules; to stipulate
+4	顺序	shùnxù	order; sequence
+4	情况	qíngkuàng	situation
+4	负责人	fùzérén	person in charge
+4	愉快	yúkuài	pleasant; happy
+4	顺利	shùnlì	smooth; without a hitch
+4	难忘	nánwàng	unforgettable
+4	经历	jīnglì	experience; to go through
+4	幅	fú	measure word for paintings
+4	首	shǒu	measure word for songs
+4	月饼	yuèbǐng	mooncake
+4	任务	rènwu	task
+4	积累	jīlěi	to build up
+4	知识	zhīshi	knowledge
+4	招聘	zhāopìn	to hire; to recruit
+4	部门	bùmén	department
+4	工人	gōngrén	worker
+4	厂	chǎng	factory
+4	量	liáng	to measure
+4	体温	tǐwēn	body temperature
+4	体重	tǐzhòng	body weight
+4	早晨	zǎochén	early morning
+4	好笑	hǎoxiào	funny
+4	流行	liúxíng	popular; to be in fashion
+4	各种	gèzhǒng	all kinds of
+4	商品	shāngpǐn	goods
+4	食品	shípǐn	food (products)
+4	酸奶	suānnǎi	yogurt
+4	许多	xǔduō	many; a lot of
+4	座	zuò	measure word for bridges and buildings
+4	桥	qiáo	bridge
+4	棵	kē	measure word for trees
+4	片	piàn	measure word for areas; slice
+4	树林	shùlín	woods
+4	停车场	tíngchēchǎng	car park
+4	速度	sùdù	speed
+4	车速	chēsù	driving speed
+4	周围	zhōuwéi	around; surroundings
+4	十字路口	shízìlùkǒu	crossroads
+4	电动车	diàndòngchē	e-bike
+4	证件	zhèngjiàn	ID; papers
+4	使馆	shǐguǎn	embassy
+4	文件	wénjiàn	document
+4	词语	cíyǔ	word; expression
+4	内容	nèiróng	content
+4	作者	zuòzhě	author
+4	读者	dúzhě	reader
+4	想法	xiǎngfǎ	idea; thinking
+4	看法	kànfǎ	view; opinion
+4	做法	zuòfǎ	way of doing things
+4	性格	xìnggé	personality
+4	随着	suízhe	along with; as
+4	科技	kējì	technology
+4	经济	jīngjì	economy
+4	社会	shèhuì	society
+4	互联网	hùliánwǎng	internet
+4	优点	yōudiǎn	strength; good point
+4	缺点	quēdiǎn	weakness; shortcoming
+4	特点	tèdiǎn	characteristic
+4	理想	lǐxiǎng	ideal
+4	目标	mùbiāo	goal
+4	梦想	mèngxiǎng	dream
+4	抬	tái	to lift
+4	推	tuī	to push
+4	擦	cā	to wipe
+4	低	dī	low
+4	温度	wēndù	temperature
+4	夜晚	yèwǎn	night
+4	下降	xiàjiàng	to drop; to fall
+4	寒冷	hánlěng	cold
+4	不够	búgòu	not enough
+4	纸巾	zhǐjīn	tissue
+4	使用	shǐyòng	to use
+4	盐	yán	salt
+4	油	yóu	oil
+4	吸引	xīyǐn	to attract
+4	旅客	lǚkè	traveler
+4	大量	dàliàng	a large amount of
+4	城	chéng	city; town
+4	赶快	gǎnkuài	to hurry; quickly
+4	之前	zhīqián	before
+4	窗	chuāng	window
+4	火	huǒ	fire; the stove
+4	可惜	kěxī	it's a pity
+4	棒	bàng	great; excellent
+4	查找	cházhǎo	to look up; to search for
+4	信息	xìnxī	information
+4	例子	lìzi	example
+4	图片	túpiàn	picture
+4	年龄	niánlíng	age
+4	性别	xìngbié	sex; gender
+4	国籍	guójí	nationality
+4	职业	zhíyè	occupation
+4	专业	zhuānyè	major; specialty
+4	加入	jiārù	to join
+4	球队	qiúduì	team
+4	小组	xiǎozǔ	group
+4	小伙子	xiǎohuǒzi	young man
+4	姑娘	gūniang	young woman; girl
+4	正确	zhèngquè	correct
+4	错误	cuòwù	wrong; mistake
+4	说法	shuōfǎ	what someone says; way of putting it
+4	数字	shùzì	figure; number
+4	标准	biāozhǔn	standard
+4	自然	zìrán	natural; nature
+4	各位	gèwèi	everyone (polite)
+4	省	shěng	province
+4	艺术	yìshù	art
+4	文字	wénzì	writing; script
+4	科学	kēxué	science
+4	拉	lā	to pull
+4	按	àn	to press
+4	能力	nénglì	ability
+4	力气	lìqi	strength
+4	信心	xìnxīn	confidence
+4	爱心	àixīn	compassion; caring
+4	人数	rénshù	number of people
+4	增长	zēngzhǎng	to grow
+4	道路	dàolù	road
+4	公路	gōnglù	highway
+4	江	jiāng	river
+4	深	shēn	deep
+4	轻	qīng	light (in weight)
+4	桶	tǒng	bucket
+4	满	mǎn	full
+4	指出	zhǐchū	to point out
+4	作用	zuòyòng	effect
+4	本来	běnlái	originally
+4	当时	dāngshí	at the time
+4	掉	diào	to drop; to fall
+4	红包	hóngbāo	red envelope
+5	小姐	xiǎojie	Miss; young lady
+5	支	zhī	measure word for pens and pencils
+5	副	fù	measure word for glasses
+5	天气预报	tiānqì yùbào	weather forecast
+5	糟糕	zāogāo	bad; terrible
+5	迷路	mílù	get lost
+5	填	tián	fill in
+5	抽烟	chōuyān	smoke
+5	挤	jǐ	crowded
+5	邮局附近	yóujú fùjìn	near the post office
+5	吵	chǎo	argue; noisy
+5	邮局	yóujú	post office
+5	填表格	tián biǎogé	fill in a form
+5	握手	wòshǒu	shake hands
+5	整齐	zhěngqí	neat
+5	陌生	mòshēng	unfamiliar
+5	减肥	jiǎnféi	be on a diet
+5	握过手	wòguo shǒu	have shaken hands
+5	合作过	hézuò guo	have worked together
+5	打扮	dǎban	dress up
+5	抽	chōu	smoke
+5	穷	qióng	poor
+5	合作	hézuò	work together
+5	减肥成功	jiǎnféi chénggōng	lose the weight
+5	信封	xìnfēng	envelope
+5	打破	dǎpò	break
 5	蔬菜	shūcài	vegetables
 5	伟大	wěidà	great
 5	简历	jiǎnlì	résumé
-5	花瓶	huāpíng	vase
 5	打碎	dǎsuì	smash; break
-5	出院	chūyuàn	leave hospital
-5	说谎	shuōhuǎng	lie
-5	待	dāi	stay
 5	记忆力	jìyìlì	memory
+5	员工	yuángōng	staff; employee
+5	不然	bùrán	otherwise
+6	顶	dǐng	measure word for hats
+6	黄河	Huánghé	the Yellow River
+6	干燥	gānzào	dry
+6	付款	fùkuǎn	pay
+6	理完发	lǐwán fà	get a haircut
+7	苗条	miáotiao	slim
+7	变苗条	biàn miáotiao	slim down
+7	说谎	shuōhuǎng	lie

@@ -32,7 +32,8 @@ export interface Drill {
   /** The starting sentence, which identifies the drill in saved history. */
   id: string;
   level: number;
-  difficulty: Difficulty;
+  /** The sentence structure, at levels that split drills by structure. */
+  difficulty?: Difficulty;
   /** The Tatoeba sentence the drill started from, if any. */
   source?: { id: string; author: string };
   steps: Step[];
@@ -77,7 +78,10 @@ export function parseDrills(text: string, language: TargetLanguage): Drill[] {
   const blocks = text.replace(/^\/\/.*$/gm, "").split(/^# /m).slice(1);
   return blocks.map((block) => {
     const [heading, ...lines] = block.trim().split("\n");
-    const [level, difficulty, tatoebaId, author] = heading.trim().split(" ");
+    // "# level [structure] [tatoeba-id author]": the structure is left out at mixed levels.
+    const [level, ...rest] = heading.trim().split(/\s+/);
+    const difficulty = DIFFICULTIES.find((d) => d === rest[0]);
+    const [tatoebaId, author] = difficulty ? rest.slice(1) : rest;
     const sentences = lines
       .filter((line) => line.trim())
       .map((line) => {
@@ -92,7 +96,7 @@ export function parseDrills(text: string, language: TargetLanguage): Drill[] {
     return {
       id: sentences[0].words.join(""),
       level: Number(level),
-      difficulty: difficulty as Difficulty,
+      difficulty,
       source: tatoebaId ? { id: tatoebaId, author } : undefined,
       steps: sentences.slice(1).map(({ cue, ...after }, i) => ({ cue, before: sentences[i], after })),
     };

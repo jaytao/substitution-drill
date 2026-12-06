@@ -26,12 +26,22 @@ export interface TargetLanguage {
   endings: string;
   /** How a level is shown, like "HSK 3". Levels are numbered from 1, easiest first. */
   levelLabel: (level: number) => string;
-  /** The share of each level's drills to aim for in each structure. Later levels use the last row. */
+  /**
+   * Levels up to this one split their drills by sentence structure, so beginners can start with
+   * short sentences. Later levels mix every structure in one group, and their drills name none.
+   */
+  structuredLevels: number;
+  /** The share of each structured level's drills to aim for in each structure, one row per level. */
   structureMix: Record<Difficulty, number>[];
   /** The most words a step may change: the cue and words that change with it, like a measure word. */
   maxChangedWords: number;
-  /** At most this many of a drill's cues may come from lower levels (level 2 and up). */
-  maxBelowLevel: number;
+  /**
+   * How many cues a drill may have. Each cue should teach something, so a drill stops when the
+   * level runs out of words that fit the sentence rather than padding with easy ones.
+   */
+  cues: { min: number; max: number };
+  /** The largest share of a drill's cues that may come from lower levels (level 2 and up), rounded down. */
+  maxBelowShare: number;
   /**
    * Words that may appear in any number of drills: pronouns, particles, measure words, numbers and
    * the most basic verbs. Every other word counts towards the limits on repeating words across drills.

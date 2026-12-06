@@ -9,17 +9,19 @@ export const zh: TargetLanguage = {
   punctuation: "，。？！",
   stop: "。",
   endings: "。？！",
-  levelLabel: (level) => `HSK ${level}`,
+  // HSK 3.0 levels 1–6, then the combined 7–9 band as level 7.
+  levelLabel: (level) => (level >= 7 ? "HSK 7–9" : `HSK ${level}`),
+  // From HSK 3 the structures add little, so each level is one mixed group.
+  structuredLevels: 2,
   structureMix: [
     { simple: 0.4, medium: 0.4, complex: 0.2 },
     { simple: 0.3, medium: 0.4, complex: 0.3 },
-    { simple: 0.2, medium: 0.4, complex: 0.4 },
-    { simple: 0.15, medium: 0.35, complex: 0.5 },
-    { simple: 0.1, medium: 0.3, complex: 0.6 },
   ],
   // One word, plus its measure word if it has one.
   maxChangedWords: 2,
-  maxBelowLevel: 4,
+  cues: { min: 5, max: 10 },
+  // One in five: 2 of 10 cues, 1 of 5 to 9.
+  maxBelowShare: 0.2,
   freeWords: (
     "我 你 他 她 它 我们 你们 他们 她们 大家 自己 " +
     "的 了 着 过 得 地 吗 呢 吧 啊 很 太 真 非常 都 也 就 才 还 又 再 只 不 没 没有 别 " +

@@ -25,10 +25,12 @@ export interface DictionarySource {
 }
 
 export interface LevelSource {
-  /** The lists' name, like "HSK 2.0". */
+  /** The lists' name, like "HSK 3.0". */
   name: string;
   /** A word's official level, and the listed words it was worked out from. */
   level(word: string): { level?: number; parts: string[] };
+  /** Every listed word with its level and the kind of word it is, like "nouns", if the lists say. */
+  list?: { word: string; level: number; kind: string }[];
 }
 
 export interface SeedSource {

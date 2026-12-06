@@ -14,7 +14,8 @@
     "check": "node scripts/check.ts",
     "lint": "node scripts/lint.ts",
     "words": "node scripts/words.ts",
-    "format": "node scripts/format.ts"
+    "format": "node scripts/format.ts",
+    "gaps": "node scripts/gaps.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

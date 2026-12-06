@@ -15,7 +15,8 @@ export const maxDrillsPerCueInSetting = (drills: number) => Math.max(2, Math.cei
 export const MAX_DRILLS_PER_WORD = 8;
 export const MAX_DRILLS_PER_WORD_IN_LEVEL = 5;
 
-export const settingOf = (d: Drill) => `${d.level} ${d.difficulty}`;
+/** A drill's setting: its level, and its structure at levels that have them. */
+export const settingOf = (d: Drill) => (d.difficulty ? `${d.level} ${d.difficulty}` : `${d.level}`);
 
 /** Every cue word with the settings of the drills that use it, counting each drill once. */
 export function cueUses(drills: Drill[]) {
@@ -46,7 +47,13 @@ export function wordUses(drills: Drill[], language: TargetLanguage) {
 export const wordIsFull = (levels: number[], level: number) =>
   levels.length >= MAX_DRILLS_PER_WORD || levels.filter((l) => l === level).length >= MAX_DRILLS_PER_WORD_IN_LEVEL;
 
-/** A level's target share of drills in each structure. Levels past the language's table use its last row. */
+/** How many of a drill's cues may come from lower levels. */
+export const maxBelowLevel = (language: TargetLanguage, cues: number) => Math.floor(cues * language.maxBelowShare);
+
+/** Whether a level splits its drills by sentence structure. */
+export const isStructured = (language: TargetLanguage, level: number) => level <= language.structuredLevels;
+
+/** A structured level's target share of drills in each structure. */
 export const structureMix = (language: TargetLanguage, level: number) =>
   language.structureMix[Math.min(level, language.structureMix.length) - 1];
 

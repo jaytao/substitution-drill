@@ -5,7 +5,7 @@ import type { History } from "./history.ts";
 const NEED_WEIGHT = 3;
 
 /**
- * Picks the next drill at random from the chosen levels and structures: from the new ones if any
+ * Picks the next drill at random from the chosen levels, and the chosen structures at levels that have them: from the new ones if any
  * are left, otherwise from the half not seen for longest. Drills with missed or looked-up words are
  * more likely.
  */
@@ -14,7 +14,7 @@ export function chooseDrill(
 ): Drill {
   const lastUsed = (d: Drill) => history.lastUsed[d.id] ?? 0;
   const options = drills
-    .filter((d) => difficulties.includes(d.difficulty) && levels.includes(d.level))
+    .filter((d) => levels.includes(d.level) && (!d.difficulty || difficulties.includes(d.difficulty)))
     .sort((a, b) => lastUsed(a) - lastUsed(b));
   const unseen = options.filter((d) => !lastUsed(d));
   const pool = unseen.length ? unseen : options.slice(0, Math.ceil(options.length / 2));

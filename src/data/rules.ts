@@ -5,15 +5,17 @@ import type { TargetLanguage } from "../languages/types.ts";
 import type { Course } from "./course.ts";
 import {
   cueUses,
+  isStructured,
   MAX_DRILLS_PER_WORD,
   MAX_DRILLS_PER_WORD_IN_LEVEL,
   maxDrillsPerCue,
+  maxBelowLevel,
   maxDrillsPerCueInSetting,
   settingOf,
   wordUses,
 } from "./limits.ts";
 
-/** Every level and structure needs at least this many drills. */
+/** Every level, and every structure at levels split by structure, needs at least this many drills. */
 export const MIN_DRILLS_PER_SETTING = 3;
 
 export type Data = Omit<Course, "maxLevel">;
@@ -45,15 +47,25 @@ export const checks: Record<string, (data: Data) => string[]> = {
     const maxLevel = Math.max(...drills.map((d) => d.level));
     const problems: string[] = [];
     for (let level = 1; level <= maxLevel; level++) {
-      for (const difficulty of DIFFICULTIES) {
+      for (const difficulty of isStructured(language, level) ? DIFFICULTIES : [undefined]) {
         const count = drills.filter((d) => d.level === level && d.difficulty === difficulty).length;
         if (count < MIN_DRILLS_PER_SETTING) {
-          problems.push(`${language.levelLabel(level)} ${difficulty} has ${count}, needs ${MIN_DRILLS_PER_SETTING}`);
+          const setting = [language.levelLabel(level), difficulty].filter(Boolean).join(" ");
+          problems.push(`${setting} has ${count}, needs ${MIN_DRILLS_PER_SETTING}`);
         }
       }
     }
     return problems;
   },
+
+  "drills name a structure only at levels split by structure": ({ drills, language }) =>
+    drills.flatMap((d) =>
+      isStructured(language, d.level) && !d.difficulty
+        ? [`${start(d, language)} needs a structure: ${language.levelLabel(d.level)} is split by structure`]
+        : !isStructured(language, d.level) && d.difficulty
+          ? [`${start(d, language)} shouldn't name a structure: ${language.levelLabel(d.level)} mixes them`]
+          : [],
+    ),
 
   "drills only use listed words": ({ drills, dictionary, language }) => {
     const used = drills.flatMap((d) => d.steps.flatMap((s) => [...s.before.words, ...s.after.words]));
@@ -78,9 +90,11 @@ export const checks: Record<string, (data: Data) => string[]> = {
       ),
     ),
 
-  "drills have 10 clear cues": ({ drills, dictionary, language }) =>
+  "drills have enough clear cues": ({ drills, dictionary, language }) =>
     drills.flatMap((d) => {
-      const problems = d.steps.length === 10 ? [] : [`${start(d, language)} has ${d.steps.length} cues, needs 10`];
+      const { min, max } = language.cues;
+      const n = d.steps.length;
+      const problems = n >= min && n <= max ? [] : [`${start(d, language)} has ${n} cues, needs ${min} to ${max}`];
       for (const step of d.steps) {
         const label = `${text(step.after.words, language)} (drill ${start(d, language)})`;
         const { before, after } = changed(step);
@@ -118,7 +132,7 @@ export const checks: Record<string, (data: Data) => string[]> = {
       .filter((d) => d.level > 1)
       .flatMap((d) => {
         const below = d.steps.map((s) => s.cue).filter((c) => (dictionary.get(c)?.level ?? d.level) < d.level);
-        const most = language.maxBelowLevel;
+        const most = maxBelowLevel(language, d.steps.length);
         return below.length > most
           ? [`${start(d, language)} has ${below.length} cues below ${language.levelLabel(d.level)} (at most ${most}): ${below.join(" ")}`]
           : [];

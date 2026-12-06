@@ -1,5 +1,5 @@
 // Tidies a target language's data files: npm run format
-// words.tsv is sorted by level, and drills.txt by level and structure, keeping the order within each.
+// words.tsv is sorted by level, and drills.txt by level and then structure, where a level has them, keeping the order within each.
 import { readFileSync, writeFileSync } from "node:fs";
 import { DIFFICULTIES } from "../src/drills.ts";
 import { drillsFile, wordsFile } from "./load.ts";
@@ -30,11 +30,12 @@ function formatDrills(text: string) {
     .split(/^(?=# )/m)
     .map((block) => {
       const [heading, ...lines] = block.trim().split("\n");
-      const [level, difficulty, ...rest] = heading.slice(2).trim().split(/\s+/);
+      const [level, ...rest] = heading.slice(2).trim().split(/\s+/);
       return {
         level: Number(level),
-        order: DIFFICULTIES.indexOf(difficulty as (typeof DIFFICULTIES)[number]),
-        text: [["#", level, difficulty, ...rest].join(" "), ...lines.filter((l) => l.trim()).map(formatSentence)].join("\n"),
+        // Mixed levels name no structure, so their drills keep their order.
+        order: DIFFICULTIES.indexOf(rest[0] as (typeof DIFFICULTIES)[number]),
+        text: [["#", level, ...rest].join(" "), ...lines.filter((l) => l.trim()).map(formatSentence)].join("\n"),
       };
     });
   blocks.sort((a, b) => a.level - b.level || a.order - b.order);

@@ -19,7 +19,7 @@ export function SummaryScreen({ right, total, drill, history, settings, onStart,
   // Only suggest a structure when one is chosen; a mix is already a deliberate choice.
   const suggestion = settings.difficulties.length === 1 ? suggestDifficulty(history, drill) : undefined;
   const harder =
-    suggestion && DIFFICULTIES.indexOf(suggestion) > DIFFICULTIES.indexOf(drill.difficulty);
+    suggestion && drill.difficulty && DIFFICULTIES.indexOf(suggestion) > DIFFICULTIES.indexOf(drill.difficulty);
   return (
     <main>
       <div className="content summary">
