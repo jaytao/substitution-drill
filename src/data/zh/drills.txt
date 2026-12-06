@@ -2745,3 +2745,125 @@
 我 到 家 才 发现 [红包] 掉 了 | Only when I got home did I notice I'd dropped the red envelope.
 我 到 家 才 发现 [证件] 掉 了 | Only when I got home did I notice I'd dropped my ID.
 我 到 [使馆] 才 发现 证件 掉 了 | Only when I got to the embassy did I notice I'd dropped my ID.
+
+# 4 432983 aliene
+我 想 和 你 谈谈 价钱 | I'd like to discuss the price with you.
+我 想 和 你 谈谈 [费用] | I'd like to discuss the costs with you.
+我 想 和 你 谈谈 [工资] | I'd like to discuss the pay with you.
+我 想 和 你 谈谈 [奖金] | I'd like to discuss the bonus with you.
+我 想 和 你 谈谈 [条件] | I'd like to discuss the terms with you.
+我 想 和 你 谈谈 [生意] | I'd like to talk business with you.
+
+# 4 2051009 fercheung
+这 个 问题 很 严重 | This problem is serious.
+这 个 问题 很 [普遍] | This problem is very common.
+这 种 [情况] 很 普遍 | This kind of situation is very common.
+这 种 情况 很 [正常] | This kind of situation is normal.
+这 种 情况 很 [少见] | This kind of situation is rare.
+这 种 [方式] 很 少见 | This approach is rare.
+这 种 方式 很 [直接] | This approach is very direct.
+
+# 4 3076570 tommyfang95
+有些 人 在 入口 等 着 | Some people are waiting at the entrance.
+有些 [乘客] 在 入口 等 着 | Some passengers are waiting at the entrance.
+有些 乘客 在 [出口] 等 着 | Some passengers are waiting at the exit.
+有些 乘客 在 出口 [吸烟] | Some passengers are smoking at the exit.
+有些 [男士] 在 出口 吸烟 | Some men are smoking at the exit.
+有些 [少年] 在 出口 吸烟 | Some teenagers are smoking at the exit.
+
+# 4
+他们 父子 俩 感情 很 好 | The father and son are very close.
+他们 [母女] 俩 感情 很 好 | The mother and daughter are very close.
+他们 [父女] 俩 感情 很 好 | The father and daughter are very close.
+他们 父女 俩 感情 很 [深] | The father and daughter are deeply attached.
+他们 [母子] 俩 感情 很 深 | The mother and son are deeply attached.
+他们 [师生] 俩 感情 很 深 | The teacher and student are deeply attached.
+
+# 4 3890949 trieuho
+他 的 体温 高于 正常 水平 | His temperature is above normal.
+他 的 体温 [低于] 正常 水平 | His temperature is below normal.
+他 的 [体重] 低于 正常 水平 | His weight is below normal.
+他 的 体重 [超过] 正常 水平 | His weight is above normal.
+他 的 体重 超过 [标准] | His weight is over the standard.
+他 的 体重 [符合] 标准 | His weight meets the standard.
+他 的 [条件] 符合 标准 | His qualifications meet the standard.
+
+# 4 512118 fucongcong
+他 很 难 接受 自己 的 失败 | He finds it hard to accept his failure.
+他 很 难 [面对] 自己 的 失败 | He finds it hard to face his failure.
+他 很 难 面对 自己 的 [错误] | He finds it hard to face his mistakes.
+他 很 难 面对 自己 的 [缺点] | He finds it hard to face his shortcomings.
+他 很 难 面对 自己 的 [压力] | He finds it hard to face the pressure he's under.
+他 很 难 面对 自己 的 [内心] | He finds it hard to face his true feelings.
+
+# 4 1899482 fercheung
+你 喜欢 什么 味 的 酸奶 ？ | What flavor of yogurt do you like?
+你 喜欢 什么 [牌子] 的 酸奶 ？ | What brand of yogurt do you like?
+你 喜欢 什么 牌子 的 [茶叶] ？ | What brand of tea do you like?
+你 喜欢 什么 牌子 的 [表] ？ | What brand of watch do you like?
+你 喜欢 什么 牌子 的 [背包] ？ | What brand of backpack do you like?
+你 [背] 什么 牌子 的 背包 ？ | What brand of backpack do you carry?
+
+# 4 343869 fucongcong
+她 在 一 个 小时 内 完成 了 功课 | She finished her homework within an hour.
+她 在 一 个 小时 内 完成 了 [作文] | She finished her essay within an hour.
+她 在 一 个 小时 内 完成 了 [任务] | She finished the task within an hour.
+她 在 一 个 [星期] 内 完成 了 任务 | She finished the task within a week.
+她 在 一 个 星期 内 完成 了 [调查] | She finished the survey within a week.
+她 在 一 个 星期 内 完成 了 [研究] | She finished the research within a week.
+
+# 4
+你 一 个 月 赚 多少 钱 ？ | How much do you earn a month?
+你 一 个 月 [存] 多少 钱 ？ | How much do you save a month?
+你 一 个 月 [浪费] 多少 钱 ？ | How much money do you waste a month?
+你 一 个 月 [剩] 多少 钱 ？ | How much money do you have left each month?
+你 一 个 月 [付] 多少 钱 ？ | How much do you pay a month?
+你 一 个 月 付 多少 [房租] ？ | How much rent do you pay a month?
+
+# 4 1313815 vicch
+他 在 世界 各地 都 有 朋友 | He has friends all over the world.
+他 在 世界 各地 都 有 [生意] | He has business all over the world.
+他 在 [全球] 各地 都 有 生意 | He has business all around the globe.
+他 在 [全国] 各地 都 有 生意 | He has business all over the country.
+他 在 全国 各地 都 有 [读者] | He has readers all over the country.
+他 在 全国 各地 都 有 [听众] | He has listeners all over the country.
+
+# 4 801919 eastasiastudent
+我 对 那 天 的 印象 很 深 | That day left a deep impression on me.
+我 对 那 段 [日子] 的 印象 很 深 | That period of my life left a deep impression on me.
+我 对 那 段 [经历] 的 印象 很 深 | That experience left a deep impression on me.
+我 对 那 位 [作家] 的 印象 很 深 | That writer left a deep impression on me.
+我 对 那 位 作家 的 印象 很 [好] | I have a good impression of that writer.
+我 对 那 位 [售票员] 的 印象 很 好 | I have a good impression of that ticket seller.
+
+# 4
+他 的 一生 很 幸福 | He had a happy life.
+他 的 一生 很 [苦] | He had a hard life.
+他 的 [童年] 很 苦 | He had a hard childhood.
+他 的 童年 很 [普通] | He had a very ordinary childhood.
+他 的 [人生] 很 普通 | His life has been very ordinary.
+他 的 人生 很 [丰富] | His life has been very full.
+
+# 4
+这 道 菜 的 味道 很 好 | This dish tastes good.
+这 道 菜 的 味道 很 [苦] | This dish tastes bitter.
+这 种 [茶叶] 的 味道 很 苦 | This tea tastes bitter.
+这 种 茶叶 的 味道 很 [香] | This tea has a lovely aroma.
+这 种 茶叶 [闻] 起来 很 香 | This tea smells lovely.
+这 种 [食物] 闻 起来 很 香 | This food smells delicious.
+
+# 4 839152 U2FS
+最近 三 个 月 ， 价钱 涨 了 很 多 | Prices have gone up a lot in the last three months.
+最近 三 个 月 ， 价钱 [降] 了 很 多 | Prices have come down a lot in the last three months.
+最近 三 个 月 ， [费用] 降 了 很 多 | Costs have come down a lot in the last three months.
+最近 三 个 月 ， [房租] 降 了 很 多 | Rents have come down a lot in the last three months.
+最近 三 个 月 ， [体重] 降 了 很 多 | My weight has come down a lot in the last three months.
+最近 三 个 月 ， 体重 [减] 了 很 多 | I've lost a lot of weight in the last three months.
+
+# 4 13878972 jan_OkulaJu
+抱歉 ， 请问 这 附近 有 咖啡馆 吗 ？ | Sorry, is there a café near here?
+抱歉 ， 请问 这 附近 有 [理发店] 吗 ？ | Sorry, is there a barber's near here?
+抱歉 ， 请问 这 附近 有 [加油站] 吗 ？ | Sorry, is there a gas station near here?
+抱歉 ， 请问 这 附近 有 [大使馆] 吗 ？ | Sorry, is there an embassy near here?
+抱歉 ， 请问 这 附近 有 [停车场] 吗 ？ | Sorry, is there a parking lot near here?
+抱歉 ， 请问 这 附近 有 [健身房] 吗 ？ | Sorry, is there a gym near here?
