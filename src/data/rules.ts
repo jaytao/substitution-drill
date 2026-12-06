@@ -3,7 +3,15 @@
 import { changed, DIFFICULTIES, joinWords, type Drill } from "../drills.ts";
 import type { TargetLanguage } from "../languages/types.ts";
 import type { Course } from "./course.ts";
-import { cueUses, maxDrillsPerCue, maxDrillsPerCueInSetting, settingOf } from "./limits.ts";
+import {
+  cueUses,
+  MAX_DRILLS_PER_WORD,
+  MAX_DRILLS_PER_WORD_IN_LEVEL,
+  maxDrillsPerCue,
+  maxDrillsPerCueInSetting,
+  settingOf,
+  wordUses,
+} from "./limits.ts";
 
 /** Every level and structure needs at least this many drills. */
 export const MIN_DRILLS_PER_SETTING = 3;
@@ -129,4 +137,23 @@ export const checks: Record<string, (data: Data) => string[]> = {
         : [];
     });
   },
+};
+
+/**
+ * Rules the bank should follow but that older drills may still break. `npm run check` lists these
+ * without failing, and `npm run lint` refuses a draft that adds to them.
+ */
+export const warnings: Record<string, (data: Data) => string[]> = {
+  "words rarely repeat across drills": ({ drills, language }) =>
+    [...wordUses(drills, language)].flatMap(([word, levels]) => {
+      const problems: string[] = [];
+      if (levels.length > MAX_DRILLS_PER_WORD)
+        problems.push(`${word} is in ${levels.length} drills (at most ${MAX_DRILLS_PER_WORD})`);
+      for (const level of new Set(levels)) {
+        const here = levels.filter((l) => l === level).length;
+        if (here > MAX_DRILLS_PER_WORD_IN_LEVEL)
+          problems.push(`${word} is in ${here} ${language.levelLabel(level)} drills (at most ${MAX_DRILLS_PER_WORD_IN_LEVEL})`);
+      }
+      return problems;
+    }),
 };

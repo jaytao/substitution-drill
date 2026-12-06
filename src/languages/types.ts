@@ -32,6 +32,11 @@ export interface TargetLanguage {
   maxChangedWords: number;
   /** At most this many of a drill's cues may come from lower levels (level 2 and up). */
   maxBelowLevel: number;
+  /**
+   * Words that may appear in any number of drills: pronouns, particles, measure words, numbers and
+   * the most basic verbs. Every other word counts towards the limits on repeating words across drills.
+   */
+  freeWords: string[];
   /** Base languages with complete translations and glosses. The first is used for untagged ones. */
   bases: BaseCode[];
   /** What each structure means for this language, with an example, in each base language. */

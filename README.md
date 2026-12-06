@@ -40,9 +40,9 @@ Helper scripts, which `/add-drills` also uses:
 | Command | What it does |
 |---|---|
 | `npm run status` | Counts drills for each level and structure |
-| `npm run check` | Lists every problem in the drills and dictionary, in plain language |
+| `npm run check` | Lists every problem in the drills and dictionary, in plain language, then warnings such as words in too many drills that older drills may still break |
 | `npm run lint` | Checks a draft of new drills in `.cache/draft.txt` against the rules and the existing bank; `-- --append` adds it to `drills.txt` once it passes |
-| `npm run cues -- 3 medium` | Shows which cue words are used up at a setting, and which have never been cued |
+| `npm run cues -- 3 medium` | Shows which words are used up at a setting, and which are in no drill yet |
 | `npm run seeds -- 3 20` | Prints 20 unused Tatoeba sentences that fit HSK 3 |
 | `npm run words` | Lists words the drills use that the dictionary lacks; `-- --add` adds them with pinyin and HSK level, `-- --verify` checks all pinyin, and `-- --levels` checks levels against the official HSK 2.0 lists |
 | `npm run format` | Sorts the dictionary by level and the drills by level and structure, and tidies spacing |

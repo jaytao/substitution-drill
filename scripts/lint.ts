@@ -7,7 +7,7 @@
 // new cue whose official level is above the drill's is.
 import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { joinWords, parseDrills, type Drill } from "../src/drills.ts";
-import { checks } from "../src/data/rules.ts";
+import { checks, warnings } from "../src/data/rules.ts";
 import { args, drillsFile, language, load, root, sources } from "./load.ts";
 
 const append = args.includes("--append");
@@ -69,7 +69,7 @@ if (tooHard.length) {
   console.log(`\n✗ new cues above the drill's level in ${levels.name}`);
   for (const problem of tooHard) console.log(`  ${problem}`);
 }
-for (const [name, check] of Object.entries(checks)) {
+for (const [name, check] of Object.entries({ ...checks, ...warnings })) {
   if (name === NOT_YET) continue;
   const before = new Set(check(data));
   const problems = check(combined).filter((p) => !before.has(p));

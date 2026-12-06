@@ -419,6 +419,201 @@
 [篮球比赛] 什么时候 结束 ？ | When does the basketball game end?
 [历史课] 什么时候 结束 ？ | When does history class end?
 
+# 3 simple
+我 的 鼻子 很 疼 | My nose hurts.
+我 的 [耳朵] 很 疼 | My ear hurts.
+[叔叔] 的 耳朵 很 疼 | My uncle's ear hurts.
+叔叔 的 [脚] 很 疼 | My uncle's foot hurts.
+叔叔 的 脚 很 [大] | My uncle's feet are big.
+叔叔 的 [鞋] 很 大 | My uncle's shoes are big.
+叔叔 的 鞋 很 [旧] | My uncle's shoes are old.
+叔叔 的 [行李箱] 很 旧 | My uncle's suitcase is old.
+[医生] 的 行李箱 很 旧 | The doctor's suitcase is old.
+医生 的 行李箱 很 [特别] | The doctor's suitcase is unusual.
+医生 的 [伞] 很 特别 | The doctor's umbrella is unusual.
+
+# 3 simple 11837742 Lemmih
+那 个 杯子 是 我 的 | That cup is mine.
+那 个 [盘子] 是 我 的 | That plate is mine.
+那 个 盘子 是 [客人] 的 | That plate is the guest's.
+那 双 [筷子] 是 客人 的 | Those chopsticks are the guest's.
+那 双 [皮鞋] 是 客人 的 | Those leather shoes are the guest's.
+那 双 皮鞋 是 [阿姨] 的 | Those leather shoes are my aunt's.
+那 条 [裙子] 是 阿姨 的 | That skirt is my aunt's.
+那 条 裙子 是 [邻居] 的 | That skirt is the neighbor's.
+那 辆 [车] 是 邻居 的 | That car is the neighbor's.
+那 辆 车 是 [同事] 的 | That car is my coworker's.
+那 辆 车 是 [老师] 的 | That car is the teacher's.
+
+# 3 simple 4625747 Yashanti
+我 要 去 银行 了 | I'm going to the bank now.
+我 要 去 [超市] 了 | I'm going to the supermarket now.
+[哥哥] 要 去 超市 了 | My older brother is going to the supermarket now.
+哥哥 要 去 [图书馆] 了 | My older brother is going to the library now.
+哥哥 要 去 [北方] 了 | My older brother is going to the north.
+哥哥 要 [离开] 北方 了 | My older brother is leaving the north.
+哥哥 要 离开 [中国] 了 | My older brother is leaving China.
+哥哥 要 [回] 中国 了 | My older brother is going back to China.
+哥哥 要 回 [办公室] 了 | My older brother is going back to the office now.
+[邻居] 要 回 办公室 了 | The neighbor is going back to the office now.
+邻居 要 回 [公司] 了 | The neighbor is going back to the office now.
+
+# 3 simple
+他 每天 早上 都 跑步 | He goes running every morning.
+他 每天 早上 都 [锻炼] | He exercises every morning.
+他 每天 [晚上] 都 锻炼 | He exercises every evening.
+他 每天 晚上 都 [洗澡] | He takes a bath every evening.
+[校长] 每天 晚上 都 洗澡 | The principal takes a bath every evening.
+校长 每天 晚上 都 看 [新闻] | The principal watches the news every evening.
+校长 每天 [中午] 都 看 新闻 | The principal watches the news every day at noon.
+校长 每天 中午 都 [上网] | The principal goes online every day at noon.
+校长 每天 中午 都 [检查] 作业 | The principal checks homework every day at noon.
+[老师] 每天 中午 都 检查 作业 | The teacher checks homework every day at noon.
+老师 每天 [下午] 都 检查 作业 | The teacher checks homework every afternoon.
+
+# 3 simple
+这 条 街道 很 干净 | This street is very clean.
+这 条 街道 很 [安静] | This street is very quiet.
+这 个 [城市] 很 安静 | This city is very quiet.
+这 个 城市 很 [有名] | This city is very famous.
+这 个 [公园] 很 有名 | This park is very famous.
+这 个 公园 很 [漂亮] | This park is very pretty.
+这 个 [花园] 很 漂亮 | This garden is very pretty.
+这 个 花园 很 [小] | This garden is very small.
+这 个 [房间] 很 小 | This room is very small.
+这 个 房间 很 [舒服] | This room is very comfortable.
+这 张 [床] 很 舒服 | This bed is very comfortable.
+
+# 3 simple
+我 昨天 在 超市 遇到 了 老师 | Yesterday I ran into the teacher at the supermarket.
+我 昨天 在 [银行] 遇到 了 老师 | Yesterday I ran into the teacher at the bank.
+我 昨天 在 银行 遇到 了 [医生] | Yesterday I ran into the doctor at the bank.
+我 [刚才] 在 银行 遇到 了 医生 | I just ran into the doctor at the bank.
+我 刚才 在 [图书馆] 遇到 了 医生 | I just ran into the doctor at the library.
+我 刚才 在 图书馆 遇到 了 [同事] | I just ran into my coworker at the library.
+我 刚才 在 [电梯] 里 遇到 了 同事 | I just ran into my coworker in the elevator.
+我 刚才 在 电梯 里 [看见] 了 同事 | I just saw my coworker in the elevator.
+我 刚才 在 [楼下] 看见 了 同事 | I just saw my coworker downstairs.
+我 刚才 在 楼下 看见 了 [服务员] | I just saw the waiter downstairs.
+我 刚才 在 [花园] 里 看见 了 服务员 | I just saw the waiter in the garden.
+
+# 3 simple
+他 的 汉语水平 提高 了 | His Chinese has improved.
+他 的 [成绩] 提高 了 | His grades have improved.
+[哥哥] 的 成绩 提高 了 | My older brother's grades have improved.
+哥哥 的 成绩 [变] 好 了 | My older brother's grades have gotten better.
+哥哥 的 [身体] 变 好 了 | My older brother's health has gotten better.
+哥哥 的 身体 变 [差] 了 | My older brother's health has gotten worse.
+[爸爸] 的 身体 变 差 了 | Dad's health has gotten worse.
+爸爸 的 [耳朵] 变 差 了 | Dad's hearing has gotten worse.
+爸爸 的 [眼睛] 变 差 了 | Dad's eyesight has gotten worse.
+[司机] 的 眼睛 变 差 了 | The driver's eyesight has gotten worse.
+司机 的 眼睛 变 [坏] 了 | The driver's eyes have gone bad.
+
+# 3 simple
+我 想 买 一 双 鞋 | I want to buy a pair of shoes.
+我 想 买 一 双 [皮鞋] | I want to buy a pair of leather shoes.
+我 想 买 一 件 [衣服] | I want to buy an item of clothing.
+我 想 买 一 条 [裤子] | I want to buy a pair of trousers.
+我 想 [换] 一 条 裤子 | I want to change into a different pair of trousers.
+我 想 换 一 件 [衬衫] | I want to change into a different shirt.
+我 想 换 一 块 [手表] | I want to get a different watch.
+[儿子] 想 换 一 块 手表 | My son wants to get a different watch.
+儿子 想 换 一 个 [书包] | My son wants to get a different schoolbag.
+儿子 想 [借] 一 个 书包 | My son wants to borrow a schoolbag.
+儿子 想 借 一 本 [词典] | My son wants to borrow a dictionary.
+
+# 3 simple
+他 每天 坐 地铁 去 公司 | He takes the subway to the office every day.
+他 每天 坐 [公共汽车] 去 公司 | He takes the bus to the office every day.
+他 每天 坐 公共汽车 去 [机场] | He takes the bus to the airport every day.
+他 每天 坐 公共汽车 去 [公园] | He takes the bus to the park every day.
+他 [周末] 坐 公共汽车 去 公园 | He takes the bus to the park on weekends.
+他 周末 骑 [自行车] 去 公园 | He rides his bike to the park on weekends.
+他 周末 骑 自行车 去 [爬山] | He rides his bike to go hiking on weekends.
+他 [经常] 骑 自行车 去 爬山 | He often rides his bike to go hiking.
+他 经常 骑 自行车 去 [打篮球] | He often rides his bike to play basketball.
+他 经常 骑 自行车 去 [动物园] | He often rides his bike to the zoo.
+[孩子们] 经常 骑 自行车 去 动物园 | The children often ride their bikes to the zoo.
+
+# 3 simple
+我 很 喜欢 吃 面条 | I really like eating noodles.
+我 很 喜欢 吃 [面包] | I really like eating bread.
+我 很 喜欢 吃 [蛋糕] | I really like eating cake.
+我 很 喜欢 [做] 蛋糕 | I really like making cakes.
+我 很 喜欢 做 [游戏] | I really like playing games.
+我 很 喜欢 [玩] 游戏 | I really like playing games.
+[弟弟] 很 喜欢 玩 游戏 | My younger brother really likes playing games.
+弟弟 很 喜欢 [唱歌] | My younger brother really likes singing.
+弟弟 很 喜欢 [画画] | My younger brother really likes drawing.
+弟弟 很 喜欢 讲 [故事] | My younger brother really likes telling stories.
+弟弟 很 [害怕] 讲 故事 | My younger brother is really afraid of telling stories.
+
+# 3 simple
+天气 越来越 热 | The weather is getting hotter and hotter.
+天气 越来越 [冷] | The weather is getting colder and colder.
+[房间] 越来越 冷 | The room is getting colder and colder.
+房间 越来越 [干净] | The room is getting cleaner and cleaner.
+[街道] 越来越 干净 | The streets are getting cleaner and cleaner.
+街道 越来越 [安静] | The streets are getting quieter and quieter.
+[城市] 越来越 安静 | The city is getting quieter and quieter.
+城市 越来越 [方便] | Life in the city is getting more and more convenient.
+[地铁] 越来越 方便 | The subway is getting more and more convenient.
+地铁 越来越 [贵] | The subway is getting more and more expensive.
+地铁 越来越 [快] | The subway is getting faster and faster.
+
+# 3 simple
+这 个 蛋糕 很 甜 | This cake is very sweet.
+这 个 [苹果] 很 甜 | This apple is very sweet.
+这 个 苹果 很 [新鲜] | This apple is very fresh.
+这 个 [西瓜] 很 新鲜 | This watermelon is very fresh.
+这 个 西瓜 很 [大] | This watermelon is very big.
+这 个 [盘子] 很 大 | This plate is very big.
+这 个 盘子 很 [干净] | This plate is very clean.
+这 个 [冰箱] 很 干净 | This refrigerator is very clean.
+这 个 冰箱 很 [旧] | This refrigerator is very old.
+这 个 [空调] 很 旧 | This air conditioner is very old.
+这 个 空调 很 [奇怪] | This air conditioner is very strange.
+
+# 3 simple 11837133 Lemmih
+我 正在 学习 汉语 | I'm studying Chinese.
+我 正在 [复习] 汉语 | I'm reviewing Chinese.
+我 正在 复习 [数学] | I'm reviewing math.
+我 正在 复习 [历史] | I'm reviewing history.
+[妹妹] 正在 复习 历史 | My younger sister is reviewing history.
+妹妹 正在 [教] 历史 | My younger sister is teaching history.
+妹妹 正在 教 [音乐] | My younger sister is teaching music.
+妹妹 正在 [听] 音乐 | My younger sister is listening to music.
+[儿子] 正在 听 音乐 | My son is listening to music.
+儿子 正在 听 [故事] | My son is listening to a story.
+儿子 正在 [讲] 故事 | My son is telling a story.
+
+# 3 simple
+那 位 医生 很 年轻 | That doctor is very young.
+那 位 医生 很 [热情] | That doctor is very warm.
+那 位 [先生] 很 热情 | That gentleman is very warm.
+那 位 先生 很 [认真] | That gentleman is very conscientious.
+那 位 [服务员] 很 认真 | That waiter is very conscientious.
+那 位 服务员 很 [矮] | That waiter is very short.
+那 位 [小姐] 很 矮 | That young lady is very short.
+那 位 小姐 很 [着急] | That young lady is very anxious.
+那 位 小姐 很 [生气] | That young lady is very angry.
+那 位 [画家] 很 生气 | That painter is very angry.
+那 位 画家 很 [有名] | That painter is very famous.
+
+# 3 simple
+我 想 喝 一 杯 茶 | I'd like a cup of tea.
+我 想 喝 一 杯 [咖啡] | I'd like a cup of coffee.
+我 想 喝 一 瓶 [啤酒] | I'd like a bottle of beer.
+我 想 喝 一 瓶 [饮料] | I'd like a bottle of something to drink.
+我 想 [买] 一 瓶 饮料 | I'd like to buy a bottle of something to drink.
+我 想 买 一 个 [面包] | I'd like to buy a piece of bread.
+我 想 买 一 个 [蛋糕] | I'd like to buy a cake.
+我 想 买 一 个 [冰箱] | I'd like to buy a refrigerator.
+我 想 买 一 个 [行李箱] | I'd like to buy a suitcase.
+我 想 [换] 一 个 行李箱 | I'd like to get a different suitcase.
+我 想 换 一 个 [照相机] | I'd like to get a different camera.
+
 # 3 medium
 我 打算 这个周末 爬山 | I plan to climb a mountain this weekend.
 我 打算 这个周末 [打扫房间] | I plan to clean my room this weekend.
@@ -731,6 +926,214 @@
 小王 早上 [看新闻] | Xiao Wang watches the news in the morning.
 小王 早上 [练习唱歌] | Xiao Wang practices singing in the morning.
 
+# 3 medium
+我 明天 下午 要 去 医院 看 朋友 | Tomorrow afternoon I'm going to the hospital to see a friend.
+我 明天 下午 要 去 医院 [检查] 身体 | Tomorrow afternoon I'm going to the hospital for a checkup.
+我 [后天] 下午 要 去 医院 检查 身体 | The day after tomorrow, in the afternoon, I'm going to the hospital for a checkup.
+我 后天 [上午] 要 去 医院 检查 身体 | The day after tomorrow, in the morning, I'm going to the hospital for a checkup.
+我 后天 上午 [必须] 去 医院 检查 身体 | The day after tomorrow, in the morning, I have to go to the hospital for a checkup.
+我 后天 上午 必须 去 医院 检查 [眼睛] | The day after tomorrow, in the morning, I have to go to the hospital to have my eyes checked.
+我 后天 上午 必须 去 医院 检查 [耳朵] | The day after tomorrow, in the morning, I have to go to the hospital to have my ears checked.
+[小李] 后天 上午 必须 去 医院 检查 耳朵 | The day after tomorrow, in the morning, Xiao Li has to go to the hospital to have his ears checked.
+小李 后天 上午 必须 去 医院 检查 [鼻子] | The day after tomorrow, in the morning, Xiao Li has to go to the hospital to have his nose checked.
+小李 后天 上午 必须 去 医院 检查 [腿] | The day after tomorrow, in the morning, Xiao Li has to go to the hospital to have his leg checked.
+小李 后天 上午 [需要] 去 医院 检查 腿 | The day after tomorrow, in the morning, Xiao Li needs to go to the hospital to have his leg checked.
+
+# 3 medium 767724 eastasiastudent
+医生 从 早 到 晚 都 在 工作 | The doctor works from morning till night.
+[李老师] 从 早 到 晚 都 在 工作 | Teacher Li works from morning till night.
+李老师 从 早 到 晚 都 在 [写信] | Teacher Li writes letters from morning till night.
+李老师 从 早 到 晚 都 在 [看照片] | Teacher Li looks at photos from morning till night.
+[小李] 从 早 到 晚 都 在 看照片 | Xiao Li looks at photos from morning till night.
+小李 从 早 到 晚 都 在 [练习汉字] | Xiao Li practices Chinese characters from morning till night.
+小李 从 早 到 晚 都 在 [做蛋糕] | Xiao Li makes cakes from morning till night.
+[小王] 从 早 到 晚 都 在 做蛋糕 | Xiao Wang makes cakes from morning till night.
+小王 从 早 到 晚 都 在 [打排球] | Xiao Wang plays volleyball from morning till night.
+小王 从 早 到 晚 都 在 [骑车] | Xiao Wang rides his bike from morning till night.
+小王 从 早 到 晚 都 在 [洗衣服] | Xiao Wang does laundry from morning till night.
+
+# 3 medium
+我 比 姐姐 高 一点 | I'm a bit taller than my older sister.
+我 比 姐姐 [矮] 一点 | I'm a bit shorter than my older sister.
+我 比 [同学] 矮 一点 | I'm a bit shorter than my classmate.
+我 比 同学 [胖] 一点 | I'm a bit heavier than my classmate.
+[弟弟] 比 同学 胖 一点 | My younger brother is a bit heavier than his classmate.
+弟弟 比 同学 [瘦] 一点 | My younger brother is a bit thinner than his classmate.
+弟弟 比 [爸爸] 瘦 一点 | My younger brother is a bit thinner than Dad.
+弟弟 比 爸爸 [聪明] 一点 | My younger brother is a bit smarter than Dad.
+[妹妹] 比 爸爸 聪明 一点 | My younger sister is a bit smarter than Dad.
+妹妹 比 爸爸 [认真] 一点 | My younger sister is a bit more careful than Dad.
+妹妹 比 爸爸 [安静] 一点 | My younger sister is a bit quieter than Dad.
+
+# 3 medium
+他 画 得 比 我 好 | He draws better than me.
+他 [讲] 得 比 我 好 | He speaks better than me.
+他 讲 得 比 我 [清楚] | He explains things more clearly than me.
+他 [写] 得 比 我 清楚 | He writes more clearly than me.
+他 写 得 比 我 [认真] | He writes more carefully than me.
+他 [复习] 得 比 我 认真 | He reviews more carefully than me.
+[姐姐] 复习 得 比 我 认真 | My older sister reviews more carefully than me.
+姐姐 [打扫] 得 比 我 认真 | My older sister cleans more carefully than me.
+姐姐 打扫 得 比 我 [干净] | My older sister cleans more thoroughly than me.
+姐姐 [洗] 得 比 我 干净 | My older sister washes things cleaner than me.
+姐姐 洗 得 比 [妈妈] 干净 | My older sister washes things cleaner than Mom.
+
+# 3 medium
+我 去 过 两 次 北京 | I've been to Beijing twice.
+我 去 过 两 次 [国外] | I've been abroad twice.
+[我奶奶] 去 过 两 次 国外 | My grandma has been abroad twice.
+我奶奶 去 过 两 次 [黄河] | My grandma has been to the Yellow River twice.
+我奶奶 去 过 [三] 次 黄河 | My grandma has been to the Yellow River three times.
+我奶奶 [画] 过 三 次 黄河 | My grandma has painted the Yellow River three times.
+我奶奶 画 过 三 次 [熊猫] | My grandma has painted pandas three times.
+我奶奶 画 过 三 次 [月亮] | My grandma has painted the moon three times.
+我奶奶 画 过 三 次 [太阳] | My grandma has painted the sun three times.
+[画家] 画 过 三 次 太阳 | The painter has painted the sun three times.
+画家 画 过 [五] 次 太阳 | The painter has painted the sun five times.
+
+# 3 medium 2777839 GlossaMatik
+我 现在 正在 吃 米饭 | I'm eating rice right now.
+我 现在 正在 看 [菜单] | I'm looking at the menu right now.
+[小王] 现在 正在 看 菜单 | Xiao Wang is looking at the menu right now.
+小王 现在 正在 写 [句子] | Xiao Wang is writing sentences right now.
+小王 现在 正在 写 [作业] | Xiao Wang is doing his homework right now.
+小王 现在 正在 [准备] 行李 | Xiao Wang is packing his luggage right now.
+小王 现在 正在 [搬] 行李 | Xiao Wang is moving his luggage right now.
+[我们] 现在 正在 搬 行李 | We're moving the luggage right now.
+我们 现在 正在 搬 [冰箱] | We're moving the refrigerator right now.
+我们 现在 正在 搬 [空调] | We're moving the air conditioner right now.
+我们 现在 正在 [关] 空调 | We're turning off the air conditioner right now.
+
+# 3 medium
+我 的 手机 跟 你 的 一样 | My phone is the same as yours.
+我 的 [书包] 跟 你 的 一样 | My schoolbag is the same as yours.
+我 的 [行李箱] 跟 你 的 一样 | My suitcase is the same as yours.
+我 的 行李箱 跟 [他] 的 一样 | My suitcase is the same as his.
+我 的 [帽子] 跟 他 的 一样 | My hat is the same as his.
+[姐姐] 的 帽子 跟 他 的 一样 | My older sister's hat is the same as his.
+姐姐 的 [照相机] 跟 他 的 一样 | My older sister's camera is the same as his.
+姐姐 的 照相机 跟 [同学] 的 一样 | My older sister's camera is the same as my classmate's.
+姐姐 的 [词典] 跟 同学 的 一样 | My older sister's dictionary is the same as my classmate's.
+姐姐 的 词典 跟 [妈妈] 的 一样 | My older sister's dictionary is the same as Mom's.
+姐姐 的 [笔记本] 跟 妈妈 的 一样 | My older sister's notebook is the same as Mom's.
+
+# 3 medium
+我 一般 早上 七 点 起床 | I usually get up at seven in the morning.
+我 一般 早上 七 点 [刷牙] | I usually brush my teeth at seven in the morning.
+我 一般 早上 七 点 [打扫] | I usually clean at seven in the morning.
+我 [最近] 早上 七 点 打扫 | Lately I've been cleaning at seven in the morning.
+我 最近 早上 七 点 [练习] | Lately I've been practicing at seven in the morning.
+我 最近 [晚上] 七 点 练习 | Lately I've been practicing at seven in the evening.
+我 最近 晚上 七 点 [听音乐] | Lately I've been listening to music at seven in the evening.
+我 最近 晚上 七 点 [看书] | Lately I've been reading at seven in the evening.
+我 [小时候] 晚上 七 点 看书 | When I was little, I read at seven in the evening.
+我 小时候 晚上 七 点 [睡觉] | When I was little, I went to bed at seven in the evening.
+我 小时候 晚上 [八] 点 睡觉 | When I was little, I went to bed at eight in the evening.
+
+# 3 medium
+我 刚才 遇到 了 一 个 奇怪 的 人 | I just met a strange person.
+我 刚才 遇到 了 一 个 [聪明] 的 人 | I just met a smart person.
+我 刚才 遇到 了 一 个 聪明 的 [孩子] | I just met a smart child.
+我 刚才 遇到 了 一 个 [可爱] 的 孩子 | I just met a cute child.
+我 [昨天] 遇到 了 一 个 可爱 的 孩子 | Yesterday I met a cute child.
+我 昨天 [照顾] 了 一 个 可爱 的 孩子 | Yesterday I looked after a cute child.
+我 昨天 照顾 了 一 个 [生病] 的 孩子 | Yesterday I looked after a sick child.
+我 昨天 照顾 了 一 个 生病 的 [同事] | Yesterday I looked after a sick coworker.
+我 昨天 [帮助] 了 一 个 生病 的 同事 | Yesterday I helped a sick coworker.
+我 昨天 帮助 了 一 个 [难过] 的 同事 | Yesterday I helped a coworker who was upset.
+我 昨天 帮助 了 一 个 难过 的 [邻居] | Yesterday I helped a neighbor who was upset.
+
+# 3 medium
+我 打算 明年 去 国外 留学 | I plan to study abroad next year.
+我 [决定] 明年 去 国外 留学 | I've decided to study abroad next year.
+我 决定 明年 去 [北方] 留学 | I've decided to go north to study next year.
+我 决定 明年 去 北方 [旅游] | I've decided to travel in the north next year.
+[他们] 决定 明年 去 北方 旅游 | They have decided to travel in the north next year.
+他们 决定 明年 去 北方 [参加] 比赛 | They have decided to go north for a competition next year.
+他们 [需要] 明年 去 北方 参加 比赛 | They need to go north for a competition next year.
+他们 需要 明年 去 北方 参加 [会议] | They need to go north for a meeting next year.
+他们 需要 [下个月] 去 北方 参加 会议 | They need to go north for a meeting next month.
+[我们] 需要 下个月 去 北方 参加 会议 | We need to go north for a meeting next month.
+我们 需要 下个月 去 北方 [检查] 工作 | We need to go north next month to inspect the work there.
+
+# 3 medium
+我 刚才 在 楼上 找到 了 你 的 护照 | I just found your passport upstairs.
+我 刚才 在 楼上 找到 了 你 的 [钥匙] | I just found your keys upstairs.
+我 刚才 在 [楼下] 找到 了 你 的 钥匙 | I just found your keys downstairs.
+我 刚才 在 楼下 找到 了 你 的 [手机] | I just found your phone downstairs.
+我 刚才 在 [电梯] 里 找到 了 你 的 手机 | I just found your phone in the elevator.
+我 刚才 在 电梯 里 [发现] 了 你 的 手机 | I just came across your phone in the elevator.
+我 刚才 在 电梯 里 发现 了 你 的 [信] | I just came across your letter in the elevator.
+我 [中午] 在 电梯 里 发现 了 你 的 信 | At noon I came across your letter in the elevator.
+[我们] 中午 在 电梯 里 发现 了 你 的 信 | At noon we came across your letter in the elevator.
+我们 中午 在 电梯 里 发现 了 你 的 [照片] | At noon we came across your photo in the elevator.
+我们 中午 在 [洗手间] 里 发现 了 你 的 照片 | At noon we came across your photo in the restroom.
+
+# 3 medium
+我 对 历史 很 有 兴趣 | I'm very interested in history.
+我 对 [数学] 很 有 兴趣 | I'm very interested in math.
+我 对 [文化] 很 有 兴趣 | I'm very interested in culture.
+[儿子] 对 文化 很 有 兴趣 | My son is very interested in culture.
+儿子 对 [动物] 很 有 兴趣 | My son is very interested in animals.
+儿子 对 [熊猫] 很 有 兴趣 | My son is very interested in pandas.
+儿子 对 熊猫 [非常] 有 兴趣 | My son is extremely interested in pandas.
+儿子 对 [鸟] 非常 有 兴趣 | My son is extremely interested in birds.
+儿子 对 [新闻] 非常 有 兴趣 | My son is extremely interested in the news.
+[她] 对 新闻 非常 有 兴趣 | She is extremely interested in the news.
+她 对 [环境] 非常 有 兴趣 | She is extremely interested in the environment.
+
+# 3 medium
+妈妈 让 我 去 商店 买 鸡蛋 | Mom asked me to go to the store to buy eggs.
+妈妈 让 我 去 商店 买 [香蕉] | Mom asked me to go to the store to buy bananas.
+妈妈 让 我 去 商店 买 [牛奶] | Mom asked me to go to the store to buy milk.
+妈妈 让 我 去 [附近] 买 牛奶 | Mom asked me to go nearby to buy milk.
+妈妈 让 [女儿] 去 附近 买 牛奶 | Mom asked her daughter to go nearby to buy milk.
+妈妈 让 女儿 去 附近 买 [菜] | Mom asked her daughter to go nearby to buy groceries.
+妈妈 让 女儿 去 附近 买 [饮料] | Mom asked her daughter to go nearby to buy drinks.
+妈妈 让 女儿 去 [楼下] 买 饮料 | Mom asked her daughter to go downstairs to buy drinks.
+妈妈 [要求] 女儿 去 楼下 买 饮料 | Mom told her daughter to go downstairs to buy drinks.
+妈妈 要求 女儿 去 楼下 [拿] 饮料 | Mom told her daughter to go downstairs to get the drinks.
+妈妈 要求 女儿 去 楼下 拿 [行李] | Mom told her daughter to go downstairs to get the luggage.
+
+# 3 medium
+我们 打算 搬 到 医院 附近 | We plan to move near the hospital.
+我们 打算 搬 到 [公司] 附近 | We plan to move near the company.
+我们 [准备] 搬 到 公司 附近 | We're getting ready to move near the company.
+我们 准备 搬 到 [机场] 附近 | We're getting ready to move near the airport.
+我们 准备 搬 到 机场 [旁边] | We're getting ready to move next to the airport.
+[邻居] 准备 搬 到 机场 旁边 | My neighbor is getting ready to move next to the airport.
+邻居 准备 搬 到 [河] 旁边 | My neighbor is getting ready to move next to the river.
+邻居 准备 搬 到 河 [东边] | My neighbor is getting ready to move to the east side of the river.
+邻居 准备 搬 到 [城市] 东边 | My neighbor is getting ready to move to the east side of the city.
+邻居 准备 搬 到 城市 [北边] | My neighbor is getting ready to move to the north side of the city.
+邻居 [决定] 搬 到 城市 北边 | My neighbor has decided to move to the north side of the city.
+
+# 3 medium
+这 双 鞋 我 只 穿 过 一 次 | I've only worn these shoes once.
+这 条 [裤子] 我 只 穿 过 一 次 | I've only worn these trousers once.
+这 件 [衬衫] 我 只 穿 过 一 次 | I've only worn this shirt once.
+这 件 衬衫 [妹妹] 只 穿 过 一 次 | My younger sister has only worn this shirt once.
+这 件 衬衫 妹妹 只 穿 过 [两] 次 | My younger sister has only worn this shirt twice.
+这 条 [裙子] 妹妹 只 穿 过 两 次 | My younger sister has only worn this skirt twice.
+这 条 裙子 妹妹 只 [借] 过 两 次 | My younger sister has only borrowed this skirt twice.
+这 辆 [自行车] 妹妹 只 借 过 两 次 | My younger sister has only borrowed this bike twice.
+这 辆 自行车 妹妹 只 [骑] 过 两 次 | My younger sister has only ridden this bike twice.
+这 辆 自行车 [儿子] 只 骑 过 两 次 | My son has only ridden this bike twice.
+这 辆 自行车 儿子 只 骑 过 [几] 次 | My son has only ridden this bike a few times.
+
+# 3 medium
+这 家 饭馆 的 菜 一直 很 好吃 | The food at this restaurant has always been good.
+这 家 饭馆 的 菜 一直 很 [新鲜] | The food at this restaurant has always been fresh.
+这 家 饭馆 的 [蛋糕] 一直 很 新鲜 | The cakes at this restaurant have always been fresh.
+这 家 饭馆 的 蛋糕 一直 很 [甜] | The cakes at this restaurant have always been sweet.
+这 家 [商店] 的 蛋糕 一直 很 甜 | The cakes at this shop have always been sweet.
+这 家 商店 的 [香蕉] 一直 很 甜 | The bananas at this shop have always been sweet.
+这 家 商店 的 香蕉 [总是] 很 甜 | The bananas at this shop are always sweet.
+这 家 商店 的 香蕉 总是 很 [贵] | The bananas at this shop are always expensive.
+这 家 商店 的 [啤酒] 总是 很 贵 | The beer at this shop is always expensive.
+这 家 商店 的 [饮料] 总是 很 贵 | The drinks at this shop are always expensive.
+这 家 [面包店] 的 饮料 总是 很 贵 | The drinks at this bakery are always expensive.
+
 # 3 complex
 请 把 护照 放 在 书包里 | Please put the passport in the backpack.
 请 把 [词典] 放 在 书包里 | Please put the dictionary in the backpack.
@@ -782,6 +1185,474 @@
 画家 不但 年轻 ， 而且 很 [好看] | The painter is not only young but also good-looking.
 [我邻居] 不但 年轻 ， 而且 很 好看 | My neighbor is not only young but also good-looking.
 我邻居 不但 年轻 ， 而且 很 [可爱] | My neighbor is not only young but also cute.
+
+# 3 complex 4757679 ryanwoo
+因为 下雨 了 ， 所以 我们 没 去 公园 | Because it rained, we didn't go to the park.
+因为 [刮风] 了 ， 所以 我们 没 去 公园 | Because it was windy, we didn't go to the park.
+因为 刮风 了 ， 所以 我们 没 去 踢 [足球] | Because it was windy, we didn't go play soccer.
+因为 [下雪] 了 ， 所以 我们 没 去 踢 足球 | Because it snowed, we didn't go play soccer.
+因为 下雪 了 ， 所以 我们 没 去 [动物园] | Because it snowed, we didn't go to the zoo.
+因为 下雪 了 ， 所以 [学生] 没 去 动物园 | Because it snowed, the student didn't go to the zoo.
+因为 [发烧] 了 ， 所以 学生 没 去 动物园 | Because the student had a fever, the student didn't go to the zoo.
+因为 发烧 了 ， 所以 学生 没 去 [上课] | Because the student had a fever, the student didn't go to class.
+因为 [感冒] 了 ， 所以 学生 没 去 上课 | Because the student had a cold, the student didn't go to class.
+因为 感冒 了 ， 所以 学生 没 去 [体育馆] | Because the student had a cold, the student didn't go to the gym.
+因为 [头疼] ， 所以 学生 没 去 体育馆 | Because the student had a headache, the student didn't go to the gym.
+
+# 3 complex
+这 家 饭馆 虽然 很 小 ， 但是 很 干净 | This restaurant is small, but it's very clean.
+这 家 饭馆 虽然 很 小 ， 但是 很 [方便] | This restaurant is small, but it's very convenient.
+这 家 [面包店] 虽然 很 小 ， 但是 很 方便 | This bakery is small, but it's very convenient.
+这 家 面包店 虽然 很 [老] ， 但是 很 方便 | This bakery is old, but it's very convenient.
+这 家 面包店 虽然 很 老 ， 但是 很 [有名] | This bakery is old, but it's very famous.
+这 家 [咖啡馆] 虽然 很 老 ， 但是 很 有名 | This café is old, but it's very famous.
+这 家 咖啡馆 虽然 很 老 ， 但是 很 [特别] | This café is old, but it's very special.
+这 家 咖啡馆 虽然 很 [贵] ， 但是 很 特别 | This café is expensive, but it's very special.
+这 家 [商店] 虽然 很 贵 ， 但是 很 特别 | This store is expensive, but it's very special.
+这 家 商店 虽然 很 贵 ， 但是 很 [好看] | This store is expensive, but it looks very nice.
+这 家 商店 虽然 很 贵 ， 但是 很 [有意思] | This store is expensive, but it's very interesting.
+
+# 3 complex
+如果 明天 下雨 ， 我们 就 不 去 海边 了 | If it rains tomorrow, we won't go to the beach.
+如果 [后天] 下雨 ， 我们 就 不 去 海边 了 | If it rains the day after tomorrow, we won't go to the beach.
+如果 后天 下雨 ， 我们 就 不 去 [照相] 了 | If it rains the day after tomorrow, we won't go and take photos.
+如果 后天 [刮风] ， 我们 就 不 去 照相 了 | If it's windy the day after tomorrow, we won't go and take photos.
+如果 后天 刮风 ， [同学们] 就 不 去 照相 了 | If it's windy the day after tomorrow, my classmates won't go and take photos.
+如果 后天 刮风 ， 同学们 就 不 去 [动物园] 了 | If it's windy the day after tomorrow, my classmates won't go to the zoo.
+如果 [星期六] 刮风 ， 同学们 就 不 去 动物园 了 | If it's windy on Saturday, my classmates won't go to the zoo.
+如果 星期六 刮风 ， [大家] 就 不 去 动物园 了 | If it's windy on Saturday, nobody will go to the zoo.
+如果 星期六 刮风 ， 大家 就 不 去 [打网球] 了 | If it's windy on Saturday, nobody will go and play tennis.
+如果 星期六 刮风 ， 大家 就 不 去 [骑马] 了 | If it's windy on Saturday, nobody will go horse riding.
+如果 星期六 刮风 ， 大家 就 不 去 [跳舞] 了 | If it's windy on Saturday, nobody will go dancing.
+
+# 3 complex
+我 把 伞 忘 在 出租车 上 了 | I left my umbrella in the taxi.
+我 把 [行李] 忘 在 出租车 上 了 | I left my luggage in the taxi.
+我 把 行李 忘 在 [飞机] 上 了 | I left my luggage on the plane.
+我 把 [帽子] 忘 在 飞机 上 了 | I left my hat on the plane.
+我 把 帽子 忘 在 [地铁] 上 了 | I left my hat on the subway.
+我 把 帽子 忘 在 [电梯] 里 了 | I left my hat in the elevator.
+我 把 [书包] 忘 在 电梯 里 了 | I left my schoolbag in the elevator.
+我 把 书包 忘 在 [教室] 里 了 | I left my schoolbag in the classroom.
+我 把 [作业] 忘 在 教室 里 了 | I left my homework in the classroom.
+我 把 作业 忘 在 [楼上] 了 | I left my homework upstairs.
+我 把 [词典] 忘 在 楼上 了 | I left my dictionary upstairs.
+
+# 3 complex
+我 的 鱼 被 猫 吃 了 | My fish was eaten by the cat.
+我 的 鱼 被 [狗] 吃 了 | My fish was eaten by the dog.
+我 的 [鸡蛋] 被 狗 吃 了 | My eggs were eaten by the dog.
+我 的 鸡蛋 被 [小王] 吃 了 | My eggs were eaten by Xiao Wang.
+我 的 [香蕉] 被 小王 吃 了 | My banana was eaten by Xiao Wang.
+我 的 香蕉 被 小王 [拿走] 了 | My banana was taken by Xiao Wang.
+我 的 [照相机] 被 小王 拿走 了 | My camera was taken by Xiao Wang.
+[他] 的 照相机 被 小王 拿走 了 | His camera was taken by Xiao Wang.
+他 的 [衬衫] 被 小王 拿走 了 | His shirt was taken by Xiao Wang.
+他 的 衬衫 被 小王 [借走] 了 | His shirt was borrowed by Xiao Wang.
+他 的 [裤子] 被 小王 借走 了 | His trousers were borrowed by Xiao Wang.
+
+# 3 complex 1454456 sadhen
+他 一边 唱歌 一边 工作 | He sings while he works.
+他 一边 听 [音乐] 一边 工作 | He listens to music while he works.
+他 一边 听 音乐 一边 [打扫] | He listens to music while he cleans.
+他 一边 看 [新闻] 一边 打扫 | He watches the news while he cleans.
+他 一边 看 新闻 一边 [刷牙] | He watches the news while he brushes his teeth.
+他 一边 看 [报纸] 一边 刷牙 | He reads the newspaper while he brushes his teeth.
+他 一边 看 报纸 一边 喝 [咖啡] | He reads the newspaper while he drinks coffee.
+他 一边 看 [节目] 一边 喝 咖啡 | He watches a show while he drinks coffee.
+他 一边 看 节目 一边 [聊天] | He watches a show while he chats.
+他 一边 看 [照片] 一边 聊天 | He looks at photos while he chats.
+他 一边 看 照片 一边 [哭] | He cries while he looks at the photos.
+
+# 3 complex 336626 fucongcong
+除了 英语 ， 他 还 会 说 法语 | Besides English, he can also speak French.
+除了 英语 ， 他 还 会 说 [汉语] | Besides English, he can also speak Chinese.
+除了 英语 ， 他 还 会 [教] 汉语 | Besides English, he can also teach Chinese.
+除了 英语 ， 他 还 会 教 [数学] | Besides English, he can also teach math.
+除了 [音乐] ， 他 还 会 教 数学 | Besides music, he can also teach math.
+除了 音乐 ， 他 还 会 教 [体育] | Besides music, he can also teach PE.
+除了 音乐 ， 他 还 会 教 [画] | Besides music, he can also teach painting.
+除了 [跳舞] ， 他 还 会 教 画 | Besides dancing, he can also teach painting.
+除了 跳舞 ， 他 还 会 [唱歌] | Besides dancing, he can also sing.
+除了 跳舞 ， 他 还 会 [做饭] | Besides dancing, he can also cook.
+除了 [打排球] ， 他 还 会 做饭 | Besides playing volleyball, he can also cook.
+
+# 3 complex 947384 GlossaMatik
+我 先 去 吃饭 ， 然后 去 买 票 | I'll go eat first, then go buy the tickets.
+我 先 去 [洗手间] ， 然后 去 买 票 | I'll go to the restroom first, then go buy the tickets.
+我 先 去 洗手间 ， 然后 去 买 [饮料] | I'll go to the restroom first, then go buy drinks.
+我 先 去 洗手间 ， 然后 去 [换] 钱 | I'll go to the restroom first, then go change money.
+我 先 去 [面包店] ， 然后 去 换 钱 | I'll go to the bakery first, then go change money.
+我 先 去 面包店 ， 然后 去 [接] 朋友 | I'll go to the bakery first, then go pick up a friend.
+我 先 换 [衣服] ， 然后 去 接 朋友 | I'll change my clothes first, then go pick up a friend.
+我 先 换 衣服 ， 然后 去 接 [女儿] | I'll change my clothes first, then go pick up the child.
+我 先 [刷牙] ， 然后 去 接 女儿 | I'll brush my teeth first, then go pick up the child.
+[我们] 先 刷牙 ， 然后 去 接 女儿 | We'll brush our teeth first, then go pick up our daughter.
+我们 先 刷牙 ， 然后 去 [送] 女儿 | We'll brush our teeth first, then go drop off our daughter.
+
+# 3 complex
+这 个 城市 不但 很 大 ， 而且 很 安静 | This city is not only big but also very quiet.
+这 个 城市 不但 很 大 ， 而且 很 [新] | This city is not only big but also very new.
+这 个 [房间] 不但 很 大 ， 而且 很 新 | This room is not only big but also very new.
+这 个 房间 不但 很 [舒服] ， 而且 很 新 | This room is not only comfortable but also very new.
+这 个 房间 不但 很 舒服 ， 而且 很 [便宜] | This room is not only comfortable but also very cheap.
+这 张 [床] 不但 很 舒服 ， 而且 很 便宜 | This bed is not only comfortable but also very cheap.
+这 双 [皮鞋] 不但 很 舒服 ， 而且 很 便宜 | These leather shoes are not only comfortable but also very cheap.
+这 双 皮鞋 不但 很 舒服 ， 而且 很 [特别] | These leather shoes are not only comfortable but also very unusual.
+这 条 [裙子] 不但 很 舒服 ， 而且 很 特别 | This skirt is not only comfortable but also very unusual.
+这 条 裙子 不但 很 [漂亮] ， 而且 很 特别 | This skirt is not only pretty but also very unusual.
+这 条 [裤子] 不但 很 漂亮 ， 而且 很 特别 | These trousers are not only nice-looking but also very unusual.
+
+# 3 complex
+你 能 帮 我 把 椅子 搬 到 楼上 吗 ？ | Can you help me carry the chair upstairs?
+你 能 帮 我 把 [桌子] 搬 到 楼上 吗 ？ | Can you help me carry the table upstairs?
+你 能 帮 我 把 桌子 搬 到 [教室] 吗 ？ | Can you help me carry the table to the classroom?
+你 能 帮 我 把 [冰箱] 搬 到 教室 吗 ？ | Can you help me move the refrigerator to the classroom?
+你 能 帮 我 把 冰箱 搬 到 [楼下] 吗 ？ | Can you help me move the refrigerator downstairs?
+你 能 帮 我 把 [空调] 搬 到 楼下 吗 ？ | Can you help me move the air conditioner downstairs?
+你 能 帮 [他奶奶] 把 空调 搬 到 楼下 吗 ？ | Can you help his grandma move the air conditioner downstairs?
+你 能 帮 他奶奶 把 [花] 搬 到 楼下 吗 ？ | Can you help his grandma carry the flowers downstairs?
+你 能 帮 他奶奶 把 花 搬 到 [房间] 里 吗 ？ | Can you help his grandma carry the flowers into the room?
+你 能 帮 他奶奶 把 花 [拿] 到 房间 里 吗 ？ | Can you help his grandma take the flowers into the room?
+你 能 帮 他奶奶 把 [盘子] 拿 到 房间 里 吗 ？ | Can you help his grandma take the plates into the room?
+
+# 3 complex
+我 去 饭馆 的 时候 ， 遇到 了 我 的 同学 | When I went to the restaurant, I ran into my classmate.
+我 [离开] 饭馆 的 时候 ， 遇到 了 我 的 同学 | When I was leaving the restaurant, I ran into my classmate.
+我 离开 [面包店] 的 时候 ， 遇到 了 我 的 同学 | When I was leaving the bakery, I ran into my classmate.
+我 离开 面包店 的 时候 ， 遇到 了 我 的 [男朋友] | When I was leaving the bakery, I ran into my boyfriend.
+我 [到] 面包店 的 时候 ， 遇到 了 我 的 男朋友 | When I got to the bakery, I ran into my boyfriend.
+我 到 [洗手间] 的 时候 ， 遇到 了 我 的 男朋友 | When I got to the restroom, I ran into my boyfriend.
+我 到 洗手间 的 时候 ， 遇到 了 我 的 [学生] | When I got to the restroom, I ran into my student.
+我 到 [咖啡馆] 的 时候 ， 遇到 了 我 的 学生 | When I got to the café, I ran into my student.
+我 到 咖啡馆 的 时候 ， [发现] 了 我 的 学生 | When I got to the café, I spotted my student.
+我 [进] 咖啡馆 的 时候 ， 发现 了 我 的 学生 | When I went into the café, I spotted my student.
+我 进 [电梯] 的 时候 ， 发现 了 我 的 学生 | When I got into the elevator, I spotted my student.
+
+# 3 complex
+因为 他 生病 了 ， 所以 今天 没 来 上课 | Because he's sick, he didn't come to class today.
+因为 他 [感冒] 了 ， 所以 今天 没 来 上课 | Because he has a cold, he didn't come to class today.
+因为 他 感冒 了 ， 所以 [昨天] 没 来 上课 | Because he had a cold, he didn't come to class yesterday.
+因为 他 感冒 了 ， 所以 昨天 没 来 [公司] | Because he had a cold, he didn't come to the office yesterday.
+因为 他 [头疼] ， 所以 昨天 没 来 公司 | Because he had a headache, he didn't come to the office yesterday.
+因为 他 头疼 ， 所以 昨天 没 来 [开会] | Because he had a headache, he didn't come to the meeting yesterday.
+因为 [李老师] 头疼 ， 所以 昨天 没 来 开会 | Because Teacher Li had a headache, he didn't come to the meeting yesterday.
+因为 李老师 [腿] 疼 ， 所以 昨天 没 来 开会 | Because Teacher Li's leg hurt, he didn't come to the meeting yesterday.
+因为 李老师 腿 疼 ， 所以 昨天 没 来 [练习] | Because Teacher Li's leg hurt, he didn't come to practice yesterday.
+因为 李老师 腿 疼 ， 所以 [最近] 没 来 练习 | Because Teacher Li's leg hurts, he hasn't come to practice lately.
+因为 李老师 腿 疼 ， 所以 最近 没 来 [跑步] | Because Teacher Li's leg hurts, he hasn't come running lately.
+
+# 3 complex
+虽然 我 很 想 去 中国 ， 但是 我 没有 钱 | Although I really want to go to China, I don't have the money.
+虽然 我 很 想 去 [北方] ， 但是 我 没有 钱 | Although I really want to go to the north, I don't have the money.
+虽然 我 很 想 去 北方 ， 但是 我 没有 [时间] | Although I really want to go to the north, I don't have the time.
+虽然 我 很 想 去 [国外] ， 但是 我 没有 时间 | Although I really want to go abroad, I don't have the time.
+虽然 我 很 想 去 国外 ， 但是 我 要 [考试] | Although I really want to go abroad, I have exams.
+虽然 我 很 想 [参加] 比赛 ， 但是 我 要 考试 | Although I really want to take part in the competition, I have exams.
+虽然 我 很 想 参加 [会议] ， 但是 我 要 考试 | Although I really want to attend the meeting, I have exams.
+虽然 我 很 想 参加 会议 ， 但是 我 [感冒] 了 | Although I really want to attend the meeting, I have a cold.
+虽然 我 很 想 去 [旅游] ， 但是 我 感冒 了 | Although I really want to go traveling, I have a cold.
+虽然 我 很 想 去 旅游 ， 但是 我 [发烧] 了 | Although I really want to go traveling, I have a fever.
+虽然 我 很 想 去 旅游 ， 但是 我 [头疼] | Although I really want to go traveling, I have a headache.
+
+# 3 complex
+我 的 词典 被 同学 借 走 了 | My dictionary was borrowed by a classmate.
+我 的 [伞] 被 同学 借 走 了 | My umbrella was borrowed by a classmate.
+我 的 伞 被 [朋友] 借 走 了 | My umbrella was borrowed by a friend.
+我 的 [照片] 被 朋友 借 走 了 | My photos were borrowed by a friend.
+我 的 照片 被 朋友 [拿] 走 了 | My photos were taken by a friend.
+我 的 照片 被 [小李] 拿 走 了 | My photos were taken by Xiao Li.
+我 的 [笔记本] 被 小李 拿 走 了 | My notebook was taken by Xiao Li.
+我 的 笔记本 被 小李 [带] 走 了 | My notebook was taken away by Xiao Li.
+我 的 [地图] 被 小李 带 走 了 | My map was taken away by Xiao Li.
+[他] 的 地图 被 小李 带 走 了 | His map was taken away by Xiao Li.
+他 的 [护照] 被 小李 带 走 了 | His passport was taken away by Xiao Li.
+
+# 3 complex
+你 去 中国 的 时候 ， 别 忘 了 带 护照 | When you go to China, don't forget to bring your passport.
+你 去 中国 的 时候 ， 别 忘 了 带 [地图] | When you go to China, don't forget to bring a map.
+你 去 [旅游] 的 时候 ， 别 忘 了 带 地图 | When you go traveling, don't forget to bring a map.
+你 去 旅游 的 时候 ， 别 忘 了 带 [水] | When you go traveling, don't forget to bring water.
+你 去 旅游 的 时候 ， 别 忘 了 带 [帽子] | When you go traveling, don't forget to bring a hat.
+你 去 [海边] 的 时候 ， 别 忘 了 带 帽子 | When you go to the beach, don't forget to bring a hat.
+你 去 海边 的 时候 ， 别 忘 了 带 [饮料] | When you go to the beach, don't forget to bring drinks.
+你 去 [打网球] 的 时候 ， 别 忘 了 带 饮料 | When you go play tennis, don't forget to bring drinks.
+你 去 打网球 的 时候 ， 别 忘 了 带 [香蕉] | When you go play tennis, don't forget to bring bananas.
+你 去 [公司] 的 时候 ， 别 忘 了 带 香蕉 | When you go to the office, don't forget to bring bananas.
+你 去 公司 的 时候 ， 别 忘 了 带 [手机] | When you go to the office, don't forget to bring your phone.
+
+# 3 complex
+我 觉得 坐 地铁 比 坐 出租车 方便 | I think taking the subway is more convenient than taking a taxi.
+我 觉得 坐 地铁 比 坐 [公共汽车] 方便 | I think taking the subway is more convenient than taking the bus.
+我 觉得 坐 地铁 比 坐 公共汽车 [舒服] | I think taking the subway is more comfortable than taking the bus.
+我 觉得 坐 [船] 比 坐 公共汽车 舒服 | I think taking a boat is more comfortable than taking the bus.
+我 [认为] 坐 船 比 坐 公共汽车 舒服 | I believe taking a boat is more comfortable than taking the bus.
+我 认为 坐 船 比 坐 [飞机] 舒服 | I believe taking a boat is more comfortable than flying.
+我 认为 坐 船 比 坐 飞机 [安静] | I believe taking a boat is quieter than flying.
+我 认为 坐 [火车] 比 坐 飞机 安静 | I believe taking the train is quieter than flying.
+[我奶奶] 认为 坐 火车 比 坐 飞机 安静 | My grandma believes taking the train is quieter than flying.
+我奶奶 认为 坐 火车 比 坐 飞机 [放心] | My grandma feels safer taking the train than flying.
+我奶奶 认为 坐 火车 比 [开车] 放心 | My grandma feels safer taking the train than driving.
+
+# 3 complex
+如果 你 有 问题 ， 可以 问 我 | If you have questions, you can ask me.
+如果 你 有 问题 ， 可以 问 [医生] | If you have questions, you can ask the doctor.
+如果 你 有 问题 ， 可以 [找] 医生 | If you have questions, you can go to the doctor.
+如果 你 不 [明白] ， 可以 找 医生 | If you don't understand, you can go to the doctor.
+如果 你 不 [清楚] ， 可以 找 医生 | If you're not sure, you can go to the doctor.
+如果 你 不 清楚 ， 可以 找 [李老师] | If you're not sure, you can ask Teacher Li.
+如果 你 [饿] 了 ， 可以 找 李老师 | If you're hungry, you can go to Teacher Li.
+如果 你 [渴] 了 ， 可以 找 李老师 | If you're thirsty, you can go to Teacher Li.
+如果 你 渴 了 ， 可以 喝 [啤酒] | If you're thirsty, you can have a beer.
+如果 你 [热] 了 ， 可以 喝 啤酒 | If you're hot, you can have a beer.
+如果 你 热 了 ， 可以 开 [空调] | If you're hot, you can turn on the air conditioner.
+
+# 3 complex 13361629 Xanthe
+因为 我 不 饿 ， 所以 只 点 了 一 杯 咖啡 | Because I wasn't hungry, I only ordered a cup of coffee.
+因为 我 不 饿 ， 所以 只 点 了 一 杯 [绿茶] | Because I wasn't hungry, I only ordered a cup of green tea.
+因为 我 不 饿 ， 所以 只 点 了 一 杯 [红茶] | Because I wasn't hungry, I only ordered a cup of black tea.
+因为 我 不 饿 ， 所以 只 点 了 一 瓶 [啤酒] | Because I wasn't hungry, I only ordered a bottle of beer.
+因为 我 不 [渴] ， 所以 只 点 了 一 瓶 啤酒 | Because I wasn't thirsty, I only ordered a bottle of beer.
+因为 我 不 渴 ， 所以 只 点 了 一 碗 [鱼汤] | Because I wasn't thirsty, I only ordered a bowl of fish soup.
+因为 我 很 [着急] ， 所以 只 点 了 一 碗 鱼汤 | Because I was in a hurry, I only ordered a bowl of fish soup.
+因为 我 很 着急 ， 所以 只 点 了 一 碗 [米饭] | Because I was in a hurry, I only ordered a bowl of rice.
+因为 我 很 着急 ， 所以 只 [吃] 了 一 碗 米饭 | Because I was in a hurry, I only ate a bowl of rice.
+因为 [我们] 很 着急 ， 所以 只 吃 了 一 碗 米饭 | Because we were in a hurry, we only ate a bowl of rice.
+因为 我们 很 着急 ， 所以 只 吃 了 一 碗 [面条] | Because we were in a hurry, we only ate a bowl of noodles.
+
+# 3 complex
+虽然 天气 很 冷 ， 但是 他 还是 去 上班 了 | Although it was cold, he still went to work.
+虽然 天气 很 [差] ， 但是 他 还是 去 上班 了 | Although the weather was bad, he still went to work.
+虽然 天气 很 差 ， 但是 他 还是 去 [参加] 比赛 了 | Although the weather was bad, he still went to the competition.
+虽然 天气 很 差 ， 但是 他 还是 去 参加 [会议] 了 | Although the weather was bad, he still went to the meeting.
+虽然 天气 很 差 ， 但是 他 还是 去 [解决] 问题 了 | Although the weather was bad, he still went to solve the problem.
+虽然 天气 很 差 ， 但是 他 还是 去 [检查] 身体 了 | Although the weather was bad, he still went for a checkup.
+虽然 [医院] 很 差 ， 但是 他 还是 去 检查 身体 了 | Although the hospital is poor, he still went for a checkup.
+虽然 医院 很 [贵] ， 但是 他 还是 去 检查 身体 了 | Although the hospital is expensive, he still went for a checkup.
+虽然 医院 很 贵 ， 但是 [他们] 还是 去 检查 身体 了 | Although the hospital is expensive, they still went for a checkup.
+虽然 医院 很 贵 ， 但是 他们 还是 去 [拿] 药 了 | Although the hospital is expensive, they still went to get medicine.
+虽然 医院 很 [远] ， 但是 他们 还是 去 拿 药 了 | Although the hospital is far away, they still went to get medicine.
+
+# 3 complex
+我 把 作业 做 完 以后 ， 就 去 打篮球 | After I finish my homework, I'll go play basketball.
+我 把 作业 做 完 以后 ， 就 去 [洗碗] | After I finish my homework, I'll go wash the dishes.
+我 把 作业 做 完 以后 ， 就 去 [楼上] | After I finish my homework, I'll go upstairs.
+我 把 [事情] 做 完 以后 ， 就 去 楼上 | After I finish things up, I'll go upstairs.
+我 把 事情 [完成] 以后 ， 就 去 楼上 | After I get things done, I'll go upstairs.
+[我们] 把 事情 完成 以后 ， 就 去 楼上 | After we get things done, we'll go upstairs.
+我们 把 事情 完成 以后 ， 就 去 [上海] | After we get things done, we'll go to Shanghai.
+我们 把 事情 [检查] 完 以后 ， 就 去 上海 | After we finish checking things, we'll go to Shanghai.
+我们 把 [行李] 检查 完 以后 ， 就 去 上海 | After we finish checking the luggage, we'll go to Shanghai.
+我们 把 行李 检查 完 以后 ， 就 去 [机场] | After we finish checking the luggage, we'll go to the airport.
+我们 把 行李 [搬] 完 以后 ， 就 去 机场 | After we finish moving the luggage, we'll go to the airport.
+
+# 3 complex
+要是 你 不 舒服 ， 就 别 去 上课 了 | If you're not feeling well, don't go to class.
+要是 你 [生病] 了 ， 就 别 去 上课 了 | If you're sick, don't go to class.
+要是 你 生病 了 ， 就 别 去 [上班] 了 | If you're sick, don't go to work.
+要是 你 生病 了 ， 就 别 去 [开会] 了 | If you're sick, don't go to the meeting.
+要是 你 [发烧] 了 ， 就 别 去 开会 了 | If you have a fever, don't go to the meeting.
+要是 你 发烧 了 ， 就 别 去 [体育馆] 了 | If you have a fever, don't go to the gym.
+要是 你 [腿] 疼 ， 就 别 去 体育馆 了 | If your leg hurts, don't go to the gym.
+要是 你 腿 疼 ， 就 别 去 [比赛] 了 | If your leg hurts, don't go to the competition.
+要是 你 [脚] 疼 ， 就 别 去 比赛 了 | If your foot hurts, don't go to the competition.
+要是 你 脚 疼 ， 就 别 去 踢 [足球] 了 | If your foot hurts, don't go play football.
+要是 你 [耳朵] 疼 ， 就 别 去 踢 足球 了 | If your ear hurts, don't go play football.
+
+# 3 complex
+我 回 家 的 时候 ， 妈妈 正在 做饭 | When I got home, Mom was cooking.
+我 回 家 的 时候 ， 妈妈 正在 洗 [碗] | When I got home, Mom was washing the dishes.
+我 回 家 的 时候 ， [女儿] 正在 洗 碗 | When I got home, my daughter was washing the dishes.
+我 [起床] 的 时候 ， 女儿 正在 洗 碗 | When I got up, my daughter was washing the dishes.
+我 起床 的 时候 ， 女儿 正在 [刷牙] | When I got up, my daughter was brushing her teeth.
+我 [下班] 的 时候 ， 女儿 正在 刷牙 | When I finished work, my daughter was brushing her teeth.
+我 下班 的 时候 ， 女儿 正在 洗 [头发] | When I finished work, my daughter was washing her hair.
+我 下班 的 时候 ， 女儿 正在 看 [节目] | When I finished work, my daughter was watching a show.
+我 下班 的 时候 ， 女儿 正在 讲 [故事] | When I finished work, my daughter was telling a story.
+我 下班 的 时候 ， [妻子] 正在 讲 故事 | When I finished work, my wife was telling a story.
+我 下班 的 时候 ， 妻子 正在 [照顾] 孩子 | When I finished work, my wife was looking after the children.
+
+# 3 complex
+我们 先 吃饭 ， 再 去 看 电影 | Let's eat first, then go see a movie.
+我们 先 吃饭 ， 再 去 看 [熊猫] | Let's eat first, then go see the pandas.
+我们 先 [换] 钱 ， 再 去 看 熊猫 | Let's change money first, then go see the pandas.
+我们 先 换 钱 ， 再 去 看 [鸟] | Let's change money first, then go see the birds.
+我们 先 坐 [船] ， 再 去 看 鸟 | Let's take the boat first, then go see the birds.
+我们 先 坐 船 ， 再 去 看 [动物] | Let's take the boat first, then go see the animals.
+我们 先 坐 [出租车] ， 再 去 看 动物 | Let's take a taxi first, then go see the animals.
+我们 先 坐 出租车 ， 再 去 看 [节目] | Let's take a taxi first, then go see the show.
+我们 先 坐 出租车 ， 再 去 看 [画] | Let's take a taxi first, then go see the paintings.
+[大家] 先 坐 出租车 ， 再 去 看 画 | Everyone will take a taxi first, then go see the paintings.
+大家 先 坐 [电梯] ， 再 去 看 画 | Everyone will take the elevator first, then go see the paintings.
+
+# 3 complex
+你 把 房间 打扫 好 了 吗 ？ | Have you cleaned the room?
+你 把 [教室] 打扫 好 了 吗 ？ | Have you cleaned the classroom?
+你 把 [洗手间] 打扫 好 了 吗 ？ | Have you cleaned the restroom?
+你 把 [碗] 洗 好 了 吗 ？ | Have you washed the bowls?
+你 把 [盘子] 洗 好 了 吗 ？ | Have you washed the plates?
+你 把 [筷子] 洗 好 了 吗 ？ | Have you washed the chopsticks?
+你 把 [手] 洗 好 了 吗 ？ | Have you washed your hands?
+你 把 [脸] 洗 好 了 吗 ？ | Have you washed your face?
+[你们] 把 脸 洗 好 了 吗 ？ | Have you all washed your faces?
+你们 把 [头发] 洗 好 了 吗 ？ | Have you all washed your hair?
+你们 把 [脚] 洗 好 了 吗 ？ | Have you all washed your feet?
+
+# 3 complex
+他 一 回家 就 开始 玩 游戏 | As soon as he gets home, he starts playing games.
+他 一 回家 就 开始 做 [作业] | As soon as he gets home, he starts doing his homework.
+他 一 回家 就 开始 [打扫] | As soon as he gets home, he starts cleaning.
+他 一 [起床] 就 开始 打扫 | As soon as he gets up, he starts cleaning.
+他 一 起床 就 开始 [刷牙] | As soon as he gets up, he starts brushing his teeth.
+他 一 起床 就 开始 [哭] | As soon as he gets up, he starts crying.
+他 一 [饿] 就 开始 哭 | As soon as he gets hungry, he starts crying.
+他 一 [害怕] 就 开始 哭 | As soon as he gets scared, he starts crying.
+他 一 害怕 就 开始 [唱歌] | As soon as he gets scared, he starts singing.
+他 一 [高兴] 就 开始 唱歌 | As soon as he's happy, he starts singing.
+他 一 高兴 就 开始 [跳舞] | As soon as he's happy, he starts dancing.
+
+# 3 complex
+我 相信 他 一定 会 来 的 | I believe he'll definitely come.
+我 相信 他 一定 会 [同意] 的 | I believe he'll definitely agree.
+我 相信 他 一定 会 [满意] 的 | I believe he'll definitely be satisfied.
+我 相信 [李老师] 一定 会 满意 的 | I believe Teacher Li will definitely be satisfied.
+我 相信 李老师 一定 会 [生气] 的 | I believe Teacher Li will definitely be angry.
+我 [知道] 李老师 一定 会 生气 的 | I know Teacher Li will definitely be angry.
+我 知道 [我奶奶] 一定 会 生气 的 | I know my grandma will definitely be angry.
+我 知道 我奶奶 一定 会 [担心] 的 | I know my grandma will definitely be worried.
+我 [认为] 我奶奶 一定 会 担心 的 | I think my grandma will definitely be worried.
+我 认为 我奶奶 一定 会 [着急] 的 | I think my grandma will definitely be anxious.
+我 认为 [他们] 一定 会 着急 的 | I think they will definitely be anxious.
+
+# 3 complex
+等 天气 好 了 ， 我们 再 出去 | Once the weather gets better, we'll go out.
+等 天气 好 了 ， 我们 再 去 [骑马] | Once the weather gets better, we'll go horse riding.
+等 天气 [晴] 了 ， 我们 再 去 骑马 | Once the weather clears up, we'll go horse riding.
+等 天气 晴 了 ， 我们 再 去 [上海] | Once the weather clears up, we'll go to Shanghai.
+等 [春天] 来 了 ， 我们 再 去 上海 | Once spring comes, we'll go to Shanghai.
+等 春天 来 了 ， 我们 再 去 看 [花] | Once spring comes, we'll go see the flowers.
+等 [夏天] 来 了 ， 我们 再 去 看 花 | Once summer comes, we'll go see the flowers.
+等 夏天 来 了 ， 我们 再 去 [国外] | Once summer comes, we'll go abroad.
+等 [秋天] 来 了 ， 我们 再 去 国外 | Once autumn comes, we'll go abroad.
+等 秋天 来 了 ， 我们 再 去 [北京] | Once autumn comes, we'll go to Beijing.
+等 [冬天] 来 了 ， 我们 再 去 北京 | Once winter comes, we'll go to Beijing.
+
+# 3 complex
+你 越 学 ， 就 越 觉得 有意思 | The more you study, the more interesting you'll find it.
+你 越 [练习] ， 就 越 觉得 有意思 | The more you practice, the more interesting you'll find it.
+你 越 练习 ， 就 越 觉得 [简单] | The more you practice, the easier you'll find it.
+你 越 [写] ， 就 越 觉得 简单 | The more you write, the easier you'll find it.
+你 越 写 ， 就 越 觉得 [容易] | The more you write, the easier you'll find it.
+[我们] 越 写 ， 就 越 觉得 容易 | The more we write, the easier we find it.
+我们 越 写 ， 就 越 [喜欢] | The more we write, the more we like it.
+我们 越 [了解] ， 就 越 喜欢 | The more we understand, the more we like it.
+我们 越 了解 ， 就 越 [感兴趣] | The more we understand, the more interested we are.
+[大家] 越 了解 ， 就 越 感兴趣 | The more everyone understands, the more interested they are.
+大家 越 了解 ， 就 越 [满意] | The more everyone understands, the more satisfied they are.
+
+# 3 complex
+我 想 把 这 张 照片 送 给 女朋友 | I want to give this photo to my girlfriend.
+我 想 把 这 张 [画] 送 给 女朋友 | I want to give this painting to my girlfriend.
+我 想 把 这 本 [书] 送 给 女朋友 | I want to give this book to my girlfriend.
+我 [打算] 把 这 本 书 送 给 女朋友 | I plan to give this book to my girlfriend.
+我 打算 把 这 本 书 送 给 [学生] | I plan to give this book to a student.
+我 打算 把 这 个 [礼物] 送 给 学生 | I plan to give this present to a student.
+我 [决定] 把 这 个 礼物 送 给 学生 | I've decided to give this present to a student.
+我 决定 把 这 个 礼物 送 给 [我奶奶] | I've decided to give this present to my grandma.
+我 决定 把 这 顶 [帽子] 送 给 我奶奶 | I've decided to give this hat to my grandma.
+我 决定 把 这 顶 帽子 送 给 [女儿] | I've decided to give this hat to my daughter.
+我 决定 把 这 块 [手表] 送 给 女儿 | I've decided to give this watch to my daughter.
+
+# 3 complex
+我 不 知道 他 为什么 生气 | I don't know why he's angry.
+我 不 知道 他 为什么 [难过] | I don't know why he's sad.
+我 不 [明白] 他 为什么 难过 | I don't understand why he's sad.
+我 不 明白 [爸爸] 为什么 难过 | I don't understand why Dad is sad.
+我 不 明白 爸爸 为什么 [哭] | I don't understand why Dad is crying.
+我 不 明白 爸爸 为什么 [着急] | I don't understand why Dad is anxious.
+我 不 [清楚] 爸爸 为什么 着急 | I'm not sure why Dad is anxious.
+我 不 清楚 [同学们] 为什么 着急 | I'm not sure why my classmates are anxious.
+我 不 清楚 同学们 为什么 [搬家] | I'm not sure why my classmates are moving.
+我 不 清楚 [他们] 为什么 搬家 | I'm not sure why they are moving.
+我 不 清楚 他们 为什么 [迟到] | I'm not sure why they were late.
+
+# 3 complex
+他 说 下个月 要 考试 | He said there'll be an exam next month.
+他 说 下个月 要 [开会] | He said there'll be a meeting next month.
+[他们] 说 下个月 要 开会 | They say there'll be a meeting next month.
+他们 说 [这个周末] 要 开会 | They say there'll be a meeting this weekend.
+他们 说 这个周末 要 [搬家] | They say they're moving this weekend.
+他们 说 这个周末 要 [结婚] | They say they're getting married this weekend.
+他们 说 [后天] 要 结婚 | They say they're getting married the day after tomorrow.
+他们 说 后天 要 [下雪] | They say it'll snow the day after tomorrow.
+[天气预报] 说 后天 要 下雪 | The forecast says it'll snow the day after tomorrow.
+天气预报 说 后天 要 [刮风] | The forecast says it'll be windy the day after tomorrow.
+[新闻] 说 后天 要 刮风 | The news says it'll be windy the day after tomorrow.
+
+# 3 complex 332954 fucongcong
+谢谢 你 在 我 生病 的 时候 照顾 我 | Thank you for looking after me when I was sick.
+谢谢 你 在 我 [发烧] 的 时候 照顾 我 | Thank you for looking after me when I had a fever.
+谢谢 你 在 我 发烧 的 时候 [帮助] 我 | Thank you for helping me when I had a fever.
+谢谢 你 在 我 [难过] 的 时候 帮助 我 | Thank you for helping me when I was sad.
+谢谢 你 在 我 难过 的 时候 [关心] 我 | Thank you for caring about me when I was sad.
+谢谢 [你们] 在 我 难过 的 时候 关心 我 | Thank you all for caring about me when I was sad.
+谢谢 你们 在 我 [害怕] 的 时候 关心 我 | Thank you all for caring about me when I was scared.
+谢谢 [大家] 在 我 害怕 的 时候 关心 我 | Thank you, everyone, for caring about me when I was scared.
+谢谢 大家 在 我 [担心] 的 时候 关心 我 | Thank you, everyone, for caring about me when I was worried.
+谢谢 大家 在 我 [感冒] 的 时候 关心 我 | Thank you, everyone, for caring about me when I had a cold.
+谢谢 [朋友们] 在 我 感冒 的 时候 关心 我 | Thank you, friends, for caring about me when I had a cold.
+
+# 3 complex 4267388 notabene
+我 不 在 的 时候 ， 你 能 照顾 我 的 狗 吗 ？ | Can you look after my dog while I'm away?
+我 不 在 的 时候 ， 你 能 照顾 我 的 [花] 吗 ？ | Can you look after my flowers while I'm away?
+我 去 [国外] 的 时候 ， 你 能 照顾 我 的 花 吗 ？ | Can you look after my flowers while I'm abroad?
+我 去 国外 的 时候 ， 你 能 照顾 我 的 [鸟] 吗 ？ | Can you look after my bird while I'm abroad?
+我 去 国外 的 时候 ， 你 能 照顾 我 的 [马] 吗 ？ | Can you look after my horse while I'm abroad?
+我 去 [留学] 的 时候 ， 你 能 照顾 我 的 马 吗 ？ | Can you look after my horse while I'm studying abroad?
+我 去 留学 的 时候 ， [你们] 能 照顾 我 的 马 吗 ？ | Can you all look after my horse while I'm studying abroad?
+我 去 留学 的 时候 ， 你们 能 照顾 我 的 [树] 吗 ？ | Can you all look after my trees while I'm studying abroad?
+我 去 [旅游] 的 时候 ， 你们 能 照顾 我 的 树 吗 ？ | Can you all look after my trees while I'm traveling?
+我 去 旅游 的 时候 ， 你们 能 照顾 我 的 [猫] 吗 ？ | Can you all look after my cat while I'm traveling?
+我 [搬家] 的 时候 ， 你们 能 照顾 我 的 猫 吗 ？ | Can you all look after my cat while I'm moving house?
+
+# 3 complex
+请 把 门 关 上 | Please close the door.
+请 把 [灯] 关 上 | Please turn off the light.
+请 把 灯 [打开] | Please turn on the light.
+请 把 [空调] 打开 | Please turn on the air conditioner.
+请 把 [冰箱] 打开 | Please open the refrigerator.
+请 把 [书包] 打开 | Please open the schoolbag.
+请 把 书包 [拿] 走 | Please take the schoolbag away.
+请 把 [椅子] 拿 走 | Please take the chair away.
+请 把 [杯子] 拿 走 | Please take the cups away.
+请 把 [碗] 拿 走 | Please take the bowls away.
+请 把 [筷子] 拿 走 | Please take the chopsticks away.
+
+# 3 complex
+我们 一边 吃饭 一边 聊天 | We chatted while we ate.
+我们 一边 吃饭 一边 看 [新闻] | We watched the news while we ate.
+我们 一边 吃 [香蕉] 一边 看 新闻 | We watched the news while we ate bananas.
+[他] 一边 吃 香蕉 一边 看 新闻 | He watched the news while he ate a banana.
+他 一边 吃 香蕉 一边 看 [地图] | He looked at the map while he ate a banana.
+他 一边 [走路] 一边 看 地图 | He looked at the map while he walked.
+他 一边 走路 一边 [唱歌] | He sang while he walked.
+他 一边 走路 一边 [打电话] | He talked on the phone while he walked.
+他 一边 [骑车] 一边 打电话 | He talked on the phone while he rode his bike.
+他 一边 骑车 一边 [听音乐] | He listened to music while he rode his bike.
+他 一边 [洗碗] 一边 听音乐 | He listened to music while he washed the dishes.
+
+# 3 complex
+我 觉得 你 应该 多 运动 | I think you should exercise more.
+我 觉得 你 应该 多 [练习] | I think you should practice more.
+我 觉得 [他] 应该 多 练习 | I think he should practice more.
+我 [认为] 他 应该 多 练习 | I believe he should practice more.
+我 认为 他 [必须] 多 练习 | I believe he must practice more.
+我 认为 他 必须 多 关心 [环境] | I believe he must care more about the environment.
+我 认为 他 必须 多 关心 [身体] | I believe he must take better care of his health.
+我 认为 [学生] 必须 多 关心 身体 | I believe students must take better care of their health.
+我 认为 学生 必须 多 [注意] 身体 | I believe students must pay more attention to their health.
+我 认为 学生 必须 多 注意 [健康] | I believe students must pay more attention to their well-being.
+我 认为 [你们] 必须 多 注意 健康 | I believe you all must pay more attention to your well-being.
 
 # 4 simple 405262 fucongcong
 她 会 弹钢琴 | She can play the piano.
