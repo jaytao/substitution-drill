@@ -11,9 +11,11 @@ if (!list) {
   process.exit(1);
 }
 
-const { drills } = load();
+const { drills, dictionary } = load();
 const cued = cueUses(drills);
-const uses = wordUses(drills, language);
+// Whether a word is in any drill at all, and whether it has reached the limits on repeating words.
+const uses = wordUses(drills, language, new Map());
+const limited = wordUses(drills, language, dictionary);
 const official = list.filter((w) => w.level === level);
 
 // Words that slot into a sentence, which a drill can swap, and words that shape one, which belong in
@@ -21,7 +23,7 @@ const official = list.filter((w) => w.level === level);
 const SLOTS = ["nouns", "verbs", "adjectives", "measure words", "pronouns", "numbers"];
 
 const gaps = official.filter((w) => !cued.has(w.word));
-const full = gaps.filter((w) => wordIsFull(uses.get(w.word) ?? [], level));
+const full = gaps.filter((w) => wordIsFull(limited.get(w.word) ?? [], level));
 const open = gaps.filter((w) => !full.includes(w));
 const count = (n: number) => `${n} (${Math.round((100 * n) / official.length)}%)`;
 

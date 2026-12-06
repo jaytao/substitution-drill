@@ -138,6 +138,18 @@ export const checks: Record<string, (data: Data) => string[]> = {
           : [];
       }),
 
+  "a lower-level cue only links two at-level ones": ({ drills, dictionary, language }) =>
+    drills
+      .filter((d) => d.level > 1)
+      .flatMap((d) => {
+        // An easier word may only bridge to a sentence that teaches one at the level, so it can't
+        // end a drill or come before another easier word.
+        const below = d.steps.map((s) => (dictionary.get(s.cue)?.level ?? d.level) < d.level);
+        return d.steps
+          .filter((_, i) => below[i] && (i === below.length - 1 || below[i + 1]))
+          .map(({ cue }) => `${start(d, language)}: the lower-level cue ${cue} must be followed by a cue at ${language.levelLabel(d.level)}`);
+      }),
+
   "cues rarely repeat across drills": ({ drills }) => {
     const perSetting = new Map<string, number>();
     for (const d of drills) perSetting.set(settingOf(d), (perSetting.get(settingOf(d)) ?? 0) + 1);
@@ -158,8 +170,8 @@ export const checks: Record<string, (data: Data) => string[]> = {
  * without failing, and `npm run lint` refuses a draft that adds to them.
  */
 export const warnings: Record<string, (data: Data) => string[]> = {
-  "words rarely repeat across drills": ({ drills, language }) =>
-    [...wordUses(drills, language)].flatMap(([word, levels]) => {
+  "words rarely repeat across drills": ({ drills, dictionary, language }) =>
+    [...wordUses(drills, language, dictionary)].flatMap(([word, levels]) => {
       const problems: string[] = [];
       if (levels.length > MAX_DRILLS_PER_WORD)
         problems.push(`${word} is in ${levels.length} drills (at most ${MAX_DRILLS_PER_WORD})`);

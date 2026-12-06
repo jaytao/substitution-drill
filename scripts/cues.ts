@@ -13,7 +13,7 @@ import {
 } from "../src/data/limits.ts";
 import { args, language, load } from "./load.ts";
 
-const { drills, words } = load();
+const { drills, words, dictionary } = load();
 const levels = new Map(words.map((w) => [w.word, w.level]));
 const level = Number(args[0] ?? 1);
 const setting = isStructured(language, level) ? `${level} ${args[1] ?? "simple"}` : `${level}`;
@@ -21,7 +21,7 @@ const setting = isStructured(language, level) ? `${level} ${args[1] ?? "simple"}
 const inSetting = drills.filter((d) => settingOf(d) === setting).length;
 const maxAll = maxDrillsPerCue(drills.length);
 const maxSetting = maxDrillsPerCueInSetting(inSetting);
-const uses = wordUses(drills, language);
+const uses = wordUses(drills, language, dictionary);
 const cues = cueUses(drills);
 const full: string[] = [];
 const used: string[] = [];
@@ -36,7 +36,7 @@ const unused = [...levels].filter(([w, l]) => l === level && !uses.has(w) && !cu
 
 console.log(`${setting}: ${inSetting} drills. A cue may be in ${maxSetting} drills here and ${maxAll} overall.`);
 console.log(
-  `Any word, cued or not, may be in ${MAX_DRILLS_PER_WORD_IN_LEVEL} ${language.levelLabel(level)} drills and ${MAX_DRILLS_PER_WORD} overall; pronouns, particles and other free words don't count.`,
+  `Any word, cued or not, may be in ${MAX_DRILLS_PER_WORD_IN_LEVEL} ${language.levelLabel(level)} drills and ${MAX_DRILLS_PER_WORD} overall; pronouns, particles and other free words don't count, and nor do words from lower levels.`,
 );
 console.log(`\nUsed up, don't use anywhere in a new drill: ${full.join(" ")}`);
 console.log(`\nAlready common at this level or setting, use sparingly: ${used.join(" ")}`);

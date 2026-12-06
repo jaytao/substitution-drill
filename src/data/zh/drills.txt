@@ -391,7 +391,6 @@
 这 个 商场 不但 很 [近] ， 而且 很 有意思 | This mall is not only close, but also interesting.
 这 个 [酒店] 不但 很 近 ， 而且 很 有意思 | This hotel is not only close, but also interesting.
 这 个 酒店 不但 很 近 ， 而且 很 [舒服] | This hotel is not only close, but also comfortable.
-这 个 酒店 不但 很 [便宜] ， 而且 很 舒服 | This hotel is not only cheap, but also comfortable.
 
 # 2 complex
 你 能 帮 我 把 椅子 搬 到 楼上 吗 ？ | Can you help me carry the chair upstairs?
@@ -685,9 +684,9 @@
 [校长] 对 中国文化 感兴趣 | The principal is interested in Chinese culture.
 校长 对 [体育] 感兴趣 | The principal is interested in sports.
 校长 对 [数学] 感兴趣 | The principal is interested in math.
-[你们] 对 数学 感兴趣 | You all are interested in math.
-你们 对 [汉字] 感兴趣 | You all are interested in Chinese characters.
-你们 对 [中国音乐] 感兴趣 | You all are interested in Chinese music.
+[邻居] 对 数学 感兴趣 | My neighbor is interested in math.
+邻居 对 [新闻] 感兴趣 | My neighbor is interested in the news.
+邻居 对 [中国音乐] 感兴趣 | My neighbor is interested in Chinese music.
 [客人] 对 中国音乐 感兴趣 | The guests are interested in Chinese music.
 
 # 3 10665013 DaoSeng
@@ -805,7 +804,7 @@
 我们 去 河边 [拍照] | We're going to the river to take photos.
 我们 去 [花园] 拍照 | We're going to the garden to take photos.
 我们 去 花园 [聊天儿] | We're going to the garden to chat.
-我们 去 花园 [跳舞] | We're going to the garden to dance.
+我们 去 花园 [照相] | We're going to the garden to take pictures.
 
 # 3 5575448 grindeldore
 你 九点 上班 | You start work at nine.
@@ -888,7 +887,7 @@
 他 [讲] 得 比 我 好 | He explains things better than me.
 他 讲 得 比 我 [清楚] | He explains things more clearly than me.
 他 [记] 得 比 我 清楚 | He remembers more clearly than me.
-他 [听] 得 比 我 清楚 | He hears more clearly than me.
+他 [回答] 得 比 我 清楚 | He answers more clearly than me.
 
 # 3
 我 去 过 两 次 北京 | I've been to Beijing twice.
@@ -1043,7 +1042,7 @@
 妈妈 总是 担心 我 的 [作业] | Mom always worries about my homework.
 妈妈 总是 [关心] 我 的 作业 | Mom always takes an interest in my homework.
 妈妈 总是 [检查] 我 的 作业 | Mom always checks my homework.
-妈妈 总是 检查 我 的 [手机] | Mom always checks my phone.
+妈妈 总是 检查 我 的 [成绩] | Mom always checks my grades.
 
 # 3
 我 以为 他 不 会 来 | I thought he wouldn't come.
@@ -1059,7 +1058,7 @@
 他 坐 在 我 [面前] | He's sitting in front of me.
 他 坐 在 我们 [中间] | He's sitting between us.
 [名人] 坐 在 我们 中间 | The celebrity is sitting between us.
-名人 [站] 在 我们 中间 | The celebrity is standing between us.
+[老人] 坐 在 我们 中间 | The old man is sitting between us.
 
 # 3
 今天 我们 一起 去 爬山 吧 | Let's go hiking together today.
@@ -1125,7 +1124,7 @@
 我 的 [铅笔] 被 弟弟 借走 了 | My pencil was borrowed by my younger brother.
 我 的 [课本] 被 弟弟 借走 了 | My textbook was borrowed by my younger brother.
 我 的 [笔记] 被 弟弟 借走 了 | My notes were borrowed by my younger brother.
-我 的 笔记 被 [同学] 借走 了 | My notes were borrowed by a classmate.
+我 的 笔记 被 [同事] 借走 了 | My notes were borrowed by a colleague.
 
 # 3
 我 一 回家 就 做作业 | As soon as I get home, I do my homework.
@@ -1133,7 +1132,7 @@
 我 一 回家 就 [开机] | As soon as I get home, I turn on my phone.
 我 一 [放学] 就 开机 | As soon as school is out, I turn on my phone.
 我 一 放学 就 玩 [游戏] | As soon as school is out, I play games.
-我 一 [下课] 就 玩 游戏 | As soon as class is over, I play games.
+我 一 放学 就 [锻炼] | As soon as school is out, I work out.
 
 # 3 4757679 ryanwoo
 因为 下雨 了 ， 所以 我们 没 去 公园 | Because it rained, we didn't go to the park.
@@ -1197,7 +1196,7 @@
 我 去 [球场] 的 时候 ， 遇到 了 我 的 初中 老师 | When I went to the sports field, I ran into my middle school teacher.
 我 去 球场 的 时候 ， [遇见] 了 我 的 初中 老师 | When I went to the sports field, I bumped into my middle school teacher.
 我 [放学] 的 时候 ， 遇见 了 我 的 初中 老师 | When I finished school, I bumped into my middle school teacher.
-我 [下班] 的 时候 ， 遇见 了 我 的 初中 老师 | When I got off work, I bumped into my middle school teacher.
+我 [锻炼] 的 时候 ， 遇见 了 我 的 初中 老师 | When I was working out, I bumped into my middle school teacher.
 
 # 3
 因为 他 生病 了 ， 所以 今天 没 来 上课 | Because he's sick, he didn't come to class today.
@@ -1221,7 +1220,7 @@
 我 的 [相机] 被 同学 借 走 了 | My camera was borrowed by a classmate.
 我 的 [行李箱] 被 同学 借 走 了 | My suitcase was borrowed by a classmate.
 我 的 行李箱 被 [同事] 借 走 了 | My suitcase was borrowed by a colleague.
-我 的 行李箱 被 同事 [拿] 走 了 | My suitcase was taken by a colleague.
+我 的 行李箱 被 同事 [搬] 走 了 | My suitcase was carried off by a colleague.
 
 # 3
 你 去 中国 的 时候 ， 别 忘 了 带 护照 | When you go to China, don't forget to bring your passport.
@@ -1309,7 +1308,7 @@
 他 一 回家 就 开始 [查] 邮件 | As soon as he gets home, he starts checking his email.
 他 一 [开机] 就 开始 查 邮件 | As soon as he turns on his computer, he starts checking his email.
 他 一 开机 就 开始 看 [网站] | As soon as he turns on his computer, he starts browsing websites.
-他 一 [下班] 就 开始 看 网站 | As soon as he gets off work, he starts browsing websites.
+他 一 开机 就 开始 [聊天儿] | As soon as he turns on his computer, he starts chatting.
 
 # 3
 我 相信 他 一定 会 来 的 | I believe he'll definitely come.
@@ -1373,7 +1372,7 @@
 我 不 在 的 时候 ， 你 能 照顾 我 的 [鸡] 吗 ？ | Can you look after my chickens while I'm away?
 我 [休假] 的 时候 ， 你 能 照顾 我 的 鸡 吗 ？ | Can you look after my chickens while I'm on vacation?
 我 休假 的 时候 ， 你 能 照顾 我 的 [马] 吗 ？ | Can you look after my horse while I'm on vacation?
-我 [出国] 的 时候 ， 你 能 照顾 我 的 马 吗 ？ | Can you look after my horse while I'm abroad?
+我 [留学] 的 时候 ， 你 能 照顾 我 的 马 吗 ？ | Can you look after my horse while I'm studying abroad?
 
 # 3
 请 把 门 关 上 | Please close the door.
@@ -1430,6 +1429,7 @@
 骑 车 的 时候 要 看 [红绿灯] | Watch the traffic lights when you ride a bike.
 [经过] 路口 的 时候 要 看 红绿灯 | Watch the traffic lights when you go through an intersection.
 经过 路口 的 时候 要 [慢] 一点 | Slow down when you go through an intersection.
+经过 [小区] 的 时候 要 慢 一点 | Slow down when you go through a residential area.
 
 # 3
 如果 你 不 喜欢 这 个 ， 可以 换 一 个 | If you don't like this one, you can swap it.
@@ -1452,10 +1452,8 @@
 她 会 [打乒乓球] | She can play ping-pong.
 [我孙子] 会 打乒乓球 | My grandson can play ping-pong.
 我孙子 会 [打羽毛球] | My grandson can play badminton.
-我孙子 [喜欢] 打羽毛球 | My grandson likes playing badminton.
-我孙子 喜欢 [唱京剧] | My grandson likes singing Peking opera.
-我孙子 喜欢 [逛街] | My grandson likes going shopping.
-我孙子 [讨厌] 逛街 | My grandson hates going shopping.
+我孙子 [讨厌] 打羽毛球 | My grandson hates playing badminton.
+我孙子 讨厌 [逛街] | My grandson hates going shopping.
 我孙子 讨厌 [排队] | My grandson hates waiting in line.
 [那个小伙子] 讨厌 排队 | That young guy hates waiting in line.
 那个小伙子 讨厌 [加班] | That young guy hates working overtime.
@@ -1506,6 +1504,7 @@
 我 [确实] 困 了 | I really am sleepy.
 我 确实 [醒] 了 | I really am awake.
 我 [终于] 醒 了 | I'm finally awake.
+[小伙子] 终于 醒 了 | The young man is finally awake.
 
 # 4 8932590 iiujik
 我 忘记 带 手机 | I forgot to bring my phone.
@@ -1612,7 +1611,7 @@
 我 昨天 看 了 一 场 [演出] | I saw a show yesterday.
 我 昨天 [观看] 了 一 场 演出 | I watched a show yesterday.
 我 昨天 观看 了 一 场 [大赛] | I watched a big competition yesterday.
-我 昨天 [参加] 了 一 场 大赛 | I took part in a big competition yesterday.
+我 昨天 观看 了 一 场 [话剧] | I watched a play yesterday.
 
 # 4
 这 次 旅行 很 有意思 | This trip was interesting.
@@ -1622,7 +1621,6 @@
 这 次 旅行 很 [浪漫] | This trip was romantic.
 这 次 旅行 很 [难忘] | This trip was unforgettable.
 这 次 [经历] 很 难忘 | This experience was unforgettable.
-这 [段] 经历 很 难忘 | This period of my life was unforgettable.
 
 # 4
 他 送 给 我 一 本 书 | He gave me a book.
@@ -1655,7 +1653,7 @@
 这 条 [公路] 很 长 | This highway is very long.
 这 条 [江] 很 长 | This river is very long.
 这 条 江 很 [深] | This river is very deep.
-这 条 [河] 很 深 | This river is very deep.
+这 条 江 很 [美] | This river is beautiful.
 
 # 4
 这 个 箱子 很 重 | This box is heavy.
@@ -1663,7 +1661,7 @@
 这 个 盒子 很 [轻] | This little box is light.
 这 个 [桶] 很 轻 | This bucket is light.
 这 个 桶 很 [满] | This bucket is full.
-这 个 [杯子] 很 满 | This cup is full.
+这 个 [袋子] 很 满 | This bag is full.
 
 # 4 4760079 ryanwoo
 午饭 以后 我们 接着 开会 | After lunch, we'll carry on with the meeting.
@@ -1782,7 +1780,7 @@
 他 竟然 从来 没有 去 过 [健身房] | Amazingly, he's never been to the gym.
 他 竟然 从来 没有 去 过 [市场] | Amazingly, he's never been to a market.
 他 竟然 从来 没有 去 过 [郊区] | Amazingly, he's never been to the suburbs.
-他 竟然 从来 没有 [离开] 过 郊区 | Amazingly, he's never left the suburbs.
+他 竟然 从来 没有 去 过 [农村] | Amazingly, he's never been to the countryside.
 
 # 4 2029475 ydcok
 你们 难道 都 不用 睡觉 吗 ？ | Don't any of you need to sleep?
@@ -2047,7 +2045,7 @@
 这 个 [部门] 正在 招聘 新 员工 | This department is hiring new staff.
 这 个 部门 正在 招聘 新 [工人] | This department is hiring new workers.
 这 家 [厂] 正在 招聘 新 工人 | This factory is hiring new workers.
-这 家 厂 正在 招聘 [年轻] 工人 | This factory is hiring young workers.
+这 家 厂 正在 招聘 [技术] 工人 | This factory is hiring skilled workers.
 
 # 4
 医生 让 我 每 天 量 一下 体温 | The doctor told me to take my temperature every day.
@@ -2055,7 +2053,7 @@
 [大夫] 让 我 每 天 量 一下 体重 | The doctor told me to weigh myself every day.
 大夫 让 我 [早晨] 量 一下 体重 | The doctor told me to weigh myself in the morning.
 大夫 [提醒] 我 早晨 量 一下 体重 | The doctor reminded me to weigh myself in the morning.
-大夫 [要求] 我 早晨 量 一下 体重 | The doctor asked me to weigh myself in the morning.
+大夫 [建议] 我 早晨 量 一下 体重 | The doctor advised me to weigh myself in the morning.
 
 # 4
 这 家 超市 有 很 多 水果 | This supermarket has lots of fruit.
@@ -2114,7 +2112,6 @@
 请 写 一下 你 的 [国籍] | Please write down your nationality.
 请 写 一下 你 的 [职业] | Please write down your occupation.
 请 写 一下 你 的 [专业] | Please write down your major.
-请 [介绍] 一下 你 的 专业 | Please tell us about your major.
 
 # 4
 他 想 来 我们 的 班 | He wants to come to our class.
@@ -2162,11 +2159,10 @@
 即使 他 很 [失望] ， 他 也 会 支持 你 的 | Even if he's disappointed, he'll support you.
 即使 他 很 失望 ， 他 也 会 [原谅] 你 的 | Even if he's disappointed, he'll forgive you.
 即使 他 很 [生气] ， 他 也 会 原谅 你 的 | Even if he's angry, he'll forgive you.
-即使 他 很 生气 ， 他 也 会 原谅 [我们] 的 | Even if he's angry, he'll forgive us.
-即使 他 很 [伤心] ， 他 也 会 原谅 我们 的 | Even if he's hurt, he'll forgive us.
-即使 他 很 伤心 ， 他 也 会 [理解] 我们 的 | Even if he's hurt, he'll understand us.
-即使 他 很 [吃惊] ， 他 也 会 理解 我们 的 | Even if he's shocked, he'll understand us.
-即使 他 很 吃惊 ， 他 也 会 [接受] 我们 的 | Even if he's shocked, he'll accept us.
+即使 他 很 [伤心] ， 他 也 会 原谅 你 的 | Even if he's hurt, he'll forgive you.
+即使 他 很 伤心 ， 他 也 会 [理解] 你 的 | Even if he's hurt, he'll understand you.
+即使 他 很 [吃惊] ， 他 也 会 理解 你 的 | Even if he's shocked, he'll understand you.
+即使 他 很 吃惊 ， 他 也 会 [接受] 你 的 | Even if he's shocked, he'll accept you.
 即使 他 很 吃惊 ， 他 也 会 接受 [这个结果] 的 | Even if he's shocked, he'll accept this result.
 
 # 4
@@ -2180,7 +2176,6 @@
 他 很 [优秀] ， 因此 大家 都 很 重视 他 | He's outstanding, so everyone values him.
 他 很 优秀 ， 因此 大家 都 很 [羡慕] 他 | He's outstanding, so everyone envies him.
 他 很 [帅] ， 因此 大家 都 很 羡慕 他 | He's handsome, so everyone envies him.
-他 很 帅 ， 因此 大家 都 很 [注意] 他 | He's handsome, so everyone notices him.
 
 # 4 1415811 sadhen
 他 竟然 没有 同意 我们的 计划 | Surprisingly, he didn't agree to our plan.
@@ -2191,9 +2186,9 @@
 [那位作家] 竟然 没有 拒绝 我们的 邀请 | Surprisingly, that writer didn't turn down our invitation.
 那位作家 竟然 没有 [接受] 我们的 邀请 | Surprisingly, that writer didn't accept our invitation.
 那位作家 竟然 没有 接受 我们的 [要求] | Surprisingly, that writer didn't accept our request.
-[经理] 竟然 没有 接受 我们的 要求 | Surprisingly, the manager didn't accept our request.
-经理 竟然 没有 [考虑] 我们的 要求 | Surprisingly, the manager didn't consider our request.
-经理 竟然 没有 考虑 我们的 [意见] | Surprisingly, the manager didn't consider our opinion.
+[律师] 竟然 没有 接受 我们的 要求 | Surprisingly, the lawyer didn't accept our request.
+律师 竟然 没有 [考虑] 我们的 要求 | Surprisingly, the lawyer didn't consider our request.
+律师 竟然 没有 考虑 我们的 [意见] | Surprisingly, the lawyer didn't consider our opinion.
 
 # 4 335272 fucongcong
 尽管 很 忙 ， 她 还是 来 送 我 了 | Even though she was busy, she still came to see me off.
@@ -2345,7 +2340,7 @@
 除了 他 ， 大家 都 [合格] 了 | Everyone passed except him.
 除了 [队长] ， 大家 都 合格 了 | Everyone passed except the team captain.
 除了 [院长] ， 大家 都 合格 了 | Everyone passed except the dean.
-除了 院长 ， 大家 都 [同意] 了 | Everyone agreed except the dean.
+除了 院长 ， 大家 都 [通过] 了 | Everyone passed except the dean.
 
 # 4 10019364 GlossaMatik
 你 要是 教 我 日语 ， 我 就 教 你 西班牙语 | If you teach me Japanese, I'll teach you Spanish.
@@ -2353,7 +2348,7 @@
 你 要是 教 我 [语法] ， 我 就 教 你 功夫 | If you teach me grammar, I'll teach you kung fu.
 你 要是 教 我 [口语] ， 我 就 教 你 功夫 | If you teach me speaking, I'll teach you kung fu.
 你 要是 教 我 [普通话] ， 我 就 教 你 功夫 | If you teach me Mandarin, I'll teach you kung fu.
-你 要是 教 我 普通话 ， 我 就 教 你 [英语] | If you teach me Mandarin, I'll teach you English.
+你 要是 教 我 普通话 ， 我 就 教 你 [京剧] | If you teach me Mandarin, I'll teach you Peking opera.
 
 # 4 343858 fucongcong
 顺便 问 一下 ， 你 今天晚上 有空 吗 ？ | By the way, are you free tonight?
@@ -2595,7 +2590,7 @@
 如果 你 要 去 [学院] ， 可以 乘坐 地铁 | If you want to go to the college, you can ride the subway.
 如果 你 要 [外出] ， 可以 乘坐 地铁 | If you want to go out, you can ride the subway.
 如果 你 要 [出行] ， 可以 乘坐 地铁 | If you want to travel around, you can ride the subway.
-如果 你 要 出行 ， 可以 乘坐 [公共汽车] | If you want to travel around, you can ride the bus.
+如果 你 要 出行 ， 可以 乘坐 [航班] | If you want to travel around, you can take a flight.
 
 # 4
 只要 你 是 学生 ， 买 票 就 能 便宜 | As long as you're a student, tickets are cheaper.
@@ -2651,7 +2646,7 @@
 随着 [社会] 的 发展 ， 人们 的 生活 越来越 方便 | As society develops, people's lives keep getting more convenient.
 随着 [互联网] 的 发展 ， 人们 的 生活 越来越 方便 | As the internet develops, people's lives keep getting more convenient.
 随着 互联网 的 发展 ， 人们 的 [出行] 越来越 方便 | As the internet develops, getting around keeps getting more convenient.
-随着 互联网 的 发展 ， 人们 的 出行 越来越 [简单] | As the internet develops, getting around keeps getting easier.
+随着 互联网 的 发展 ， 人们 的 出行 越来越 [快速] | As the internet develops, getting around keeps getting faster.
 
 # 4
 因为 晚上 气温 很 低 ， 所以 要 穿 外套 | Because it gets cold at night, you should wear a coat.
@@ -2659,7 +2654,7 @@
 因为 [夜晚] 温度 很 低 ， 所以 要 穿 外套 | Because the temperature is low at night, you should wear a coat.
 因为 夜晚 温度 [下降] ， 所以 要 穿 外套 | Because the temperature drops at night, you should wear a coat.
 因为 夜晚 [寒冷] ， 所以 要 穿 外套 | Because the nights are cold, you should wear a coat.
-因为 夜晚 寒冷 ， 所以 要 [带] 外套 | Because the nights are cold, you should bring a coat.
+因为 夜晚 寒冷 ， 所以 要 穿 [毛衣] | Because the nights are cold, you should wear a sweater.
 
 # 4
 如果 钱 没 了 ， 你 可以 先 用 我 的 | If you've run out of money, you can use mine first.
@@ -2684,7 +2679,7 @@
 我们 得 赶快 ， [否则] 会 错过 火车 | We need to hurry up, otherwise we'll miss the train.
 我们 得 赶快 ， 否则 会 错过 [航班] | We need to hurry up, otherwise we'll miss the flight.
 我们 得 [准时] ， 否则 会 错过 航班 | We need to be on time, otherwise we'll miss the flight.
-我们 得 准时 ， 否则 会 错过 [机会] | We need to be on time, otherwise we'll miss the chance.
+我们 得 准时 ， 否则 会 错过 [演出] | We need to be on time, otherwise we'll miss the show.
 
 # 4
 出门 以前 ， 别 忘了 关 灯 | Before you go out, don't forget to turn off the lights.
@@ -2692,7 +2687,7 @@
 出门 之前 ， 别 忘了 关 [窗] | Before you go out, don't forget to close the window.
 [外出] 之前 ， 别 忘了 关 窗 | Before you head out, don't forget to close the window.
 外出 之前 ， 别 忘了 关 [火] | Before you head out, don't forget to turn off the stove.
-[离开] 之前 ， 别 忘了 关 火 | Before you leave, don't forget to turn off the stove.
+[旅行] 之前 ， 别 忘了 关 火 | Before you go traveling, don't forget to turn off the stove.
 
 # 4
 这 部 电影 很 好看 ， 可是 我 没 时间 看 | This movie is good, but I don't have time to watch it.
@@ -2709,6 +2704,7 @@
 既然 你 已经 毕业 了 ， 就 [轻松] 几 天 吧 | Since you've already graduated, take it easy for a few days.
 既然 你 已经 毕业 了 ， 就 [放松] 几 天 吧 | Since you've already graduated, relax for a few days.
 既然 你 已经 [请假] 了 ， 就 放松 几 天 吧 | Since you've already taken leave, relax for a few days.
+既然 你 已经 请假 了 ， 就 [旅行] 几 天 吧 | Since you've already taken leave, go traveling for a few days.
 
 # 4
 只要 你 推 一下 ， 门 就 会 开 | Just push it and the door will open.

@@ -1,5 +1,6 @@
 import { expect, it, vi } from "vitest";
 import { courses } from "./data/index.ts";
+import { wordUses } from "./data/limits.ts";
 import { chooseDrill } from "./drill.ts";
 import {
   emptyHistory, historyKey, loadHistory, loadSettings, recordDrill, recordScore, recordWord, saveHistory,
@@ -139,4 +140,17 @@ it("suggests harder or easier sentences after three drills", () => {
   let history = emptyHistory();
   for (let n = 0; n < 3; n++) history = recordScore(history, { level: 3 }, 1);
   expect(suggestDifficulty(history, { level: 3 })).toBeUndefined();
+});
+
+it("only counts a word towards the repeat limits in drills at or below its own level", () => {
+  const { dictionary, language } = courses.zh;
+  const uses = wordUses(drills, language, dictionary);
+  for (const [word, levels] of uses) {
+    const own = dictionary.get(word)?.level;
+    if (own) expect(levels.every((l) => l <= own)).toBe(true);
+  }
+  // 公司 is an HSK 1 word that higher-level drills use freely.
+  const inLaterDrills = drills.some((d) => d.level > 1 && d.steps[0].before.words.includes("公司"));
+  expect(inLaterDrills).toBe(true);
+  expect(uses.get("公司")?.every((l) => l === dictionary.get("公司")!.level)).toBe(true);
 });

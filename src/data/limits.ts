@@ -1,4 +1,4 @@
-import { DIFFICULTIES, type Difficulty, type Drill } from "../drills.ts";
+import { DIFFICULTIES, type Dictionary, type Difficulty, type Drill } from "../drills.ts";
 import type { TargetLanguage } from "../languages/types.ts";
 
 /**
@@ -10,7 +10,9 @@ export const maxDrillsPerCueInSetting = (drills: number) => Math.max(2, Math.cei
 
 /**
  * How many drills may use the same word anywhere in their sentences, cued or not, overall and
- * within one level. A language's free words, like pronouns and particles, don't count.
+ * within one level. A language's free words, like pronouns and particles, don't count, and nor
+ * does a word in a drill above its own level, where it's familiar scaffolding rather than
+ * something the drill teaches.
  */
 export const MAX_DRILLS_PER_WORD = 8;
 export const MAX_DRILLS_PER_WORD_IN_LEVEL = 5;
@@ -29,14 +31,18 @@ export function cueUses(drills: Drill[]) {
   return uses;
 }
 
-/** Every counted word with the levels of the drills that use it anywhere, counting each drill once. */
-export function wordUses(drills: Drill[], language: TargetLanguage) {
+/**
+ * Every counted word with the levels of the drills that use it anywhere, counting each drill once.
+ * Uses in drills above the word's own level are left out.
+ */
+export function wordUses(drills: Drill[], language: TargetLanguage, dictionary: Dictionary) {
   const free = new Set(language.freeWords);
   const uses = new Map<string, number[]>();
   for (const d of drills) {
     const words = new Set([d.steps[0].before, ...d.steps.map((s) => s.after)].flatMap((s) => s.words));
     for (const w of words) {
       if (free.has(w) || [...w].every((c) => language.punctuation.includes(c))) continue;
+      if ((dictionary.get(w)?.level ?? d.level) < d.level) continue;
       uses.set(w, [...(uses.get(w) ?? []), d.level]);
     }
   }
